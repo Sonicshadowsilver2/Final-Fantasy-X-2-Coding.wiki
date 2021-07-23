@@ -1,0 +1,3 @@
+Welcome to the Final Fantasy X-2 Coding wiki!
+
+Documentations of various addresses and flags will be added here.
