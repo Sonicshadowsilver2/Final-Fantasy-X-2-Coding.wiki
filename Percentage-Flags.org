@@ -1,0 +1,15 @@
+* Chapter 1
+| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location*
+|036E915|9FB715|04|Rikku: Hey, give it back already!|Luca (Prologue)
+|036E915|9FB715|80|????: Sorry, no time for an encore!|Luca (Prologue)
+|036E921|9FB721|20|Rikku: Hold still!|Luca (Prologue)
+|036E92E|9FB72E|02|Rikku: Hey, you run too fast!|Luca (Prologue)
+|036E92E|9FB72E|04|????: You're too slow, little girl.|Luca (Prologue)
+|036E92F|9FB72F|40|????: That's quite enough sniveling, boys.|Luca (Prologue)
+|036E930|9FB730|20|Leblanc: But it won't be yours for long, loves!|Luca (Prologue)
+|036E930|9FB730|40|Leblanc: I won't let you off so easily next time!|Luca (Prologue)
+|036E947|9FB747|02|Rikku: You sure look like you were enjoying yourself.|Celsius - Bridge
+|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
+|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
+|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
+|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
