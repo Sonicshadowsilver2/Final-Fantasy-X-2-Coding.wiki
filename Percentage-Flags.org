@@ -9,7 +9,65 @@
 |036E930|9FB730|20|Leblanc: But it won't be yours for long, loves!|Luca (Prologue)
 |036E930|9FB730|40|Leblanc: I won't let you off so easily next time!|Luca (Prologue)
 |036E947|9FB747|02|Rikku: You sure look like you were enjoying yourself.|Celsius - Bridge
-|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
-|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
-|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
-|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Dossiers (Pre-Chapter 4)
+|036E953|9FB753|20|Rikku: Having fun?|Celsius - Bridge or Shinra's Dossiers (Rikku - Before Chapter 4)
+|036E954|9FB754|80| /This is Paine. I look up to her as a sphere hunter... and also as a friend./ |Celsius - Bridge or Shinra's Dossiers (Paine - Before Chapter 4)
+|036E955|9FB755|20|Brother: Yuna... has my talking... gotten better?|Celsius - Bridge
+|036E955|9FB755|80| /He told me that he practiced just so that he could talk with me more./ |Celsius - Bridge
+|036E956|9FB756|40| /Shinra's an Al Bhed. He's a real whiz kid./ |Celsius - Bridge or Shinra's Dossiers (Shinra)
+|036E956|9FB756|80|Barkeep: Mish Yoona, what can I do for yoo?|Celsius - Cabin or Shinra's Dossiers (Barkeep - Before Meeting Darling in Chapter 5)
+|036E960|9FB760|02|Buddy: Treasure sphere waves! They're coming from those ruins they found at Gagazet.|Celsius - Bridge
+|036E979|9FB779|02| /Sacred Mt. Gagazet. Silent guardian of Zanarkand, city of the dead./ |Floating Ruins - Upper Tier
+|036E9B7|9FB7B7|20|Paine & Rikku: Yuna!|Floating Ruins - Upper Tier
+|036E9D0|9FB7D0|20|Rikku: We're not getting across this way.|Floating Ruins - Upper Tier
+|036E9E9|9FB7E9|20|Brother: What happened? Is Yuna okay?|Floating Ruins - Upper Tier
+|036E9F6|9FB7F6|08|Leblanc: Er, Leblanc. Remember that name well, loves!|Floating Ruins - Upper Tier
+|036E9F8|9FB7F8|02|Leblanc: And this is the thanks I get for going easy on you.|Floating Ruins - Upper Tier
+|036EA0F|9FB80F|02|Logos: You look a tad flushed. Why not stop to catch your breath!|Floating Ruins - Upper Tier or Shinra's Dossiers (Logos)
+|036EA1B|9FB81B|20|Leblanc: You know how I hate the damp!|Floating Ruins - Passage
+|036EA28|9FB828|02|Ormi: Let's show the ladies a nice, warm welcome!|Floating Ruins - Base
+|036EA34|9FB834|20|Leblanc: Would-Would you, would you stop staring!|Floating Ruins - Spire
+|036EA41|9FB841|10|Rikku: It figures we'd run into something like this.|Floating Ruins - Peak
+|036EA4D|9FB84D|40|Leblanc: It's obvious to the trained eye. That sphere's just a dud.|Floating Ruins - Chamber
+|036EA5A|9FB85A|02|Rikku: Brother! Mission complete!|Floating Ruins - Peak
+|036EDEA|9FBBEA|20|Buddy: He said something about Yuna being in trouble, then he just jumped ship.|Celsius - Bridge
+|036EDF7|9FBBF7|08|Yuna: Thank you, Brother.|Celsius - Bridge
+|036EE03|9FBC03|40|Yuna: Think it's worth anything?|Celsius - Bridge
+|036EE1C|9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin
+|036EE29|9FBC29|02|Brother: Ehcusehk dydy! Gullwings, du ouun sdydeuhs!|Celsius - Bridge
+|036EE36|9FBC36|10|O'aka: Welcome to O'aka's.|Celsius - Cabin
+|036EE42|9FBC42|02| /This must be how a runaway feels after finally coming home./ |Besaid Village
+|036EE5B|9FBC5B|02|LuLu: Welcome back.|Besaid - House
+|036EE68|9FBC68|01|Rikku: Kimahri said he found it on Mt. Gagazet.|Bevelle - Dungeon
+|036EE80|9FBC80|40|Yuna: Oh, where's Wakka?|Besaid Village
+|036EE8D|9FBC8D|02|Wakka: something wrong?|Besaid - Cave
+|036EE99|9FBC99|20|Brother: This is Brother. You alright, Yuna?|Besaid - Cave
+|036EEA6|9FBCA6|02|Paine: Find a sphere and the fiends appear.|Besaid - Cave
+|036EEBF|9FBCBF|02|Wakka: Find anything?|Besaid - Cave
+|036EEBF|9FBCBF|40|Rikku: So, what sphere were you looking for?|Besaid - Waterfall Way
+|036EEC2|9FBCC2|80|Rikku: That's right, Dad.|Besaid - Waterfall Way
+|036EEC3|9FBCC3|20|Buddy: You read me? You guys about finished down there? Brother's starting to get on my nerves.|Besaid - Waterfall Way
+|036EEE4|9FBCE4|20| /Can you guess where this is? It's Kilika Port./ |Kilika - Dock
+|036EEF1|9FBCF1|02|Barthello: Dona!|Kilika - Residental Area
+|036EEFD|9FBCFD|20|Dona: Well, look who we have here.|Kilika - Dona's House
+|036EF0A|9FBD0A|02| /The Mi'ihen Highroad: where Crusaders once marched towards battle with Sin, while travelers fled from its shadow./ |Highroad - South End
+|036EF16|9FBD16|20|Rikku: It's those creeps again!|Mushroom Rock
+|036EF23|9FBD23|02|????: Good to see you again, Lady Yuna!|Mushroom Rock
+|036EF26|9FBD26|02|Rikku: Yeah! Let's hunt some fiend!|Mushroom Rock
+|036EF2F|9FBD2F|20|Clasko: *sighs*|Mushroom Rock
+|036EF31|9FBD31|04|Clasko: I want to find my place!|Mushroom Rock
+|036EF3C|9FBD3C|02|Yuna: There they are!|Mushroom Rock - Ravine Path
+|036EF48|9FBD48|20|Ormi: This one ain't no good?|Mushroom Rock - Ravine
+|036EF55|9FBD55|02|????: Hey. Long time no see. Remember me?|Mushroom Rock - Ravine
+|036EF61|9FBD61|20| /This is Youth League Headquarters./ |Youth League Headquarters
+|036EF62|9FBD62|02|Maechen: Why, Lady Yuna! I believe it's been fully two years! This calls for a celebration!|Youth League Headquarters
+|036EF62|9FBD62|10|Maechen: These past two years have been truly tumultuous.|Youth League Headquarters
+|036EF63|9FBD63|20|Maechen: The Seekers scoured Spira for ancient spheres, hidden in nooks and crannies over the ages.|Youth League Headquarters
+|036EF64|9FBD64|80|Maechen: The founder of the Seekers was a man by the name of Trema. Before the fall of Sin, Trema had been a priest in the orders of Yevon.|Youth League Headquarters
+|036EF65|9FBD65|80|Maechen: New Yevon would not release its spheres. Yet, surprisingly, a great number of people rallied to its cause.|Youth League Headquarters
+|036EF66|9FBD66|08|Maechen: And the man who united them? It was none other than Nooj, the meyvn- that is, leader-of the Youth League.|Youth League Headquarters
+|036EF67|9FBD67|10|Maechen: Looking at all the young people gathered here to take part in the League's endeavors, I must say that I'm quite envious.|Youth League Headquarters
+|036EF68|9FBD68|08|Maechen: I'd like to shake your hand... if it's not too much trouble.|Youth League Headquarters
+|036EF68|9FBD68|40|Maechen: Oh, thank you. Now this old scholar can go in peace.|Youth League Headquarters
+|036EF7A|9FBD6E|02|????: It's been too long, Lady Yuna.|Youth League Headquarters
+|036EF7A|9FBD70|08|Rikku: There sure do seem to be a lot of weirdos around here.|Youth League Headquarters
+|036EF7A|9FBD7A|20|????: Oh, wow! Lady Yuna!|Mushroom Rock - HQ Lift
