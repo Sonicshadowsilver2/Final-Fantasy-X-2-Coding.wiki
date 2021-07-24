@@ -1,6 +1,6 @@
 * Chapter 1
 | *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location*
-|2036E915|"FFX-2.exe"+9FB715|04|Rikku: Hey, give it back already!|Luca (Prologue)
+|2036E915|"FFX-2.exe"+9FB715|04|Rikku: Hey! Give it back already!|Luca (Prologue)
 |2036E915|"FFX-2.exe"+9FB715|80|????: Sorry, no time for an encore!|Luca (Prologue)
 |2036E921|"FFX-2.exe"+9FB721|20|Rikku: Hold still!|Luca - Dock 1 (Prologue)
 |2036E92E|"FFX-2.exe"+9FB72E|02|Rikku: Hey, you run too fast!|Luca - Dock 3 (Prologue)
