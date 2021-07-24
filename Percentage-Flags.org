@@ -102,7 +102,7 @@
 |2036F155|"FFX-2.exe"+9FBF55|20| /The Calm Lands./ |Calm Lands - South
 |2036F162|"FFX-2.exe"+9FBF62|02| /The Ronso still live here on Mt. Gagazet./ |Gagazet - Mountain Gate
 |2036F16E|"FFX-2.exe"+9FBF6E|40|Kimahri: Yuna look well. Kimahri glad.|Gagazet - Mountain Gate
-|2036F194|"FFX-2.exe"+9FBF94|02|Rikku: *turns around after giggling*|Kilika - Dock
+|2036F194|"FFX-2.exe"+9FBF94|02|Rikku: *stops giggling*|Kilika - Dock
 |2036F1A0|"FFX-2.exe"+9FBFA0|20|Yuna: These are all sphere hunters?|Kilika - Residential Area
 |2036F1A1|"FFX-2.exe"+9FBFA1|10|Nooj: An important sphere is hidden in Kilika Temple. A sphere documenting the true history of Spira.|Kilika - Residential Area
 |2036F1B9|"FFX-2.exe"+9FBFB9|20|Which is why I keep telling you...|Kilika - Pilgrimage Road
