@@ -117,7 +117,7 @@
 |2036F214|"FFX-2.exe"+9FC014|08|Isaaru: My job. I bring excitement to those who've come to see this sacred place.|Dome - The Beyond
 |2036F22A|"FFX-2.exe"+9FC02A|08|Paine: How about "kick...its...ass."|Dome - Treasure Chamber
 |2036F237|"FFX-2.exe"+9FC037|02| /I couldn't bring myself to tell them it was just an impostor./ |Luca - Outskirts
-|2036F243|"FFX-2.exe"+9FC043|02| /Believe it or not, this was the easy part!/ |Luca
+|2036F243|"FFX-2.exe"+9FC043|02| /Believe it or not, this was the easy part!/ |Luca - Dock 3
 |2036F250|"FFX-2.exe"+9FC050|80| /The plan was to sneak into the impostor's concert and recover the Garment Grid./ |Luca - Outskirts
 |2036F269|"FFX-2.exe"+9FC069|08| /Did I do it because I couldn't turn him down, or because the conversation was over before I had the chance?/ |Luca - Square
 |2036F28E|"FFX-2.exe"+9FC08E|02| /I hadn't heard from Rikku or Paine, so I didn't know what to do.../ |Luca - Dock 1
