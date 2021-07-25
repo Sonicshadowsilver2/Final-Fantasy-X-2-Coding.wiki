@@ -216,5 +216,5 @@
 |2036F570|"FFX-2.exe"+9FC370|10|Yuna: Mission accomplished! We found ourselves a uniform.|Gagazet - Fayth Scar
 |2036F588|"FFX-2.exe"+9FC388|20|Kimahri: Ronso youth filled with anger. Hate Guado.|Gagazet - Mountain Gate
 |2036F5A1|"FFX-2.exe"+9FC3A1|20|Rikku: So how we gonna do this?|Highbridge
-|2036F5A1|"FFX-2.exe"+9FC3A2|80|It's those Youth League spies! We won't have you defile this place like you did in Kilika!|Highbridge|Give the Sphere to Youth League.
-|2036F5A1|"FFX-2.exe"+9FC3A3|08|Oh, the high summoner! Please, forgive my rudeness!|Highbridge|Give the Sphere to New Yevon.
+|2036F5A2|"FFX-2.exe"+9FC3A2|80|It's those Youth League spies! We won't have you defile this place like you did in Kilika!|Highbridge|Give the Sphere to Youth League.
+|2036F5A3|"FFX-2.exe"+9FC3A3|08|Oh, the high summoner! Please, forgive my rudeness!|Highbridge|Give the Sphere to New Yevon.
