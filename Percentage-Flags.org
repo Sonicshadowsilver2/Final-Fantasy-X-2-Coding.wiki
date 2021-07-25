@@ -1,5 +1,5 @@
 * Chapter 1
-| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location*
+| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
 |2036E915|"FFX-2.exe"+9FB715|04|Rikku: Hey! Give it back already!|Luca (Prologue)
 |2036E915|"FFX-2.exe"+9FB715|80|????: Sorry, no time for an encore!|Luca (Prologue)
 |2036E921|"FFX-2.exe"+9FB721|20|Rikku: Hold still!|Luca - Dock 1 (Prologue)
@@ -30,9 +30,9 @@
 |2036EA4D|"FFX-2.exe"+9FB84D|40|Leblanc: It's obvious to the trained eye. That sphere's just a dud.|Floating Ruins - Chamber
 |2036EA5A|"FFX-2.exe"+9FB85A|02|Rikku: Brother! Mission complete!|Floating Ruins - Peak
 |2036EDEA|"FFX-2.exe"+9FBBEA|20|Buddy: He said something about Yuna being in trouble, then he just jumped ship.|Celsius - Bridge
-|2036EDF7|"FFX-2.exe"+9FBBF7|08|Yuna: Thank you, Brother.|Celsius - Bridge
+|2036EDF7|"FFX-2.exe"+9FBBF7|08|Yuna: Thank you, Brother.|Celsius - Bridge|Talk to Brother and comfort him before talking to Shinra.
 |2036EE03|"FFX-2.exe"+9FBC03|40|Yuna: Think it's worth anything?|Celsius - Bridge
-|2036EE1C|"FFX-2.exe"+9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin
+|2036EE1C|"FFX-2.exe"+9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin|Talk to Clasko after finishing the Mission at Mushroom Rock Road, then choose "The more the merrier!", then talk to him before finishing the Mission at Mi'ihen Highroad in Chapter 2.
 |2036EE29|"FFX-2.exe"+9FBC29|02|Brother: Ehcusehk dydy! Gullwings, du ouun sdydeuhs!|Celsius - Bridge
 |2036EE36|"FFX-2.exe"+9FBC36|10|O'aka: Welcome to O'aka's.|Celsius - Cabin
 |2036EE42|"FFX-2.exe"+9FBC42|02| /This must be how a runaway feels after finally coming home./ |Besaid Village
@@ -53,8 +53,8 @@
 |2036EF16|"FFX-2.exe"+9FBD16|20|Rikku: It's those creeps again!|Mushroom Rock
 |2036EF23|"FFX-2.exe"+9FBD23|02|????: Good to see you again, Lady Yuna!|Mushroom Rock
 |2036EF26|"FFX-2.exe"+9FBD26|02|Rikku: Yeah! Let's hunt some fiend!|Mushroom Rock
-|2036EF2F|"FFX-2.exe"+9FBD2F|20|Clasko: *sighs*|Mushroom Rock
-|2036EF31|"FFX-2.exe"+9FBD31|04|Clasko: I want to find my place!|Mushroom Rock
+|2036EF2F|"FFX-2.exe"+9FBD2F|20|Clasko: *sighs*|Mushroom Rock|Talk to Clasko after he shows you the way.
+|2036EF31|"FFX-2.exe"+9FBD31|04|Clasko: I want to find my place! Please, allow me to ride on your airship!|Mushroom Rock|Talk to Clasko after finishing the Mission at Mushroom Rock Road.
 |2036EF3C|"FFX-2.exe"+9FBD3C|02|Yuna: There they are!|Mushroom Rock - Ravine Path
 |2036EF48|"FFX-2.exe"+9FBD48|20|Ormi: This one ain't no good?|Mushroom Rock - Ravine
 |2036EF55|"FFX-2.exe"+9FBD55|02|????: Hey. Long time no see. Remember me?|Mushroom Rock - Ravine
@@ -121,10 +121,100 @@
 |2036F250|"FFX-2.exe"+9FC050|80| /The plan was to sneak into the impostor's concert and recover the Garment Grid./ |Luca - Outskirts
 |2036F269|"FFX-2.exe"+9FC069|08| /Did I do it because I couldn't turn him down, or because the conversation was over before I had the chance?/ |Luca - Square
 |2036F28E|"FFX-2.exe"+9FC08E|02| /I hadn't heard from Rikku or Paine, so I didn't know what to do.../ |Luca - Dock 1
-|2036F28E|"FFX-2.exe"+9FC08E|10| /Rikku sure was having fun./ |Luca - Dock 2
+|2036F28E|"FFX-2.exe"+9FC08E|10| /Rikku sure was having fun./ |Luca - Dock 2|Talk to the Moogle before fighting Ormi & Logos during the Prologue.
 |2036F2A7|"FFX-2.exe"+9FC0A7|80| /So this is my life now./ |Luca - Dock 3
 |2036F2B3|"FFX-2.exe"+9FC0B3|20|Rin: Ah, the Lady Yuna.|Stadium - Basement A or Shinra's Dossiers (Rin)
 
 * Chapter 2
-| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location*
-|2036F2CC|"FFX-2.exe"+9FC0CC|20|Rikku: Did you see their faces? They totally wet their pants!|Celsius - Deck
+| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
+|2036F2CC|"FFX-2.exe"+9FC0CC|20|Rikku: Did you see their faces? They totally wet their pants!|Celsius - Bridge
+|2036F2D9|"FFX-2.exe"+9FC0D9|04|Shinra: Hmmm... It's just a regular movie sphere. It doesn't appear to have any special functions.|Celsius - Bridge
+|2036F2D9|"FFX-2.exe"+9FC0D9|10|Brother: Fryd eh Spira es dryd machina? (What in Spira is that machina?)|Celsius - Bridge
+|2036F2DA|"FFX-2.exe"+9FC0DA|10|Brother: Gullwings! Front and center!|Celsius - Bridge
+|2036F2E5|"FFX-2.exe"+9FC0E5|20|Brother: So, uh... Let's give back that sphere, what do you say?|Celsius - Bridge
+|2036F2E8|"FFX-2.exe"+9FC0E8|20|Yuna: The exercise will do us good.|Celsius - Bridge
+|2036F2F2|"FFX-2.exe"+9FC0F2|04|Brother: Ah, just some hitchhikers I picked up. They're a colorful bunch.|Celsius - Bridge
+|2036F2FE|"FFX-2.exe"+9FC0FE|20|Yuna: Who's Lenne?|Celsius - Deck (Night)
+|2036F2FF|"FFX-2.exe"+9FC0FF|08|Yuna: It must have been a dream.|Celsius - Cabin
+|2036F30B|"FFX-2.exe"+9FC10B|02|Yuna: What's up?|Celsius - Bridge
+|2036F30B|"FFX-2.exe"+9FC10B|40|Brother: Uh... Aha! As leader, I order Yuna to decide!|Celsius - Bridge
+|2036F317|"FFX-2.exe"+9FC117|20|Brother: Where to?|Celsius - Bridge
+|2036F324|"FFX-2.exe"+9FC124|02|Rikku: Wow! They're pulling out all the stops!|Youth League Headquarters|Give the Sphere to Youth League.
+|2036F324|"FFX-2.exe"+9FC124|80|Shinra: Gullwings, GO! La-la-la-la-la! Gullwings, FIGHT! La-la-la-laaaa! ♪|Youth League Headquarters|Give the Sphere to Youth League.
+|2036F331|"FFX-2.exe"+9FC131|08|Nooj: Everyone, three cheers for the Gullwings!|Youth League Headquarters|Give the Sphere to Youth League.
+|2036F331|"FFX-2.exe"+9FC131|10|Nooj: So did you watch it?|Youth League HQ - War Room|Give the Sphere to Youth League.
+|2036F332|"FFX-2.exe"+9FC132|40|Nooj: that...thing... The colossus you saw is known as Vegnagun.|Youth League HQ - War Room|Give the Sphere to Youth League.
+|2036F33D|"FFX-2.exe"+9FC13D|02|Rikku: Wow! They're pulling out all the stops!|Bevelle - Central|Give the Sphere to New Yevon.
+|2036F349|"FFX-2.exe"+9FC149|20|Baralai: Gullwings, I welcome you.|New Yevon Headquarters|Give the Sphere to New Yevon.
+|2036F34B|"FFX-2.exe"+9FC14B|02|Baralai: What you saw is Vegnagun, a weapon built roughly one thousand years ago.|New Yevon Headquarters|Give the Sphere to New Yevon.
+|2036F356|"FFX-2.exe"+9FC156|02|Barkeep: Intruders?|Celsius - Engine Room
+|2036F356|"FFX-2.exe"+9FC156|40|Leblanc: Who's on top now, Dullwings?|Celsius - Bridge
+|2036F357|"FFX-2.exe"+9FC157|02|Paine: She got us.|Celsius - Engine Room
+|2036F362|"FFX-2.exe"+9FC162|40|Brother: It's perfect!|Celsius - Bridge
+|2036F36F|"FFX-2.exe"+9FC16F|02|Leblanc: First things first. We are going to Bevelle. Full speed ahead!|Celsius - Bridge
+|2036F370|"FFX-2.exe"+9FC170|02|Yuna: *camera zooms into her after Paine says "Always getting herself dragged into trouble."*|Celsius - Bridge
+|2036F37B|"FFX-2.exe"+9FC17B|20|So you gave the sphere to the Youth League, ya?|Besaid - Village Slope|Give the Sphere to Youth League.
+|2036F37B|"FFX-2.exe"+9FC17B|80|So you returned the sphere to New Yevon?|Besaid - Village Slope|Give the Sphere to New Yevon.
+|2036F37C|"FFX-2.exe"+9FC17C|80|Beclem: I am Beclem. I've been dispatched to Besaid by Youth League headquarters.|Besaid - Village Slope or Shinra's Dossiers (Beclem)
+|2036F37F|"FFX-2.exe"+9FC17F|04|Beclem: The way you twaddled on before, you had best break my record.|Besaid - Village Slope
+|2036F380|"FFX-2.exe"+9FC180|40|Beclem: Must your kind always prattle on about your precious memories?|Besaid - Beach
+|2036F388|"FFX-2.exe"+9FC188|02|Dona: The Gullwings, was it not?|Kilika - Dock
+|2036F388|"FFX-2.exe"+9FC188|10|Dona: If you're going to side with New Yevon, you might want to leave before something unfortunate happens.|Kilika - Dock|Give the Sphere to New Yevon.
+|2036F394|"FFX-2.exe"+9FC194|20|????: You aren't Lady Yuna, by any chance?|Highroad - Agency, Front
+|2036F397|"FFX-2.exe"+9FC197|04|Rikku: It went this way!|Highroad - Agency, Front
+|2036F397|"FFX-2.exe"+9FC197|10|????: I see. Sorry to bother you...|Highroad - Agency
+|2036F3A2|"FFX-2.exe"+9FC1A2|08|Rikku: Maybe it's just me...but this is starting to chap my hide.|Highroad - South|Miss catching the Chocobo until it loses concentration.
+|2036F3A3|"FFX-2.exe"+9FC1A3|40|Hey! Your friend's in hot water!|Highroad - South End or Highroad - South
+|2036F3D3|"FFX-2.exe"+9FC1D3|08|Clasko: Hyaa!|Highroad - Newroad, South|Talk to Clasko after finishing the Mission at Mushroom Rock Road, then choose "The more the merrier!" in Chapter 1.
+|2036F3D4|"FFX-2.exe"+9FC1D4|80|Yuna: She looks happy.|Highroad - Newroad, South|Get to the Chocobo Eater before time runs out.
+|2036F3DF|"FFX-2.exe"+9FC1DF|20|Hey, it's the Gullwings!|Mushroom Rock|Give the Sphere to Youth League.
+|2036F3E1|"FFX-2.exe"+9FC1E1|04|It's those sphere thieves, the Gullwings! Watch yourselves!|Mushroom Rock|Give the Sphere to New Yevon.
+|2036F3EC|"FFX-2.exe"+9FC1EC|02|Elma: Lady Yuna, say it ain't so.|Mushroom Rock - Ravine Path|Give the Sphere to New Yevon.
+|2036F3F8|"FFX-2.exe"+9FC1F8|20|Rikku: It's no good. This thing's not gonna budge.|Mushroom Rock - HQ Lift|Give the Sphere to New Yevon.
+|2036F405|"FFX-2.exe"+9FC205|04|Elma: So...is it true that once the Gullwings join the Youth League, you'll be in charge of your own division?|Give the Sphere to Youth League.
+|2036F411|"FFX-2.exe"+9FC211|80|Nooj: Oh. It's you.|Give the Sphere to Youth League.
+|2036F413|"FFX-2.exe"+9FC213|40|Nooj: I see the Gullwings have guts.|Mushroom Rock - Ravine|Give the Sphere to New Yevon.
+|2036F414|"FFX-2.exe"+9FC214|80|Rikku: Whoa, whoa, whoa! You know him?|Mushroom Rock - Ravine
+|2036F41E|"FFX-2.exe"+9FC21E|02|That's weird. Where did we drop that thing?|Djose Highroad
+|2036F42A|"FFX-2.exe"+9FC22A|20|Ormi: So that's where it was!|Djose Highroad
+|2036F437|"FFX-2.exe"+9FC237|02|Tobli: I am in big, big trouble! I'm supposed to host a seriously sizeable show here.|Moonflow - South Bank
+|2036F437|"FFX-2.exe"+9FC238|08|Tobli: With the Gullwings in charge, we'll sell...|Moonflow - South Bank
+|2036F439|"FFX-2.exe"+9FC239|04|Tobli: And here it is! The promised sphere! All for you!|Moonflow - South Bank
+|2036F443|"FFX-2.exe"+9FC243|20|Oh, look, the Dullwings.|Guadosalam
+|2036F444|"FFX-2.exe"+9FC244|08|Rikku: Okie-dokie. Let's change.|Guadosalam
+|2036F450|"FFX-2.exe"+9FC250|04|Paine: We're not done yet. Where's the sphere?|Chateau - Entrance
+|2036F450|"FFX-2.exe"+9FC250|10|Nooj: Thank you, Leblanc.|Chateau - Entrance
+|2036F45C|"FFX-2.exe"+9FC25C|20|Ormi: The boss is a different person when that Nooj guy shows up, huh?|Chateau - Living Room
+|2036F469|"FFX-2.exe"+9FC269|02|Leblanc: I'm waiting.|Chateau - Private Quarters
+|2036F46B|"FFX-2.exe"+9FC26B|01|Logos: The boss fell asleep again? One massage and she's out like a light.|Chateau - Private Quarters
+|2036F46F|"FFX-2.exe"+9FC26F|04|Yuna: What does it do?|Chateau - Living Room
+|2036F470|"FFX-2.exe"+9FC270|02|Paine: Take it up with the boss.|Chateau - Living Room
+|2036F476|"FFX-2.exe"+9FC276|08|Brother: This is Brother! How's it going?|Chateau - Hidden Passageway
+|2036F482|"FFX-2.exe"+9FC282|02|Rikku: Hey! This isn't the sphere they stole, is it?|Chateau - Hidden Passageway
+|2036F482|"FFX-2.exe"+9FC282|10|Logos: Only naughty girls would scrounge through other people's bedrooms.|Chateau - Hidden Passageway
+|2036F48F|"FFX-2.exe"+9FC28F|10|Paine: I was wondering why they'd bother stealing half a broken sphere.|Chateau - Hidden Passageway
+|2036F490|"FFX-2.exe"+9FC290|10|Leblanc: W-Wait a second! I'll let you see what's in the sphere!|Chateau - Hidden Passageway
+|2036F490|"FFX-2.exe"+9FC290|80|Leblanc: That is the colossus Vegnagun.|Chateau - Hidden Passageway
+|2036F492|"FFX-2.exe"+9FC292|20|Leblanc: So then I guess we're on the same side. We'll be waiting for you.|Chateau - Hidden Passageway
+|2036F493|"FFX-2.exe"+9FC293|02| /Sin is gone. The Calm is here. I thought our peaceful days would never end./ |Chateau - Hidden Passageway
+|2036F49B|"FFX-2.exe"+9FC29B|20|Cid: What, ya blind? Can't ya see I'm trying to sulk?|Thunder Plains - South
+|2036F4A7|"FFX-2.exe"+9FC2A7|20|Hello, Gullwings. Good to shee yoo.|Macalania Woods - South
+|2036F4A9|"FFX-2.exe"+9FC2A9|04|Thank yoo. If yoo find musishun, give them this letter, yesh?|Macalania Woods - South
+|2036F4B4|"FFX-2.exe"+9FC2B4|02|Bayra: What business do you have with me?|Macalania Woods - Spring (North)
+|2036F4B4|"FFX-2.exe"+9FC2B4|10|Bayra: I must speak with my friends. It is not my right to decide for them.|Macalania Woods - Spring (North)
+|2036F4B5|"FFX-2.exe"+9FC2B5|01|Bayra: The spirits of my friends often become butterflies and drift through the woods.|Macalania Woods - Spring (North)
+|2036F4C0|"FFX-2.exe"+9FC2C0|20|Donga: Huh? What can I do for ye?|Macalania Woods - Central
+|2036F4C1|"FFX-2.exe"+9FC2C1|02|Yuna: I have a favor to ask.|Macalania Woods - Spring (South)
+|2036F4F3|"FFX-2.exe"+9FC2F3|08|Nhadala: Oh, before you start digging, I'd really like you to go check out the Oasis for me.|Bikanel Desert - West
+|2036F4FF|"FFX-2.exe"+9FC2FF|04|Clasko: Something tells me this is where I'll find my calling!|Calm Lands - South|Talk to Clasko after finishing the Mission at Mushroom Rock Road in Chapter 1, choose "The more the merrier!", finish the Mission at Mi'ihen Highroad, then let Clasko back on the airship at Highroad - Agency, Front.
+|2036F4FF|"FFX-2.exe"+9FC2FF|10|Lian: High Summoner Yuna, I am Lian Ronso. We have not met.|Calm Lands - Central
+|2036F50B|"FFX-2.exe"+9FC30B|40|Clasko: I was sure this would be the perfect spot, but...it's infested with fiends!|Calm Lands - Facility Ruins|Talk to Clasko after finishing the Mission at Mushroom Rock Road in Chapter 1, choose "The more the merrier!", finish the Mission at Mi'ihen Highroad, then let Clasko back on the airship at Highroad - Agency, Front.
+|2036F50B|"FFX-2.exe"+9FC318|80|Clasko: I can't raise anything without a chocobo!|Calm Lands - Ruins|Talk to Clasko after finishing the Mission at Mushroom Rock Road in Chapter 1, choose "The more the merrier!", finish the Mission at Mi'ihen Highroad, then let Clasko back on the airship at Highroad - Agency, Front.
+|2036F524|"FFX-2.exe"+9FC324|20|Kimahri: Kimahri sorry.|Gagazet - Mountain Gate
+|2036F53D|"FFX-2.exe"+9FC33D|20|Rikku: You mean we're supposed to climb this?|Gagazet - Fayth Scar
+|2036F564|"FFX-2.exe"+9FC364|20|Yuna: Well, as long as we're here...|Gagazet - Fayth Scar
+|2036F570|"FFX-2.exe"+9FC370|10|Yuna: Mission accomplished! We found ourselves a uniform.|Gagazet - Fayth Scar
+|2036F588|"FFX-2.exe"+9FC388|20|Kimahri: Ronso youth filled with anger. Hate Guado.|Gagazet - Mountain Gate
+|2036F5A1|"FFX-2.exe"+9FC3A1|20|Rikku: So how we gonna do this?|Highbridge
+|2036F5A1|"FFX-2.exe"+9FC3A2|80|It's those Youth League spies! We won't have you defile this place like you did in Kilika!|Highbridge|Give the Sphere to Youth League.
+|2036F5A1|"FFX-2.exe"+9FC3A3|08|Oh, the high summoner! Please, forgive my rudeness!|Highbridge|Give the Sphere to New Yevon.
