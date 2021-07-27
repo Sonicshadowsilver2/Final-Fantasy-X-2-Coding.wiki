@@ -374,8 +374,8 @@
 |20371025|"FFX-2.exe"+9FDE25|80|Brother: Who cares! We just pick a hole and dive!|Celsius - Bridge
 |2037103E|"FFX-2.exe"+9FDE3E|20|Brother: Your friendly neigh... Heh?|Celsius - Bridge
 |2037103F|"FFX-2.exe"+9FDE3F|02|Brother: Surging Flapping Neighboring Gullwings, attack!!|Celsius - Bridge
-|2037107C|"FFX-2.exe"+9FDE7C|40|Barkeep: If yoo love her, tell her how yoo feel, yesh?|Celsius - Cabin|Rest in the Cabin once in all 5 Chapters.
-|2037107E|"FFX-2.exe"+9FDE7E|80|Barkeep: Thish ish my Darling, yesh?|Celsius - Cabin or Shinra's Dossiers (Barkeep) after meeting Requirements|Rest in the Cabin once in all 5 Chapters.
+|2037107C|"FFX-2.exe"+9FDE7C|40|Barkeep: If yoo love her, tell her how yoo feel, yesh?|Celsius - Cabin|Rest in the Cabin at least once in all 5 Chapters.
+|2037107E|"FFX-2.exe"+9FDE7E|80|Barkeep: Thish ish my Darling, yesh?|Celsius - Cabin or Shinra's Dossiers (Barkeep) after meeting Requirements|Rest in the Cabin at least once in all 5 Chapters.
 |20371144|"FFX-2.exe"+9FDF44|80|Yuna: The Gullwings are on it!|Vegnagun
 |20371152|"FFX-2.exe"+9FDF52|02|Baralai: All of Spira is finished!|Vegnagun
 |20371152|"FFX-2.exe"+9FDF52|80|Yuna: This is it, everybody! Stay focused!|Vegnagun
