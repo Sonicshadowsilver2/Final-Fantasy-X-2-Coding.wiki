@@ -177,8 +177,8 @@
 |2036F414|"FFX-2.exe"+9FC214|80|Rikku: Whoa, whoa, whoa! You know him?|Mushroom Rock - Ravine
 |2036F41E|"FFX-2.exe"+9FC21E|02|That's weird. Where did we drop that thing?|Djose Highroad
 |2036F42A|"FFX-2.exe"+9FC22A|20|Ormi: So that's where it was!|Djose Highroad
-|2036F437|"FFX-2.exe"+9FC237|02|Tobli: I am in big, big trouble! I'm supposed to host a seriously sizeable show here.|Moonflow - South Bank
-|2036F437|"FFX-2.exe"+9FC238|08|Tobli: With the Gullwings in charge, we'll sell...|Moonflow - South Bank
+|2036F437|"FFX-2.exe"+9FC237|02|Tobli: I am in big, big trouble! I'm supposed to host a seriously sizeable show here.|Moonflow - South Bank|Do not finish the "Shave the Hypello?" mission in Chapter 1.
+|2036F437|"FFX-2.exe"+9FC238|08|Tobli: With the Gullwings in charge, we'll sell out for sure! Imagine the crowds! The rest is up to you.|Moonflow - South Bank|Finish the "Shave the Hypello?" mission in Chapter 1.
 |2036F439|"FFX-2.exe"+9FC239|04|Tobli: And here it is! The promised sphere! All for you!|Moonflow - South Bank
 |2036F443|"FFX-2.exe"+9FC243|20|Oh, look, the Dullwings.|Guadosalam
 |2036F444|"FFX-2.exe"+9FC244|08|Rikku: Okie-dokie. Let's change.|Guadosalam
