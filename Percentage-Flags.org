@@ -405,9 +405,9 @@
 |203702AB|"FFX-2.exe"+9FD0AB|04|Elma: I went to your concert! It was spectacular! I was so moved!|Mushroom Rock
 |203702AE|"FFX-2.exe"+9FD0AE|20|Lucil: Very well, all units take your positions!|Mushroom Rock|Give the Sphere to Youth League in Chapter 2.
 |203702B7|"FFX-2.exe"+9FD0B7|40|Elma: Awright, it's Elma time!|Mushroom Rock - Ravine Path|Give the Sphere to Youth League in Chapter 2.
-|203702B9|"FFX-2.exe"+9FD0B9|04|Lucil: Me? Lady Yuna, if I may?|Mushroom Rock| - Ravine Path|Give the Sphere to Youth League in Chapter 2.
+|203702B9|"FFX-2.exe"+9FD0B9|04|Lucil: Me? Lady Yuna, if I may?|Mushroom Rock - Ravine Path|Give the Sphere to Youth League in Chapter 2.
 |203702BB|"FFX-2.exe"+9FD0BB|80|Lucil: When the Calm arrived two years ago, it echoed...|Mushroom Rock|Give the Sphere to Youth League in Chapter 2.
-|203702C4|"FFX-2.exe"+9FD0C4|02|Lucil: Yaibal, your unit will work with Machine Faction...|Youth League Headquarters|Mushroom Rock|Give the Sphere to Youth League in Chapter 2.
+|203702C4|"FFX-2.exe"+9FD0C4|02|Lucil: Yaibal, your unit will work with Machine Faction...|Youth League Headquarters|Give the Sphere to Youth League in Chapter 2.
 |203702DD|"FFX-2.exe"+9FD0DD|08|Yaibal: And...I might not be talking to you right now.|Mushroom Rock - HQ Lift|Give the Sphere to New Yevon in Chapter 2.
 |203702EA|"FFX-2.exe"+9FD0EA|01|Nooj: My body is half-machina. I'm kept alive beyond my time.|Youth League HQ - War Room|Give the Sphere to Youth League in Chapter 2, then get Nooj's Sphere from Lucil after getting Episode Complete.
 |203702F6|"FFX-2.exe"+9FD0F6|02|Fa tet nasayncr uh machina cuhsdnucdeuh yht puemd y subanfaybuh! (We did research on machina construction and built a superweapon!)|Djose - Great Hall
@@ -460,7 +460,6 @@
 |203706D1|"FFX-2.exe"+9FD4B8|80|Let's see. Total survivors of the final Crimson Squad selection exercise: zero, zilch, and zip all. Job done.|Mushroom Rock - Den of Woe (Crimson Reports 1 & 2)
 |203706D1|"FFX-2.exe"+9FD4C5|20|Four still live. Fix it.|Mushroom Rock - Den of Woe (Crimson Reports 1 & 2)
 |203706D1|"FFX-2.exe"+9FD4D1|20|????: No, I'm not sorry! I haven't done anything wrong!|Bevelle - Dungeon (Journey's Start)
-
 |20371018|"FFX-2.exe"+9FDE18|20|Rikku: Vegnagun's definitely bothering me, but there are other things we need to worry about, too.|Celsius - Deck
 |20371025|"FFX-2.exe"+9FDE25|02|Shinra: We know Vegnagun is in the deepest reaches of the Farplane. The only way in is to jump into one of those holes.|Celsius - Bridge
 |20371025|"FFX-2.exe"+9FDE25|80|Brother: Who cares! We just pick a hole and dive!|Celsius - Bridge
