@@ -32,7 +32,7 @@
 |2036EDEA|"FFX-2.exe"+9FBBEA|20|Buddy: He said something about Yuna being in trouble, then he just jumped ship.|Celsius - Bridge
 |2036EDF7|"FFX-2.exe"+9FBBF7|08|Yuna: Thank you, Brother.|Celsius - Bridge|Talk to Brother and comfort him before talking to Shinra.
 |2036EE03|"FFX-2.exe"+9FBC03|40|Yuna: Think it's worth anything?|Celsius - Bridge
-|2036EE1C|"FFX-2.exe"+9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin|Talk to Clasko after finishing the Mission at Mushroom Rock Road, then choose "The more the merrier!", then talk to him before finishing the Mission at Mi'ihen Highroad in Chapter 2.
+|2036EE1C|"FFX-2.exe"+9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin|Talk to Clasko after finishing the Mission at Mushroom Rock Road, choose "The more the merrier!", then talk to him before finishing the Mission at Mi'ihen Highroad in Chapter 2.
 |2036EE29|"FFX-2.exe"+9FBC29|02|Brother: Ehcusehk dydy! Gullwings, du ouun sdydeuhs! (Incoming data! Gullwings, to your stations!|Celsius - Bridge
 |2036EE36|"FFX-2.exe"+9FBC36|10|O'aka: Welcome to O'aka's.|Celsius - Cabin
 |2036EE42|"FFX-2.exe"+9FBC42|02| /This must be how a runaway feels after finally coming home./ |Besaid Village
