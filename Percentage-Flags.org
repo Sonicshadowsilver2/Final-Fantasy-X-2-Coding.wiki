@@ -197,7 +197,7 @@
 |2036F490|"FFX-2.exe"+9FC290|80|Leblanc: That is the colossus Vegnagun.|Chateau - Hidden Passageway
 |2036F492|"FFX-2.exe"+9FC292|20|Leblanc: So then I guess we're on the same side. We'll be waiting for you.|Chateau - Hidden Passageway
 |2036F493|"FFX-2.exe"+9FC293|02| /Sin is gone. The Calm is here. I thought our peaceful days would never end./ |Chateau - Hidden Passageway
-|2036F49B|"FFX-2.exe"+9FC29B|20|Cid: What, ya blind? Can't ya see I'm trying to sulk?|Thunder Plains - South
+|2036F49B|"FFX-2.exe"+9FC29B|20|Cid: What, ya blind? Can't ya see I'm trying to sulk?|Thunder Plains - South|Choose "You bet I do!" when you talk to Cid in Zanarkand Ruins during Chapter 1. Can also get this during Chapter 3 if you didn't talk to him during Chapter 2.
 |2036F4A7|"FFX-2.exe"+9FC2A7|20|Hello, Gullwings. Good to shee yoo.|Macalania Woods - South
 |2036F4A9|"FFX-2.exe"+9FC2A9|04|Thank yoo. If yoo find musishun, give them this letter, yesh?|Macalania Woods - South
 |2036F4B4|"FFX-2.exe"+9FC2B4|02|Bayra: What business do you have with me?|Macalania Woods - Spring (North)
@@ -309,7 +309,7 @@
 |2036F9E1|"FFX-2.exe"+9FC7E1|08|Yuna: Where are you?|Farplane Abyss
 |2036F9E1|"FFX-2.exe"+9FC7E1|10|Yuna: Wait!|Farplane Abyss
 |2036F9EE|"FFX-2.exe"+9FC7EE|10|Lian: Where does Lady Yuna think we should search for way to fix elder's horn?|Thunder Plains - North
-|2036F9FB|"FFX-2.exe"+9FC7FB|01|Cid: At this rate, who knows when we'll be able to rebuild Home.|Thunder Plains - South|Choose the 1st option when you talk to Cid in Chapter 1.
+|2036F9FB|"FFX-2.exe"+9FC7FB|01|Cid: At this rate, who knows when we'll be able to rebuild Home.|Thunder Plains - South|Choose "Not really." when you talk to Cid in Zanarkand Ruins during Chapter 1.
 |2036FA06|"FFX-2.exe"+9FC806|20|Give us a straight answer! Where is Praetor Baralai?|Bevelle - Central|Give the Sphere to New Yevon in Chapter 2.
 |2036FA13|"FFX-2.exe"+9FC813|02|Isaaru: I've heard that fiends have been appearing at the temples.|Dome - Corridor
 |2036FA1F|"FFX-2.exe"+9FC81F|20|Buddy: Hm. No reports of fiend activity here. Guess there's no gil to be made in Luca.|Luca - Outskirts
