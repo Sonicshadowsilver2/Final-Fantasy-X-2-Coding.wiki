@@ -413,9 +413,9 @@
 |203702F6|"FFX-2.exe"+9FD0F6|02|Fa tet nasayncr uh machina cuhsdnucdeuh yht puemd y subanfaybuh! (We did research on machina construction and built a superweapon!)|Djose - Great Hall
 |203702F7|"FFX-2.exe"+9FD0F7|08|Paine: Tell him this:|Djose - Antechamber
 |20370304|"FFX-2.exe"+9FD104|04|Rikku: So...who taught you to speak Al Bhed?|Djose - Great Hall
-|20370306|"FFX-2.exe"+9FD106|01|Paine: What I'm trying to say is that running...|Djose - Great Hall
+|20370306|"FFX-2.exe"+9FD106|01|Paine: What I'm trying to say is that running around with you two has helped me change a lot.|Djose - Great Hall
 |2037030F|"FFX-2.exe"+9FD10F|02|Tobli: Yunapalooza was a super smasheriffic success!|Moonflow - South Bank
-|20370310|"FFX-2.exe"+9FD110|80|Tobli: This is a dream. Mine, I mean!|Moonflow - South Bank|Episode Complete Scenario
+|20370310|"FFX-2.exe"+9FD110|80|Tobli: This is a dream. Mine, I mean! Joining everyone's hearts into one ginormous heart!|Moonflow - South Bank|Episode Complete Scenario
 |20370334|"FFX-2.exe"+9FD134|40|Shinra: Sphere waves scattered during the concert caused fiends endemic to this region to rampage.|Thunder Plains - South
 |2037034D|"FFX-2.exe"+9FD14D|80|Rikku: Howdy? What howdy? What the heck are you doing?|Thunder Plains - New Cave
 |20370350|"FFX-2.exe"+9FD150|10| /If only I could have talked like this with my father...or you with yours./ |Thunder Plains - New Cave
@@ -478,6 +478,7 @@
 |203710A4|"FFX-2.exe"+9FDEA4|02|Buddy: Cid?|Celsius - Deck|Get Episode Complete in Thunder Plains
 |203710AF|"FFX-2.exe"+9FDEAF|01|Cid: I don't know what this sphere hunter business is all about, but I won't tolerate unwed girls runnin' around doing crazy stuff!|Celsius - Cabin|Get Episode Complete in Thunder Plains
 |203710B2|"FFX-2.exe"+9FDEB2|01| /I was born in Bevelle. I grew up in Besaid. And I suppose...this ship is my home now./ !|Celsius - Cabin|Get Episode Complete in Thunder Plains
+|203710C7|"FFX-2.exe"+9FDEC7|04|Yuna: Yeah. Next time will be your story.|Celsius - Deck|Must have 95% or higher, then talk to Rikku. If she's not there, go somewhere else, then come back.
 |203710C7|"FFX-2.exe"+9FDEC7|80|We wanted to at least warn someone... but instead, we were dragged into the darkness.|Road to the Farplane
 |203710C9|"FFX-2.exe"+9FDEC9|08|Yuna: I can handle a shadow.|Road to the Farplane
 |203710D4|"FFX-2.exe"+9FDED4|10|Logos: Because the boss never goes against Lord Nooj's wishes.|Farplane Abyss
