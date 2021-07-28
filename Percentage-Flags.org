@@ -276,7 +276,7 @@
 |2036F8CE|"FFX-2.exe"+9FC6CE|08|Rikku: *sighs*|Bevelle - Gaol
 |2036F8CF|"FFX-2.exe"+9FC6CF|08|Rikku: It's Nooj!|Bevelle - Limbo
 |2036F8DA|"FFX-2.exe"+9FC6DA|20|Yuna: Is this one from Bevelle, too?|Chateau - Hidden Passageway
-|2036F8DB|"FFX-2.exe"+9FC6DB|02|Bah! The only reason the war's dragging on is because Zanarkand refuses to surrender.|Bevelle - Dungeon
+|2036F8DB|"FFX-2.exe"+9FC6DB|02|Bah! The only reason the war's dragging on is because Zanarkand refuses to surrender.|Bevelle - Dungeon  (Gaol, 1000 Years Ago)
 |2036F8DC|"FFX-2.exe"+9FC6DC|20|Maechen: I'm afraid not. After all, that sphere was recorded a thousand years ago.|Chateau - Hidden Passageway
 |2036F8E7|"FFX-2.exe"+9FC6E7|20|Maechen: Oh, yes, that young man raised quite a few eyebrows at the blitzball tournament in Luca.|Chateau - Hidden Passageway
 |2036F900|"FFX-2.exe"+9FC700|08|Paine: Must be from Macalania Temple. The fact that it's underwater doesn't seem to matter.|Lake Macalania - Agency Front
@@ -369,13 +369,116 @@
 
 * Chapter 5
 | *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
+|20370172|"FFX-2.exe"+9FCF72|20|Wakka: Hey!|Besaid - Village Slope
+|2037017F|"FFX-2.exe"+9FCF7F|02|Rikku: Ur, ra es su cuda! (Oh, he is so cute!)|Besaid Village
+|2037018B|"FFX-2.exe"+9FCF8B|20|Beclem: Has Wakka settled on a name for his kid?|Besaid - Beach|Episode Complete Scenario
+|20370198|"FFX-2.exe"+9FCF98|04|Wakka: I thought I'd go say goodbye to Beclem.|Besaid - Promontory
+|20370198|"FFX-2.exe"+9FCF98|80|Chappu: Hey, Wakka, remember that time...|Besaid - Promontory|Episode Complete Scenario
+|2037019C|"FFX-2.exe"+9FCF9C|20|Wakka: Dryhg ouu. (Thank you.)|Besaid - Promontory|Episode Concluded Scenario
+|203701A4|"FFX-2.exe"+9FCFA4|20| /That night, Wakka gathered everyone in the village around the fire./ |Besaid Village (Night)
+|203701A5|"FFX-2.exe"+9FCFA5|80|Wakka: I chose a name. His name is Vidina.|Besaid Village (Night)|Episode Complete Scenario
+|203701A7|"FFX-2.exe"+9FCFA7|40|Wakka: But you know, in the end I'm just me.|Besaid Village (Night)|Episode Complete Scenario
+|203701A9|"FFX-2.exe"+9FCFA9|08|Rikku: They're in their own little world.|Besaid Village (Night)|Episode Complete Scenario
+|203701B2|"FFX-2.exe"+9FCFB2|01|Dona: New Yevon this, Youth League that.|Kilika - Residental Area|Episode Complete Scenario
+|203701BD|"FFX-2.exe"+9FCFBD|20|Paine: Songs are powerful.|Kilika Woods
+|203701BE|"FFX-2.exe"+9FCFBE|10|Dona: Well, I...It seems to me you have forgotten...|Kilika - Pilgrimage Road|Episode Complete Scenario
+|203701BF|"FFX-2.exe"+9FCFBF|40|Yuna: That's so sweet.|Kilika - Pilgrimage Road|Episode Complete Scenario
+|203701C1|"FFX-2.exe"+9FCFC1|02|Brother: Oooh! A Gullwings welcome bash?|Kilika - Pilgrimage Road|Episode Complete Scenario
+|203701D6|"FFX-2.exe"+9FCFD6|40|It is as if this music delivered the Guado from our unhappy fate.|Guadosalam|Episode Complete Scenario
+|203701E4|"FFX-2.exe"+9FCFE4|01|Rikku: What about you?|Guadosalam|Episode Complete Scenario
+|203701E4|"FFX-2.exe"+9FCFE4|08|Donga: Ah, quit yer bellyachin'! Ye'd make a fine leader.|Guadosalam|Episode Complete Scenario
+|203701F0|"FFX-2.exe"+9FCFF0|04|Tromell: This was to be the final resting place for the memories of the Guado.|Guadosalam|Get Episode Complete in Guadosalam, then talk to Tromell.
+|203701FC|"FFX-2.exe"+9FCFFC|08|I knew it! Lian and Ayde told me about you!|Guadosalam - Time Capsule|Talk to Lian & Ayde in Thunder Plains during Chapter 3, get Episode Complete in Guadosalam, then talk to Tromell to gain access.
+|20370208|"FFX-2.exe"+9FD008|20|Baralai: The Crimson Squad is no more. Maester Kinoc betrayed us.|Chateau - Living Room|Get Episode Complete in Guadosalam, then get Baralai's Sphere in Guadosalam - Time Capsule.
+|20370215|"FFX-2.exe"+9FD015|40|Garik: Elder, what path should Ronso walk?|Gagazet - Mountain Gate|Episode Complete Scenario
+|20370222|"FFX-2.exe"+9FD022|02|Kimahri: Kimahri must lead way to Ronso Future|Gagazet - Mountain Gate
+|20370223|"FFX-2.exe"+9FD023|40|Kimahri: Lian and Ayde enjoy seeing vast Spira?|Gagazet - Mountain Gate|Talk to Lian & Ayde in Thunder Plains during Chapter 3
+|2037022F|"FFX-2.exe"+9FD02F|08|Kimahri: Garik not think for himself! Beg Kimahri for answer!|Gagazet - Mountain Trail|Talk to Lian & Ayde in Thunder Plains during Chapter 3
+|2037023A|"FFX-2.exe"+9FD03A|20|Garik: Maybe it needs horn?|Gagazet - Fayth Scar|Episode Complete Scenario
+|2037023B|"FFX-2.exe"+9FD03B|04|Garik: Honor to Ronso! Honor to mountain!|Gagazet - Fayth Scar|Episode Complete Scenario
+|20370260|"FFX-2.exe"+9FD060|08|Nhadala: We've got a prickly situation. Fiends are attacking the Cactuar Nation!|Bikanel Desert - West
+|2037026F|"FFX-2.exe"+9FD06F|08|Benzo: Find the Gatekeepers before Marnela's strength gives out!|Bikanel - Cactuar Nation
+|20370285|"FFX-2.exe"+9FD085|20|Benzo: The Cactuar Nation will be safe from fiends now.|Bikanel - Cactuar Nation
+|20370286|"FFX-2.exe"+9FD086|04|Rikku: Now a fiend's attacking the camp!|Bikanel - Cactuar Nation
+|20370293|"FFX-2.exe"+9FD093|40|Nhadala: It's all relative. This is nothing compared to what happened to Home.|Bikanel Desert - West
+|2037029E|"FFX-2.exe"+9FD09E|20|Yuna: So...I guess Marnela is gone.|Bikanel - Cactuar Nation|Defeat Angra Mainyu.
+|203702AB|"FFX-2.exe"+9FD0AB|04|Elma: I went to your concert! It was spectacular! I was so moved!|Mushroom Rock
+|203702AE|"FFX-2.exe"+9FD0AE|20|Lucil: Very well, all units take your positions!|Mushroom Rock|Give the Sphere to Youth League in Chapter 2.
+|203702B7|"FFX-2.exe"+9FD0B7|40|Elma: Awright, it's Elma time!|Mushroom Rock - Ravine Path|Give the Sphere to Youth League in Chapter 2.
+|203702B9|"FFX-2.exe"+9FD0B9|04|Lucil: Me? Lady Yuna, if I may?|Mushroom Rock| - Ravine Path|Give the Sphere to Youth League in Chapter 2.
+|203702BB|"FFX-2.exe"+9FD0BB|80|Lucil: When the Calm arrived two years ago, it echoed...|Mushroom Rock|Give the Sphere to Youth League in Chapter 2.
+|203702C4|"FFX-2.exe"+9FD0C4|02|Lucil: Yaibal, your unit will work with Machine Faction...|Youth League Headquarters|Mushroom Rock|Give the Sphere to Youth League in Chapter 2.
+|203702DD|"FFX-2.exe"+9FD0DD|08|Yaibal: And...I might not be talking to you right now.|Mushroom Rock - HQ Lift|Give the Sphere to New Yevon in Chapter 2.
+|203702EA|"FFX-2.exe"+9FD0EA|01|Nooj: My body is half-machina. I'm kept alive beyond my time.|Youth League HQ - War Room|Give the Sphere to Youth League in Chapter 2, then get Nooj's Sphere from Lucil after getting Episode Complete.
+|203702F6|"FFX-2.exe"+9FD0F6|02|Fa tet nasayncr uh machina cuhsdnucdeuh yht puemd y subanfaybuh! (We did research on machina construction and built a superweapon!)|Djose - Great Hall
+|203702F7|"FFX-2.exe"+9FD0F7|08|Paine: Tell him this:|Djose - Antechamber
+|20370304|"FFX-2.exe"+9FD104|04|Rikku: So...who taught you to speak Al Bhed?|Djose - Great Hall
+|20370306|"FFX-2.exe"+9FD106|01|Paine: What I'm trying to say is that running...|Djose - Great Hall
+|2037030F|"FFX-2.exe"+9FD10F|02|Tobli: Yunapalooza was a super smasheriffic success!|Moonflow - South Bank
+|20370310|"FFX-2.exe"+9FD110|80|Tobli: This is a dream. Mine, I mean!|Moonflow - South Bank|Episode Complete Scenario
+|20370334|"FFX-2.exe"+9FD134|40|Shinra: Sphere waves scattered during the concert caused fiends endemic to this region to rampage.|Thunder Plains - South
+|2037034D|"FFX-2.exe"+9FD14D|80|Rikku: Howdy? What howdy? What the heck are you doing?|Thunder Plains - New Cave
+|20370350|"FFX-2.exe"+9FD150|10| /If only I could have talked like this with my father...or you with yours./ |Thunder Plains - New Cave
+|20370366|"FFX-2.exe"+9FD166|20|*enter room after cutscene at Spring (North)*|Macalania Woods - Spring (South)|Episode Complete Scenario
+|20370367|"FFX-2.exe"+9FD167|04| /I'm not ready to call this just a memory. Not yet./ |Macalania Woods - Spring (South)|Episode Complete Scenario
+|20370373|"FFX-2.exe"+9FD173|02|O'aka: How dare ye drag yer sorry bum back here!|O'aka Episode Complete Scenario
+|2037037F|"FFX-2.exe"+9FD17F|80|Tobli: Yup-yup! I can taste it in the air! Confrontation, I mean. Guests simply will not come with all this confronting!|Calm Lands - Central|Get 500 Publicity Points with either Open Air, Inc. or Argent, Inc. for a Episode Complete.
+|20370399|"FFX-2.exe"+9FD199|20| /They make a cute couple, don't you think?/ |Calm Lands - Ruin Depths
+|203703A5|"FFX-2.exe"+9FD1A5|02|Gippal: Just got a transmission. Apparently the Guado are conducting a manhunt nearby.|Bikanel Desert - Oasis (Gippal's Sphere)|Catch Rin in Mi'ihen Highroad Mystery to obtain Gippal's Sphere, then watch "Jackasses" in Treasure Spheres.
+|203703B3|"FFX-2.exe"+9FD1B3|04||
+|203703CB|"FFX-2.exe"+9FD1CB|02||
+|203703CE|"FFX-2.exe"+9FD1CE|10||
+|203703D0|"FFX-2.exe"+9FD1D0|20||
+|203703E4|"FFX-2.exe"+9FD1E4|08|Pacce: Hey Maroda, who you talkin' about?|Bevelle - Central|Give the Sphere to New Yevon during Chapter 2.
+|203703E7|"FFX-2.exe"+9FD1E7|01|Maroda: He goes around playing superhero and leaves...|Bevelle - Central|Episode Complete Scenario
+|203703F0|"FFX-2.exe"+9FD1F0|10|Taro: We found it all by ourselves!|New Yevon Headquarters
+|203703FD|"FFX-2.exe"+9FD1FD|02|Rikku: Farplane!|Bevelle - Via Infinito (Cloister 0)
+|20370409|"FFX-2.exe"+9FD209|02|Paine: Maester Kinoc!|Bevelle - Via Infinito (Cloister 20)
+|20370416|"FFX-2.exe"+9FD216|02|Paine: Trema is the founder of New Yevon|Bevelle - Via Infinito (Cloister 60)
+|20370422|"FFX-2.exe"+9FD222|02|Paine: So. You're Trema.|Bevelle - Via Infinito (Cloister ∞)
+|20370424|"FFX-2.exe"+9FD224|80|Yuna: I realized that losing my past would mean losing myself.|Bevelle - Via Infinito (Cloister ∞)
+|2037042E|"FFX-2.exe"+9FD22E|40|Paine: Time to face my past. Come on.|Mushroom Rock - Ravine|Get all 10 Crimson Spheres to gain access to Den of Woe.
+|2037043B|"FFX-2.exe"+9FD23B|02|Rikku: Something's coming!|Mushroom Rock - Den of Woe
+|2037043D|"FFX-2.exe"+9FD23D|04|Shuyin: I wanted to rest forever, but the pyreflies make me relive that moment...|Mushroom Rock - Den of Woe
+|20370447|"FFX-2.exe"+9FD247|40|Shuyin: This is our story, Lenne.|Mushroom Rock - Den of Woe
+|20370454|"FFX-2.exe"+9FD254|04|Yuna: Snap out of it!|Mushroom Rock - Den of Woe
+|20370454|"FFX-2.exe"+9FD254|40|Paine: When he died a thousand years ago, his feelings became intertwined with the pyreflies, creating this...apparition.|Mushroom Rock - Den of Woe
+|20370455|"FFX-2.exe"+9FD255|80|Paine: You'll pay!|Mushroom Rock - Den of Woe
+|20370460|"FFX-2.exe"+9FD260|80|Paine: Two years ago, they guys encountered Shuyin's memories and learned of Vegnagun.|Mushroom Rock - Ravine
+|2037046D|"FFX-2.exe"+9FD26D|02|Shelinda: The day that blitz freaks across Spira have been waiting for is finally here!|Luca - Stadium Entrance
+|20370486|"FFX-2.exe"+9FD286|04| /Wherever I go, Spira is full of places tied to my memories./ |Luca - Outskirts
+|203704A0|"FFX-2.exe"+9FD2A0|04|Rikku: You and someone you care about are connected somehow. That's what it is.|Luca - Dock 2
+|203704B8|"FFX-2.exe"+9FD2B8|04|Rin: I would like to talk about the recent string of incidents occuring on the Highroad.|Highroad, Agency Front
+|20370654|"FFX-2.exe"+9FD454|20|Baralai: This is rough.|Bikanel Desert - Oasis (Crimson Record 1)
+|20370661|"FFX-2.exe"+9FD461|02|Baralai: Ammo!|Bikanel - Cactuar Nation (Crimson Record 2)|Watch Crimson Record 2 in "Treasure Spheres" after obtaining Crimson Sphere 2.
+|2037066D|"FFX-2.exe"+9FD46D|20|Baralai: What do you make of this "Operation Mi'ihen"?|S.S. Winno - Bridge (Crimson Record 3)|Watch Crimson Record 3 in "Treasure Spheres" after obtaining Crimson Sphere 3.
+|2037067A|"FFX-2.exe"+9FD47A|02|Kinoc: This is the final exercise.|Mushroom Rock - Ravine (Crimson Record 4)
+|20370686|"FFX-2.exe"+9FD486|80|Gippal: Why are they killing each other?|Mushroom Rock - Den of Woe (Crimson Record 5)
+|20370693|"FFX-2.exe"+9FD493|04|What did you see?|Mushroom Rock - Ravine (Crimson Record 6)
+|2037069F|"FFX-2.exe"+9FD49F|40|Guys, where are you?|Mushroom Rock - Aftermath (Crimson Record 7)
+|203706AC|"FFX-2.exe"+9FD4AC|02|Nooj: I'm glad you're alright.|Highroad - Agency, Front (Crimson Record 8)
+|203706D1|"FFX-2.exe"+9FD4B8|80|Let's see. Total survivors of the final Crimson Squad selection exercise: zero, zilch, and zip all. Job done.|Mushroom Rock - Den of Woe (Crimson Reports 1 & 2)
+|203706D1|"FFX-2.exe"+9FD4C5|20|Four still live. Fix it.|Mushroom Rock - Den of Woe (Crimson Reports 1 & 2)
+|203706D1|"FFX-2.exe"+9FD4D1|20|????: No, I'm not sorry! I haven't done anything wrong!|Bevelle - Dungeon (Journey's Start)
+
 |20371018|"FFX-2.exe"+9FDE18|20|Rikku: Vegnagun's definitely bothering me, but there are other things we need to worry about, too.|Celsius - Deck
 |20371025|"FFX-2.exe"+9FDE25|02|Shinra: We know Vegnagun is in the deepest reaches of the Farplane. The only way in is to jump into one of those holes.|Celsius - Bridge
 |20371025|"FFX-2.exe"+9FDE25|80|Brother: Who cares! We just pick a hole and dive!|Celsius - Bridge
+|20371031|"FFX-2.exe"+9FDE31|40|Buddy: Looks like Lulu finally had her baby.|Celsius - Bridge
 |2037103E|"FFX-2.exe"+9FDE3E|20|Brother: Your friendly neigh... Heh?|Celsius - Bridge
 |2037103F|"FFX-2.exe"+9FDE3F|02|Brother: Surging Flapping Neighboring Gullwings, attack!!|Celsius - Bridge
+|2037103F|"FFX-2.exe"+9FDE57|02|Buddy: A special bonus for the Gullwings!|Celsius - Bridge|Get all Episode Completes outside Den of Woe, O'aka, Amazing Chocobo, & Via Infinito.
+|20371064|"FFX-2.exe"+9FDE64|01|Shinra: The more I study it, the more fascinating it gets. There's limitless energy swirling around in there.|Celsius - Bridge
+|20371070|"FFX-2.exe"+9FDE70|02|Buddy: Better keep your distance. Wouldn't wanna lose a finger or something.|Celsius - Engine Room
+|20371071|"FFX-2.exe"+9FDE71|40|Buddy: And by some stroke of luck, we found this ship nestled within the ice.|Celsius - Deck
+|20371073|"FFX-2.exe"+9FDE73|01|Buddy: Then, it appeared above us, out of nowhere: a single gull. As if it had come to save us, right?|Celsius - Deck
 |2037107C|"FFX-2.exe"+9FDE7C|40|Barkeep: If yoo love her, tell her how yoo feel, yesh?|Celsius - Cabin|Rest in the Cabin at least once in all 5 Chapters.
 |2037107E|"FFX-2.exe"+9FDE7E|80|Barkeep: Thish ish my Darling, yesh?|Celsius - Cabin or Shinra's Dossiers (Barkeep) after meeting Requirements|Rest in the Cabin at least once in all 5 Chapters.
+|20371089|"FFX-2.exe"+9FDE89|02|Cid: Shameful, how they gussied this baby up! Dern kitschy paint job.|Celsius - Deck|Get Episode Complete in Thunder Plains
+|20371096|"FFX-2.exe"+9FDE96|02|Cid: Du fryd ouu fyhd. (Do what you want.)|Celsius - Bridge|Get Episode Complete in Thunder Plains
+|203710A4|"FFX-2.exe"+9FDEA4|02|Buddy: Cid?|Celsius - Deck|Get Episode Complete in Thunder Plains
+|203710AF|"FFX-2.exe"+9FDEAF|01|Cid: I don't know what this sphere hunter business is all about, but I won't tolerate unwed girls runnin' around doing crazy stuff!|Celsius - Cabin|Get Episode Complete in Thunder Plains
+|203710B2|"FFX-2.exe"+9FDEB2|01| /I was born in Bevelle. I grew up in Besaid. And I suppose...this ship is my home now./ !|Celsius - Cabin|Get Episode Complete in Thunder Plains
 |20371144|"FFX-2.exe"+9FDF44|80|Yuna: The Gullwings are on it!|Vegnagun
 |20371152|"FFX-2.exe"+9FDF52|02|Baralai: All of Spira is finished!|Vegnagun
 |20371152|"FFX-2.exe"+9FDF52|80|Yuna: This is it, everybody! Stay focused!|Vegnagun
