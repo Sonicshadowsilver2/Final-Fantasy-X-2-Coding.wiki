@@ -293,7 +293,7 @@
 |2036F948|"FFX-2.exe"+9FC748|40|Paine: No pressure, huh?|Bevelle - Limbo|Defeat Dark Valefor and Dark Ifrit, but do not defeat Dark Ixion.
 |2036F94B|"FFX-2.exe"+9FC74B|02|Nhadala: Boy, am I glad to see you! I need your help with something.|Bikanel Desert - West
 |2036F957|"FFX-2.exe"+9FC757|40|Rikku: So where's this Marnela, anyways?|Bikanel - Cactuar Nation
-|2036F971|"FFX-2.exe"+9FC771|02| /To be honest, I'd had enough. I wanted to blame them for turning a place like this into a tourist attraction.|Calm Lands - Gorge Bottom
+|2036F971|"FFX-2.exe"+9FC771|02| /To be honest, I'd had enough. I wanted to blame them for turning a place like this into a tourist attraction./ |Calm Lands - Gorge Bottom
 |2036F97D|"FFX-2.exe"+9FC77D|08|Paine: Careful. Someone might answer.|Chamber of the Stolen Fayth
 |2036F989|"FFX-2.exe"+9FC789|20|Kimahri: Yuna must leave.|Gagazet - Mountain Gate
 |2036F996|"FFX-2.exe"+9FC796|02|Garik: Ronso hold anger no longer.|Gagazet - Summit Region
