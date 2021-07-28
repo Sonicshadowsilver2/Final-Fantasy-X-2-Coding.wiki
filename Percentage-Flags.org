@@ -411,9 +411,9 @@
 |203702DD|"FFX-2.exe"+9FD0DD|08|Yaibal: And...I might not be talking to you right now.|Mushroom Rock - HQ Lift|Give the Sphere to New Yevon in Chapter 2.
 |203702EA|"FFX-2.exe"+9FD0EA|01|Nooj: My body is half-machina. I'm kept alive beyond my time.|Youth League HQ - War Room|Give the Sphere to Youth League in Chapter 2, then get Nooj's Sphere from Lucil after getting Episode Complete.
 |203702F6|"FFX-2.exe"+9FD0F6|02|Fa tet nasayncr uh machina cuhsdnucdeuh yht puemd y subanfaybuh! (We did research on machina construction and built a superweapon!)|Djose - Great Hall
-|203702F7|"FFX-2.exe"+9FD0F7|08|Paine: Tell him this:|Djose - Antechamber
-|20370304|"FFX-2.exe"+9FD104|04|Rikku: So...who taught you to speak Al Bhed?|Djose - Great Hall
-|20370306|"FFX-2.exe"+9FD106|01|Paine: What I'm trying to say is that running around with you two has helped me change a lot.|Djose - Great Hall
+|203702F7|"FFX-2.exe"+9FD0F7|08|Paine: Tell him this:|Djose - Antechamber|Defeat Experiment once before it has Attack Lv. 5, Defense Lv. 5, and Special Lv. 5
+|20370304|"FFX-2.exe"+9FD104|04|Rikku: So...who taught you to speak Al Bhed?|Djose - Great Hall|Defeat Experiment again, but with Attack Lv. 5, Defense Lv. 5, and Special Lv. 5
+|20370306|"FFX-2.exe"+9FD106|01|Paine: What I'm trying to say is that running around with you two has helped me change a lot.|Djose - Great Hall|Defeat Experiment again, but with Attack Lv. 5, Defense Lv. 5, and Special Lv. 5
 |2037030F|"FFX-2.exe"+9FD10F|02|Tobli: Yunapalooza was a super smasheriffic success!|Moonflow - South Bank
 |20370310|"FFX-2.exe"+9FD110|80|Tobli: This is a dream. Mine, I mean! Joining everyone's hearts into one ginormous heart!|Moonflow - South Bank|Episode Complete Scenario
 |20370334|"FFX-2.exe"+9FD134|40|Shinra: Sphere waves scattered during the concert caused fiends endemic to this region to rampage.|Thunder Plains - South
@@ -421,7 +421,7 @@
 |20370350|"FFX-2.exe"+9FD150|10| /If only I could have talked like this with my father...or you with yours./ |Thunder Plains - New Cave
 |20370366|"FFX-2.exe"+9FD166|20|*enter room after cutscene at Spring (North)*|Macalania Woods - Spring (South)|Episode Complete Scenario
 |20370367|"FFX-2.exe"+9FD167|04| /I'm not ready to call this just a memory. Not yet./ |Macalania Woods - Spring (South)|Episode Complete Scenario
-|20370373|"FFX-2.exe"+9FD173|02|O'aka: How dare ye drag yer sorry bum back here!|O'aka Episode Complete Scenario
+|20370373|"FFX-2.exe"+9FD173|02|O'aka: How dare ye drag yer sorry bum back here!|Lake Macalania - Agency Front|O'aka Episode Complete Scenario
 |2037037F|"FFX-2.exe"+9FD17F|80|Tobli: Yup-yup! I can taste it in the air! Confrontation, I mean. Guests simply will not come with all this confronting!|Calm Lands - Central|Get 500 Publicity Points with either Open Air, Inc. or Argent, Inc. for a Episode Complete.
 |20370399|"FFX-2.exe"+9FD199|20| /They make a cute couple, don't you think?/ |Calm Lands - Ruin Depths
 |203703A5|"FFX-2.exe"+9FD1A5|02|Gippal: Just got a transmission. Apparently the Guado are conducting a manhunt nearby.|Bikanel Desert - Oasis (Gippal's Sphere)|Catch Rin in Mi'ihen Highroad Mystery to obtain Gippal's Sphere, then watch "Jackasses" in Treasure Spheres.
