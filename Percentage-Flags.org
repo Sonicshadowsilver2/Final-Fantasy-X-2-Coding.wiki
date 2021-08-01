@@ -1,129 +1,129 @@
 * Chapter 1
-| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
-|2036E915|"FFX-2.exe"+9FB715|04|Rikku: Hey! Give it back already!|Luca (Prologue)
-|2036E915|"FFX-2.exe"+9FB715|80|????: Sorry, no time for an encore!|Luca (Prologue)
-|2036E921|"FFX-2.exe"+9FB721|20|Rikku: Hold still!|Luca - Dock 1 (Prologue)
-|2036E92E|"FFX-2.exe"+9FB72E|02|Rikku: Hey, you run too fast!|Luca - Dock 3 (Prologue)
-|2036E92E|"FFX-2.exe"+9FB72E|04|????: You're too slow, little girl.|Luca - Dock 3 (Prologue)
-|2036E92F|"FFX-2.exe"+9FB72F|40|????: That's quite enough sniveling, boys.|Luca - Dock 3 (Prologue)
-|2036E930|"FFX-2.exe"+9FB730|20|Leblanc: But it won't be yours for long, loves!|Luca - Dock 3 (Prologue)
-|2036E930|"FFX-2.exe"+9FB730|40|Leblanc: I won't let you off so easily next time!|Luca - Dock 3 (Prologue)
-|2036E947|"FFX-2.exe"+9FB747|02|Rikku: You sure look like you were enjoying yourself.|Celsius - Bridge
-|2036E953|"FFX-2.exe"+9FB753|20|Rikku: Having fun?|Celsius - Bridge or Shinra's Dossiers (Rikku - Before Chapter 4)
-|2036E954|"FFX-2.exe"+9FB754|80| /This is Paine. I look up to her as a sphere hunter... and also as a friend./ |Celsius - Bridge or Shinra's Dossiers (Paine - Before Chapter 4)
-|2036E955|"FFX-2.exe"+9FB755|20|Brother: Yuna... has my talking... gotten better?|Celsius - Bridge
-|2036E955|"FFX-2.exe"+9FB755|80| /He told me that he practiced just so that he could talk with me more./ |Celsius - Bridge
-|2036E956|"FFX-2.exe"+9FB756|40| /Shinra's an Al Bhed. He's a real whiz kid./ |Celsius - Bridge or Shinra's Dossiers (Shinra)
-|2036E956|"FFX-2.exe"+9FB756|80|Barkeep: Mish Yoona, what can I do for yoo?|Celsius - Cabin or Shinra's Dossiers (Barkeep - Before Meeting Darling in Chapter 5)
-|2036E960|"FFX-2.exe"+9FB760|02|Buddy: Treasure sphere waves! They're coming from those ruins they found at Gagazet.|Celsius - Bridge
-|2036E979|"FFX-2.exe"+9FB779|02| /Sacred Mt. Gagazet. Silent guardian of Zanarkand, city of the dead./ |Floating Ruins - Upper Tier
-|2036E9B7|"FFX-2.exe"+9FB7B7|20|Paine & Rikku: Yuna!|Floating Ruins - Upper Tier
-|2036E9D0|"FFX-2.exe"+9FB7D0|20|Rikku: We're not getting across this way.|Floating Ruins - Upper Tier
-|2036E9E9|"FFX-2.exe"+9FB7E9|20|Brother: What happened? Is Yuna okay?|Floating Ruins - Upper Tier
-|2036E9F6|"FFX-2.exe"+9FB7F6|08|Leblanc: Er, Leblanc. Remember that name well, loves!|Floating Ruins - Upper Tier
-|2036E9F8|"FFX-2.exe"+9FB7F8|02|Leblanc: And this is the thanks I get for going easy on you.|Floating Ruins - Upper Tier
-|2036EA0F|"FFX-2.exe"+9FB80F|02|Logos: You look a tad flushed. Why not stop to catch your breath!|Floating Ruins - Upper Tier or Shinra's Dossiers (Logos)
-|2036EA1B|"FFX-2.exe"+9FB81B|20|Leblanc: You know how I hate the damp!|Floating Ruins - Passage
-|2036EA28|"FFX-2.exe"+9FB828|02|Ormi: Let's show the ladies a nice, warm welcome!|Floating Ruins - Base
-|2036EA34|"FFX-2.exe"+9FB834|20|Leblanc: Would-Would you, would you stop staring!|Floating Ruins - Spire
-|2036EA41|"FFX-2.exe"+9FB841|10|Rikku: It figures we'd run into something like this.|Floating Ruins - Peak
-|2036EA4D|"FFX-2.exe"+9FB84D|40|Leblanc: It's obvious to the trained eye. That sphere's just a dud.|Floating Ruins - Chamber
-|2036EA5A|"FFX-2.exe"+9FB85A|02|Rikku: Brother! Mission complete!|Floating Ruins - Peak
-|2036EDEA|"FFX-2.exe"+9FBBEA|20|Buddy: He said something about Yuna being in trouble, then he just jumped ship.|Celsius - Bridge
-|2036EDF7|"FFX-2.exe"+9FBBF7|08|Yuna: Thank you, Brother.|Celsius - Bridge|Talk to Brother and comfort him before talking to Shinra.
-|2036EE03|"FFX-2.exe"+9FBC03|40|Yuna: Think it's worth anything?|Celsius - Bridge
-|2036EE1C|"FFX-2.exe"+9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin|Talk to Clasko after finishing the Mission at Mushroom Rock Road, choose "The more the merrier!", then talk to him before finishing the Mission at Mi'ihen Highroad in Chapter 2.
-|2036EE29|"FFX-2.exe"+9FBC29|02|Brother: Ehcusehk dydy! Gullwings, du ouun sdydeuhs! (Incoming data! Gullwings, to your stations!|Celsius - Bridge
-|2036EE36|"FFX-2.exe"+9FBC36|10|O'aka: Welcome to O'aka's.|Celsius - Cabin
-|2036EE42|"FFX-2.exe"+9FBC42|02| /This must be how a runaway feels after finally coming home./ |Besaid Village
-|2036EE5B|"FFX-2.exe"+9FBC5B|02|LuLu: Welcome back.|Besaid - House
-|2036EE68|"FFX-2.exe"+9FBC68|01|Rikku: Kimahri said he found it on Mt. Gagazet.|Bevelle - Dungeon
-|2036EE80|"FFX-2.exe"+9FBC80|40|Yuna: Oh, where's Wakka?|Besaid Village
-|2036EE8D|"FFX-2.exe"+9FBC8D|02|Wakka: something wrong?|Besaid - Cave
-|2036EE99|"FFX-2.exe"+9FBC99|20|Brother: This is Brother. You alright, Yuna?|Besaid - Cave
-|2036EEA6|"FFX-2.exe"+9FBCA6|02|Paine: Find a sphere and the fiends appear.|Besaid - Cave
-|2036EEBF|"FFX-2.exe"+9FBCBF|02|Wakka: Find anything?|Besaid - Cave
-|2036EEBF|"FFX-2.exe"+9FBCBF|40|Rikku: So, what sphere were you looking for?|Besaid - Waterfall Way
-|2036EEC2|"FFX-2.exe"+9FBCC2|80|Rikku: That's right, Dad.|Besaid - Waterfall Way
-|2036EEC3|"FFX-2.exe"+9FBCC3|20|Buddy: You read me? You guys about finished down there? Brother's starting to get on my nerves.|Besaid - Waterfall Way
-|2036EEE4|"FFX-2.exe"+9FBCE4|20| /Can you guess where this is? It's Kilika Port./ |Kilika - Dock
-|2036EEF1|"FFX-2.exe"+9FBCF1|02|Barthello: Dona!|Kilika - Residental Area
-|2036EEFD|"FFX-2.exe"+9FBCFD|20|Dona: Well, look who we have here.|Kilika - Dona's House
-|2036EF0A|"FFX-2.exe"+9FBD0A|02| /The Mi'ihen Highroad: where Crusaders once marched towards battle with Sin, while travelers fled from its shadow./ |Highroad - South End
-|2036EF16|"FFX-2.exe"+9FBD16|20|Rikku: It's those creeps again!|Mushroom Rock
-|2036EF23|"FFX-2.exe"+9FBD23|02|????: Good to see you again, Lady Yuna!|Mushroom Rock
-|2036EF26|"FFX-2.exe"+9FBD26|02|Rikku: Yeah! Let's hunt some fiend!|Mushroom Rock
-|2036EF2F|"FFX-2.exe"+9FBD2F|20|Clasko: *sighs*|Mushroom Rock|Talk to Clasko after he shows you the way.
-|2036EF31|"FFX-2.exe"+9FBD31|04|Clasko: I want to find my place! Please, allow me to ride on your airship!|Mushroom Rock|Talk to Clasko after finishing the Mission at Mushroom Rock Road.
-|2036EF3C|"FFX-2.exe"+9FBD3C|02|Yuna: There they are!|Mushroom Rock - Ravine Path
-|2036EF48|"FFX-2.exe"+9FBD48|20|Ormi: This one ain't no good?|Mushroom Rock - Ravine
-|2036EF55|"FFX-2.exe"+9FBD55|02|????: Hey. Long time no see. Remember me?|Mushroom Rock - Ravine
-|2036EF61|"FFX-2.exe"+9FBD61|20| /This is Youth League Headquarters./ |Youth League Headquarters
-|2036EF62|"FFX-2.exe"+9FBD62|02|Maechen: Why, Lady Yuna! I believe it's been fully two years! This calls for a celebration!|Youth League Headquarters
-|2036EF62|"FFX-2.exe"+9FBD62|10|Maechen: These past two years have been truly tumultuous.|Youth League Headquarters
-|2036EF63|"FFX-2.exe"+9FBD63|20|Maechen: The Seekers scoured Spira for ancient spheres, hidden in nooks and crannies over the ages.|Youth League Headquarters
-|2036EF64|"FFX-2.exe"+9FBD64|80|Maechen: The founder of the Seekers was a man by the name of Trema. Before the fall of Sin, Trema had been a priest in the orders of Yevon.|Youth League Headquarters
-|2036EF65|"FFX-2.exe"+9FBD65|80|Maechen: New Yevon would not release its spheres. Yet, surprisingly, a great number of people rallied to its cause.|Youth League Headquarters
-|2036EF66|"FFX-2.exe"+9FBD66|08|Maechen: And the man who united them? It was none other than Nooj, the meyvn- that is, leader-of the Youth League.|Youth League Headquarters
-|2036EF67|"FFX-2.exe"+9FBD67|10|Maechen: Looking at all the young people gathered here to take part in the League's endeavors, I must say that I'm quite envious.|Youth League Headquarters
-|2036EF68|"FFX-2.exe"+9FBD68|08|Maechen: I'd like to shake your hand... if it's not too much trouble.|Youth League Headquarters
-|2036EF68|"FFX-2.exe"+9FBD68|40|Maechen: Oh, thank you. Now this old scholar can go in peace.|Youth League Headquarters
-|2036EF6E|"FFX-2.exe"+9FBD6E|02|????: It's been too long, Lady Yuna.|Youth League Headquarters
-|2036EF70|"FFX-2.exe"+9FBD70|08|Rikku: There sure do seem to be a lot of weirdos around here.|Youth League Headquarters
-|2036EF7A|"FFX-2.exe"+9FBD7A|20|????: Oh, wow! Lady Yuna!|Mushroom Rock - HQ Lift
-|2036EF87|"FFX-2.exe"+9FBD87|02| /After we defeated Sin, people began to distance themselves from the temples./ |Djose Temple
-|2036EF93|"FFX-2.exe"+9FBD93|20|Yuna: Everyone's staring.|Djose Temple
-|2036EFA0|"FFX-2.exe"+9FBDA0|02|Gippal: E ryva ymnayto ehdanveafat (I have already interviewed) three people. |Djose - Great Hall
-|2036EFA0|"FFX-2.exe"+9FBDA0|40|Gippal: You, uh, here for an interview?|Djose - Great Hall
-|2036EFAC|"FFX-2.exe"+9FBDAC|20|Gippal: Never been this close to a celebrity before.|Djose - Pilgrimage Road
-|2036EFC5|"FFX-2.exe"+9FBDC5|20| /Spira's landscape really hasn't changed much since then./ |Moonflow - South Bank
-|2036EFD2|"FFX-2.exe"+9FBDD2|02|Tobli: On this spot, I'll be sponsoring an extraordinary show! Do, do come! Oh, and I'm Tobli.|Moonflow - South Bank or Shinra's Dossiers (Tobli)
-|2036F005|"FFX-2.exe"+9FBE05|04|Tobli: It's such a good fuzzy feeling, meeting reliable people persons such as yourselves. Yessiree.|Moonflow - South Bank
-|2036F036|"FFX-2.exe"+9FBE36|02| /Guadosalam, home of the Guado. You remember, right?/ |Guadosalam
-|2036F042|"FFX-2.exe"+9FBE42|20| /The Farplane: a place that unites the living with their memory of the dead./ |Guadosalam
-|2036F04F|"FFX-2.exe"+9FBE4F|04| /Guess what! Rikku finally overcame her fear of thunder./ |Thunder Plains - South
-|2036F05B|"FFX-2.exe"+9FBE5B|20| /It's been two years since the fayth in Macalania Temple disappeared./ |Macalania Woods - South
-|2036F05B|"FFX-2.exe"+9FBE5B|80|Tromell: Oh, High Summoner Yuna. Forgive me for the grief I have caused you.|Macalania Woods - Spring (North)
-|2036F05C|"FFX-2.exe"+9FBE5C|10|Tromell: Many Ronso lost their lives at the hands of Lord Seymour.|Macalania Woods - Spring (North)
-|2036F05D|"FFX-2.exe"+9FBE5D|20|Tromell: Ah, well, what brings the high summoner to these woods?|Macalania Woods - Spring (North)
-|2036F068|"FFX-2.exe"+9FBE68|02|Rikku: O'aka XXIII! Where are you?|Macalania Woods - Lake Road
-|2036F074|"FFX-2.exe"+9FBE74|20|O'aka XXIII: *laughs*|Macalania Woods - Campsite
-|2036F081|"FFX-2.exe"+9FBE81|02|Bayra: The woods will soon be no more.|Macalania Woods - South
-|2036F08D|"FFX-2.exe"+9FBE8D|20|Donga: The end has come faster than I thought.|Macalania Woods - Spring (South)
-|2036F09A|"FFX-2.exe"+9FBE9A|02|Pukutak: Oh me, oh my, what did you say?|Macalania Woods - North
-|2036F0A6|"FFX-2.exe"+9FBEA6|20|Frana es ra?|Lake Macalania - Agency Front
-|2036F0BF|"FFX-2.exe"+9FBEBF|20| /Bevelle remains at the heart of Spira, even today. It's also the place where I was born./ |Highbridge
-|2036F0CC|"FFX-2.exe"+9FBECC|02|Oh! The high summoner!|Bevelle - Central
-|2036F0CD|"FFX-2.exe"+9FBECD|20|Baralai: A pleasure, Lady Yuna. I am Baralai, Praetor of New Yevon.|Bevelle - Central or Shinra's Dossiers (Baralai - Before Chapter 4)
-|2036F0D8|"FFX-2.exe"+9FBED8|20| /Bikanel Island./ |Bikanel Desert - West
-|2036F10A|"FFX-2.exe"+9FBF0A|20|Muugs mega drao yna cusehk du. (Looks like they are coming to.)|Bikanel Desert - West
-|2036F123|"FFX-2.exe"+9FBF23|20|Nhadala: I'm busy, so make it fast, okay? I've got lots to excavate and no one to do it.|Bikanel Desert - West
-|2036F13C|"FFX-2.exe"+9FBF3C|20|Nhadala: Just what we needed! You're good.|Bikanel Desert - West
-|2036F155|"FFX-2.exe"+9FBF55|20| /The Calm Lands./ |Calm Lands - South
-|2036F162|"FFX-2.exe"+9FBF62|02| /The Ronso still live here on Mt. Gagazet./ |Gagazet - Mountain Gate
-|2036F16E|"FFX-2.exe"+9FBF6E|40|Kimahri: Yuna look well. Kimahri glad.|Gagazet - Mountain Gate
-|2036F194|"FFX-2.exe"+9FBF94|02|Rikku: *stops giggling*|Kilika - Dock
-|2036F1A0|"FFX-2.exe"+9FBFA0|20|Yuna: These are all sphere hunters?|Kilika - Residental Area
-|2036F1A1|"FFX-2.exe"+9FBFA1|10|Nooj: An important sphere is hidden in Kilika Temple. A sphere documenting the true history of Spira.|Kilika - Residental Area
-|2036F1B9|"FFX-2.exe"+9FBFB9|20|Which is why I keep telling you...|Kilika - Pilgrimage Road
-|2036F1BA|"FFX-2.exe"+9FBFBA|40|Rikku: How you like that?|Kilika - Pilgrimage Road
-|2036F1C6|"FFX-2.exe"+9FBFC6|02| /This is where we sat that night, the seven of us. I've never talked about it. I didn't want to share my memories./ |Zanarkand Ruins
-|2036F1D2|"FFX-2.exe"+9FBFD2|20|????: Yuna?|Zanarkand Ruins
-|2036F1DF|"FFX-2.exe"+9FBFDF|02|????: Taro, Hana, you ready?|Dome or Shinra's Dossiers (Pacce)
-|2036F1EB|"FFX-2.exe"+9FBFEB|20|Come in. Come in. Do you read me?|Dome - Interior
-|2036F1F8|"FFX-2.exe"+9FBFF8|02|Rikku: Um, the clue is "monkey," right?|Dome - Cloister of Trials
-|2036F204|"FFX-2.exe"+9FC004|20|Cid: Welcome!|Dome - Chamber of the Fayth or Shinra's Dossiers (Cid)
-|2036F211|"FFX-2.exe"+9FC011|02| /Two years ago, we cast off our beliefs here./ |Dome - The Beyond
-|2036F214|"FFX-2.exe"+9FC014|08|Isaaru: My job. I bring excitement to those who've come to see this sacred place.|Dome - The Beyond
-|2036F22A|"FFX-2.exe"+9FC02A|08|Paine: How about "kick...its...ass."|Dome - Treasure Chamber
-|2036F237|"FFX-2.exe"+9FC037|02| /I couldn't bring myself to tell them it was just an impostor./ |Luca - Outskirts
-|2036F243|"FFX-2.exe"+9FC043|02| /Believe it or not, this was the easy part!/ |Luca - Dock 3
-|2036F250|"FFX-2.exe"+9FC050|80| /The plan was to sneak into the impostor's concert and recover the Garment Grid./ |Luca - Outskirts
-|2036F269|"FFX-2.exe"+9FC069|08| /Did I do it because I couldn't turn him down, or because the conversation was over before I had the chance?/ |Luca - Square
-|2036F28E|"FFX-2.exe"+9FC08E|02| /I hadn't heard from Rikku or Paine, so I didn't know what to do.../ |Luca - Dock 1
-|2036F28E|"FFX-2.exe"+9FC08E|10| /Rikku sure was having fun./ |Luca - Dock 2|Talk to the Moogle before fighting Ormi & Logos during the Prologue.
-|2036F2A7|"FFX-2.exe"+9FC0A7|80| /So this is my life now./ |Luca - Dock 3
-|2036F2B3|"FFX-2.exe"+9FC0B3|20|Rin: Ah, the Lady Yuna.|Stadium - Basement A or Shinra's Dossiers (Rin)
+| *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements* | *Total Percentage*
+|2036E915|"FFX-2.exe"+9FB715|04|Rikku: Hey! Give it back already!|Luca (Prologue)||0.2%
+|2036E915|"FFX-2.exe"+9FB715|80|????: Sorry, no time for an encore!|Luca (Prologue)||0.4%
+|2036E921|"FFX-2.exe"+9FB721|20|Rikku: Hold still!|Luca - Dock 1 (Prologue)||0.6%
+|2036E92E|"FFX-2.exe"+9FB72E|02|Rikku: Hey, you run too fast!|Luca - Dock 3 (Prologue)||0.8%
+|2036E92E|"FFX-2.exe"+9FB72E|04|????: You're too slow, little girl.|Luca - Dock 3 (Prologue)||1.0%
+|2036E92F|"FFX-2.exe"+9FB72F|40|????: That's quite enough sniveling, boys.|Luca - Dock 3 (Prologue)||1.2%
+|2036E930|"FFX-2.exe"+9FB730|20|Leblanc: But it won't be yours for long, loves!|Luca - Dock 3 (Prologue)||1.4%
+|2036E930|"FFX-2.exe"+9FB730|40|Leblanc: I won't let you off so easily next time!|Luca - Dock 3 (Prologue)||1.6%
+|2036E947|"FFX-2.exe"+9FB747|02|Rikku: You sure look like you were enjoying yourself.|Celsius - Bridge||1.8%
+|2036E953|"FFX-2.exe"+9FB753|20|Rikku: Having fun?|Celsius - Bridge or Shinra's Dossiers (Rikku - Before Chapter 4)||2.0%
+|2036E954|"FFX-2.exe"+9FB754|80| /This is Paine. I look up to her as a sphere hunter... and also as a friend./ |Celsius - Bridge or Shinra's Dossiers (Paine - Before Chapter 4)||2.2%
+|2036E955|"FFX-2.exe"+9FB755|20|Brother: Yuna... has my talking... gotten better?|Celsius - Bridge||2.4%
+|2036E955|"FFX-2.exe"+9FB755|80| /He told me that he practiced just so that he could talk with me more./ |Celsius - Bridge||2.6%
+|2036E956|"FFX-2.exe"+9FB756|40| /Shinra's an Al Bhed. He's a real whiz kid./ |Celsius - Bridge or Shinra's Dossiers (Shinra)||2.8%
+|2036E956|"FFX-2.exe"+9FB756|80|Barkeep: Mish Yoona, what can I do for yoo?|Celsius - Cabin or Shinra's Dossiers (Barkeep - Before Meeting Darling in Chapter 5)||3.0%
+|2036E960|"FFX-2.exe"+9FB760|02|Buddy: Treasure sphere waves! They're coming from those ruins they found at Gagazet.|Celsius - Bridge||3.2%
+|2036E979|"FFX-2.exe"+9FB779|02| /Sacred Mt. Gagazet. Silent guardian of Zanarkand, city of the dead./ |Floating Ruins - Upper Tier||3.4%
+|2036E9B7|"FFX-2.exe"+9FB7B7|20|Paine & Rikku: Yuna!|Floating Ruins - Upper Tier||3.6%
+|2036E9D0|"FFX-2.exe"+9FB7D0|20|Rikku: We're not getting across this way.|Floating Ruins - Upper Tier||3.8%
+|2036E9E9|"FFX-2.exe"+9FB7E9|20|Brother: What happened? Is Yuna okay?|Floating Ruins - Upper Tier||4.0%
+|2036E9F6|"FFX-2.exe"+9FB7F6|08|Leblanc: Er, Leblanc. Remember that name well, loves!|Floating Ruins - Upper Tier||4.2%
+|2036E9F8|"FFX-2.exe"+9FB7F8|02|Leblanc: And this is the thanks I get for going easy on you.|Floating Ruins - Upper Tier||4.4%
+|2036EA0F|"FFX-2.exe"+9FB80F|02|Logos: You look a tad flushed. Why not stop to catch your breath!|Floating Ruins - Upper Tier or Shinra's Dossiers (Logos)||4.6%
+|2036EA1B|"FFX-2.exe"+9FB81B|20|Leblanc: You know how I hate the damp!|Floating Ruins - Passage||4.8%
+|2036EA28|"FFX-2.exe"+9FB828|02|Ormi: Let's show the ladies a nice, warm welcome!|Floating Ruins - Base||5.0%
+|2036EA34|"FFX-2.exe"+9FB834|20|Leblanc: Would-Would you, would you stop staring!|Floating Ruins - Spire||5.2%
+|2036EA41|"FFX-2.exe"+9FB841|10|Rikku: It figures we'd run into something like this.|Floating Ruins - Peak||5.4%
+|2036EA4D|"FFX-2.exe"+9FB84D|40|Leblanc: It's obvious to the trained eye. That sphere's just a dud.|Floating Ruins - Chamber||5.6%
+|2036EA5A|"FFX-2.exe"+9FB85A|02|Rikku: Brother! Mission complete!|Floating Ruins - Peak||5.8%
+|2036EDEA|"FFX-2.exe"+9FBBEA|20|Buddy: He said something about Yuna being in trouble, then he just jumped ship.|Celsius - Bridge||6.0%
+|2036EDF7|"FFX-2.exe"+9FBBF7|08|Yuna: Thank you, Brother.|Celsius - Bridge|Talk to Brother and comfort him before talking to Shinra.|6.2%
+|2036EE03|"FFX-2.exe"+9FBC03|40|Yuna: Think it's worth anything?|Celsius - Bridge||6.4%
+|2036EE1C|"FFX-2.exe"+9FBC1C|20|Clasko: Why won't the room stop shaking?|Celsius - Cabin|Talk to Clasko after finishing the Mission at Mushroom Rock Road, choose "The more the merrier!", then talk to him before finishing the Mission at Mi'ihen Highroad in Chapter 2.|6.6%
+|2036EE29|"FFX-2.exe"+9FBC29|02|Brother: Ehcusehk dydy! Gullwings, du ouun sdydeuhs! (Incoming data! Gullwings, to your stations!|Celsius - Bridge||6.8%
+|2036EE36|"FFX-2.exe"+9FBC36|10|O'aka: Welcome to O'aka's.|Celsius - Cabin||7.0%
+|2036EE42|"FFX-2.exe"+9FBC42|02| /This must be how a runaway feels after finally coming home./ |Besaid Village||7.2%
+|2036EE5B|"FFX-2.exe"+9FBC5B|02|LuLu: Welcome back.|Besaid - House||7.4%
+|2036EE68|"FFX-2.exe"+9FBC68|01|Rikku: Kimahri said he found it on Mt. Gagazet.|Bevelle - Dungeon||7.6%
+|2036EE80|"FFX-2.exe"+9FBC80|40|Yuna: Oh, where's Wakka?|Besaid Village||7.8%
+|2036EE8D|"FFX-2.exe"+9FBC8D|02|Wakka: something wrong?|Besaid - Cave||8.0%
+|2036EE99|"FFX-2.exe"+9FBC99|20|Brother: This is Brother. You alright, Yuna?|Besaid - Cave||8.2%
+|2036EEA6|"FFX-2.exe"+9FBCA6|02|Paine: Find a sphere and the fiends appear.|Besaid - Cave||8.4%
+|2036EEBF|"FFX-2.exe"+9FBCBF|02|Wakka: Find anything?|Besaid - Cave||8.6%
+|2036EEBF|"FFX-2.exe"+9FBCBF|40|Rikku: So, what sphere were you looking for?|Besaid - Waterfall Way||8.8%
+|2036EEC2|"FFX-2.exe"+9FBCC2|80|Rikku: That's right, Dad.|Besaid - Waterfall Way||9.0%
+|2036EEC3|"FFX-2.exe"+9FBCC3|20|Buddy: You read me? You guys about finished down there? Brother's starting to get on my nerves.|Besaid - Waterfall Way||9.2%
+|2036EEE4|"FFX-2.exe"+9FBCE4|20| /Can you guess where this is? It's Kilika Port./ |Kilika - Dock||9.4%
+|2036EEF1|"FFX-2.exe"+9FBCF1|02|Barthello: Dona!|Kilika - Residential Area||9.6%
+|2036EEFD|"FFX-2.exe"+9FBCFD|20|Dona: Well, look who we have here.|Kilika - Dona's House||9.8%
+|2036EF0A|"FFX-2.exe"+9FBD0A|02| /The Mi'ihen Highroad: where Crusaders once marched towards battle with Sin, while travelers fled from its shadow./ |Highroad - South End||10.0%
+|2036EF16|"FFX-2.exe"+9FBD16|20|Rikku: It's those creeps again!|Mushroom Rock||10.2%
+|2036EF23|"FFX-2.exe"+9FBD23|02|????: Good to see you again, Lady Yuna!|Mushroom Rock||10.4%
+|2036EF26|"FFX-2.exe"+9FBD26|02|Rikku: Yeah! Let's hunt some fiend!|Mushroom Rock||10.6%
+|2036EF2F|"FFX-2.exe"+9FBD2F|20|Clasko: *sighs*|Mushroom Rock|Talk to Clasko after he shows you the way.|10.8%
+|2036EF31|"FFX-2.exe"+9FBD31|04|Clasko: I want to find my place! Please, allow me to ride on your airship!|Mushroom Rock|Talk to Clasko after finishing the Mission at Mushroom Rock Road.|11.0%
+|2036EF3C|"FFX-2.exe"+9FBD3C|02|Yuna: There they are!|Mushroom Rock - Ravine Path||11.2%
+|2036EF48|"FFX-2.exe"+9FBD48|20|Ormi: This one ain't no good?|Mushroom Rock - Ravine||11.4%
+|2036EF55|"FFX-2.exe"+9FBD55|02|????: Hey. Long time no see. Remember me?|Mushroom Rock - Ravine||11.6%
+|2036EF61|"FFX-2.exe"+9FBD61|20| /This is Youth League Headquarters./ |Youth League Headquarters||11.8%
+|2036EF62|"FFX-2.exe"+9FBD62|02|Maechen: Why, Lady Yuna! I believe it's been fully two years! This calls for a celebration!|Youth League Headquarters||12.0%
+|2036EF62|"FFX-2.exe"+9FBD62|10|Maechen: These past two years have been truly tumultuous.||Youth League Headquarters|12.2%
+|2036EF63|"FFX-2.exe"+9FBD63|20|Maechen: The Seekers scoured Spira for ancient spheres, hidden in nooks and crannies over the ages.|Youth League Headquarters||12.4%
+|2036EF64|"FFX-2.exe"+9FBD64|80|Maechen: The founder of the Seekers was a man by the name of Trema. Before the fall of Sin, Trema had been a priest in the orders of Yevon.|Youth League Headquarters||12.6%
+|2036EF65|"FFX-2.exe"+9FBD65|80|Maechen: New Yevon would not release its spheres. Yet, surprisingly, a great number of people rallied to its cause.|Youth League Headquarters||12.8%
+|2036EF66|"FFX-2.exe"+9FBD66|08|Maechen: And the man who united them? It was none other than Nooj, the meyvn- that is, leader-of the Youth League.|Youth League Headquarters||13.0%
+|2036EF67|"FFX-2.exe"+9FBD67|10|Maechen: Looking at all the young people gathered here to take part in the League's endeavors, I must say that I'm quite envious.|Youth League Headquarters||13.2%
+|2036EF68|"FFX-2.exe"+9FBD68|08|Maechen: I'd like to shake your hand... if it's not too much trouble.|Youth League Headquarters||13.4%
+|2036EF68|"FFX-2.exe"+9FBD68|40|Maechen: Oh, thank you. Now this old scholar can go in peace.|Youth League Headquarters||13.6%
+|2036EF6E|"FFX-2.exe"+9FBD6E|02|????: It's been too long, Lady Yuna.|Youth League Headquarters||13.8%
+|2036EF70|"FFX-2.exe"+9FBD70|08|Rikku: There sure do seem to be a lot of weirdos around here.|Youth League Headquarters||14.0%
+|2036EF7A|"FFX-2.exe"+9FBD7A|20|????: Oh, wow! Lady Yuna!|Mushroom Rock - HQ Lift||14.2%
+|2036EF87|"FFX-2.exe"+9FBD87|02| /After we defeated Sin, people began to distance themselves from the temples./ |Djose Temple||14.4%
+|2036EF93|"FFX-2.exe"+9FBD93|20|Yuna: Everyone's staring.|Djose Temple||14.6%
+|2036EFA0|"FFX-2.exe"+9FBDA0|02|Gippal: E ryva ymnayto ehdanveafat (I have already interviewed) three people. |Djose - Great Hall||13.0%
+|2036EFA0|"FFX-2.exe"+9FBDA0|40|Gippal: You, uh, here for an interview?|Djose - Great Hall||14.8%
+|2036EFAC|"FFX-2.exe"+9FBDAC|20|Gippal: Never been this close to a celebrity before.|Djose - Pilgrimage Road||15.0%
+|2036EFC5|"FFX-2.exe"+9FBDC5|20| /Spira's landscape really hasn't changed much since then./ |Moonflow - South Bank||15.2%
+|2036EFD2|"FFX-2.exe"+9FBDD2|02|Tobli: On this spot, I'll be sponsoring an extraordinary show! Do, do come! Oh, and I'm Tobli.|Moonflow - South Bank or Shinra's Dossiers (Tobli)||15.4%
+|2036F005|"FFX-2.exe"+9FBE05|04|Tobli: It's such a good fuzzy feeling, meeting reliable people persons such as yourselves. Yessiree.|Moonflow - South Bank||15.6%
+|2036F036|"FFX-2.exe"+9FBE36|02| /Guadosalam, home of the Guado. You remember, right?/ |Guadosalam||15.8%
+|2036F042|"FFX-2.exe"+9FBE42|20| /The Farplane: a place that unites the living with their memory of the dead./ |Guadosalam||16.0%
+|2036F04F|"FFX-2.exe"+9FBE4F|04| /Guess what! Rikku finally overcame her fear of thunder./ |Thunder Plains - South||16.2%
+|2036F05B|"FFX-2.exe"+9FBE5B|20| /It's been two years since the fayth in Macalania Temple disappeared./ |Macalania Woods - South||16.4%
+|2036F05B|"FFX-2.exe"+9FBE5B|80|Tromell: Oh, High Summoner Yuna. Forgive me for the grief I have caused you.|Macalania Woods - Spring (North)||16.6%
+|2036F05C|"FFX-2.exe"+9FBE5C|10|Tromell: Many Ronso lost their lives at the hands of Lord Seymour.|Macalania Woods - Spring (North)||16.8%
+|2036F05D|"FFX-2.exe"+9FBE5D|20|Tromell: Ah, well, what brings the high summoner to these woods?|Macalania Woods - Spring (North)||17.0%
+|2036F068|"FFX-2.exe"+9FBE68|02|Rikku: O'aka XXIII! Where are you?|Macalania Woods - Lake Road||17.2%
+|2036F074|"FFX-2.exe"+9FBE74|20|O'aka XXIII: *laughs*|Macalania Woods - Campsite||17.4%
+|2036F081|"FFX-2.exe"+9FBE81|02|Bayra: The woods will soon be no more.|Macalania Woods - South||17.6%
+|2036F08D|"FFX-2.exe"+9FBE8D|20|Donga: The end has come faster than I thought.|Macalania Woods - Spring (South)||17.8%
+|2036F09A|"FFX-2.exe"+9FBE9A|02|Pukutak: Oh me, oh my, what did you say?|Macalania Woods - North||18.0%
+|2036F0A6|"FFX-2.exe"+9FBEA6|20|Frana es ra?|Lake Macalania - Agency Front||18.2%
+|2036F0BF|"FFX-2.exe"+9FBEBF|20| /Bevelle remains at the heart of Spira, even today. It's also the place where I was born./ |Highbridge||18.4%
+|2036F0CC|"FFX-2.exe"+9FBECC|02|Oh! The high summoner!|Bevelle - Central||18.6%
+|2036F0CD|"FFX-2.exe"+9FBECD|20|Baralai: A pleasure, Lady Yuna. I am Baralai, Praetor of New Yevon.|Bevelle - Central or Shinra's Dossiers (Baralai - Before Chapter 4)||18.8%
+|2036F0D8|"FFX-2.exe"+9FBED8|20| /Bikanel Island./ |Bikanel Desert - West||19.0%
+|2036F10A|"FFX-2.exe"+9FBF0A|20|Muugs mega drao yna cusehk du. (Looks like they are coming to.)|Bikanel Desert - West||19.2%
+|2036F123|"FFX-2.exe"+9FBF23|20|Nhadala: I'm busy, so make it fast, okay? I've got lots to excavate and no one to do it.|Bikanel Desert - West||19.4%
+|2036F13C|"FFX-2.exe"+9FBF3C|20|Nhadala: Just what we needed! You're good.|Bikanel Desert - West||19.6%
+|2036F155|"FFX-2.exe"+9FBF55|20| /The Calm Lands./ |Calm Lands - South||19.8%
+|2036F162|"FFX-2.exe"+9FBF62|02| /The Ronso still live here on Mt. Gagazet./ |Gagazet - Mountain Gate||20.0%
+|2036F16E|"FFX-2.exe"+9FBF6E|40|Kimahri: Yuna look well. Kimahri glad.|Gagazet - Mountain Gate||20.2%
+|2036F194|"FFX-2.exe"+9FBF94|02|Rikku: *stops giggling*|Kilika - Dock||20.4%
+|2036F1A0|"FFX-2.exe"+9FBFA0|20|Yuna: These are all sphere hunters?|Kilika - Residential Area||20.6%
+|2036F1A1|"FFX-2.exe"+9FBFA1|10|Nooj: An important sphere is hidden in Kilika Temple. A sphere documenting the true history of Spira.|Kilika - Residential Area||20.8%
+|2036F1B9|"FFX-2.exe"+9FBFB9|20|Which is why I keep telling you...|Kilika - Pilgrimage Road||21.0%
+|2036F1BA|"FFX-2.exe"+9FBFBA|40|Rikku: How you like that?|Kilika - Pilgrimage Road||21.2%
+|2036F1C6|"FFX-2.exe"+9FBFC6|02| /This is where we sat that night, the seven of us. I've never talked about it. I didn't want to share my memories./ |Zanarkand Ruins||21.4%
+|2036F1D2|"FFX-2.exe"+9FBFD2|20|????: Yuna?|Zanarkand Ruins||21.6%
+|2036F1DF|"FFX-2.exe"+9FBFDF|02|????: Taro, Hana, you ready?|Dome or Shinra's Dossiers (Pacce)||21.8%
+|2036F1EB|"FFX-2.exe"+9FBFEB|20|Come in. Come in. Do you read me?|Dome - Interior||22.0%
+|2036F1F8|"FFX-2.exe"+9FBFF8|02|Rikku: Um, the clue is "monkey," right?|Dome - Cloister of Trials||22.2%
+|2036F204|"FFX-2.exe"+9FC004|20|Cid: Welcome!|Dome - Chamber of the Fayth or Shinra's Dossiers (Cid)||22.4%
+|2036F211|"FFX-2.exe"+9FC011|02| /Two years ago, we cast off our beliefs here./ |Dome - The Beyond||22.6%
+|2036F214|"FFX-2.exe"+9FC014|08|Isaaru: My job. I bring excitement to those who've come to see this sacred place.|Dome - The Beyond||22.8%
+|2036F22A|"FFX-2.exe"+9FC02A|08|Paine: How about "kick...its...ass."|Dome - Treasure Chamber||23.0%
+|2036F237|"FFX-2.exe"+9FC037|02| /I couldn't bring myself to tell them it was just an impostor./ |Luca - Outskirts||23.2%
+|2036F243|"FFX-2.exe"+9FC043|02| /Believe it or not, this was the easy part!/ |Luca - Dock 3||23.4%
+|2036F250|"FFX-2.exe"+9FC050|80| /The plan was to sneak into the impostor's concert and recover the Garment Grid./ |Luca - Outskirts||23.6%
+|2036F269|"FFX-2.exe"+9FC069|08| /Did I do it because I couldn't turn him down, or because the conversation was over before I had the chance?/ |Luca - Square||23.8%
+|2036F28E|"FFX-2.exe"+9FC08E|02| /I hadn't heard from Rikku or Paine, so I didn't know what to do.../ |Luca - Dock 1||24.0%
+|2036F28E|"FFX-2.exe"+9FC08E|10| /Rikku sure was having fun./ |Luca - Dock 2|Talk to the Moogle before fighting Ormi & Logos during the Prologue.|24.2%
+|2036F2A7|"FFX-2.exe"+9FC0A7|80| /So this is my life now./ |Luca - Dock 3||24.4%
+|2036F2B3|"FFX-2.exe"+9FC0B3|20|Rin: Ah, the Lady Yuna.|Stadium - Basement A or Shinra's Dossiers (Rin)||24.6%
 
 * Chapter 2
 | *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
@@ -258,7 +258,7 @@
 |2036F812|"FFX-2.exe"+9FC612|40|Beclem: I see.|Besaid - Great Hall
 |2036F814|"FFX-2.exe"+9FC614|80|Wakka: Fiends ever come out of the temple again, I may really have to burn it.|Besaid Village
 |2036F81F|"FFX-2.exe"+9FC61F|02|Dona: My, my, my, my... What brings you here?|Kilika - Dona's House
-|2036F82B|"FFX-2.exe"+9FC62B|20|Rikku: I think it's working!|Kilika - Residental Area
+|2036F82B|"FFX-2.exe"+9FC62B|20|Rikku: I think it's working!|Kilika - Residential Area
 |2036F838|"FFX-2.exe"+9FC638|04|Yuna: "Walk the treetops..."|Kilika Woods
 |2036F851|"FFX-2.exe"+9FC651|04|Barthello: I'll be okay.|Kilika - Trials
 |2036F85D|"FFX-2.exe"+9FC65D|40|Paine: An aeon?|Kilika - Antechamber
@@ -363,9 +363,44 @@
 * Chapter 4 (CommSpheres)
 | *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
 |203706DE|"FFX-2.exe"+9FD4DE|02|Wakka: Hey, Yuna. How you been, huh?|Besaid Village
+|203706F7|"FFX-2.exe"+9FD4F7|02|Yuna: Is it time?|Besaid Village
+|2037071C|"FFX-2.exe"+9FD51C|20|Beclem: Take my eyes off you for one minute, and you're playing ball.|Besaid Village
+|20370735|"FFX-2.exe"+9FD535|40|Beclem: You've probably heard, but I've been called back to Youth League headquarters.|Besaid Village
+|20370742|"FFX-2.exe"+9FD542|20|Lulu: Shame on you, Yuna.|Besaid Village
 |20370780|"FFX-2.exe"+9FD580|20|Dona: Well, that's Kilika Port for you.|Kilika - Dona's House
-|203707FD|"FFX-2.exe"+9FD5FD|80|Yaibal: Actually, we've received some unconfirmed reports...|Youth League Headquarters|Give the Sphere to Youth League in Chapter 2.
+|2037078D|"FFX-2.exe"+9FD58D|08|Barthello: But without Baralai, everyone is uneasy.|Kilika Temple
+|203707B2|"FFX-2.exe"+9FD5B2|20|Dona: Without you, the house seems so empty. I can't bear it.|Kilika - Dona's House
+|203707CB|"FFX-2.exe"+9FD5CB|20|Dona: The balloons are sure to reach the temple.|Kilika - Residential Area
+|203707E4|"FFX-2.exe"+9FD5E4|40|Barthello: These are some balloons that Dona sent us.|Kilika Temple
+|203707F1|"FFX-2.exe"+9FD5F1|08|Rin: Lately a number of strange events have been occurring here on the Highroad.|Highroad - Agency, Front
+|203707F2|"FFX-2.exe"+9FD5F2|08|Rin: I have placed a number of modified CommSpheres along the Highroad for use in our investigation.|Highroad - Agency, Front
+|203707FD|"FFX-2.exe"+9FD5FD|80|Yaibal: Actually, we've received some unconfirmed reports of trouble brewing in Bevelle.|Youth League Headquarters|Give the Sphere to Youth League in Chapter 2.
+|20370816|"FFX-2.exe"+9FD616|80|Lucil: The League has no intention of starting a war.|Youth League Headquarters|Give the Sphere to Youth League in Chapter 2.
+|20370823|"FFX-2.exe"+9FD623|08|Yuna: You could sneak out and come?|Youth League Headquarters|Give the Sphere to Youth League in Chapter 2.
+|20370861|"FFX-2.exe"+9FD661|20|Drehks yna kaddehk cnywo, pud fa yna rumtehk dra vund rana. (Things are getting crazy, but we are holding the fort here.)|Djose - Great Hall
+|20370893|"FFX-2.exe"+9FD693|20|Elma: Ohh! I heard you the first time!|Moonflow - South Bank
+|203708B9|"FFX-2.exe"+9FD6B9|08|Ormi: Yup, she just up and left. Went out lookin' for clues to what happened to Nooj.|Guadosalam
+|203708DF|"FFX-2.exe"+9FD6DF|01|Back then we was workin' for those Yevon creeps. Me and Logos was forced to do all their dirty work. Eh, those were bad times.|Guadosalam
+|2037092A|"FFX-2.exe"+9FD72A|01|Shinra: Yes, with my latest invention: the ChocoPorter.|Thunder Plains - South
+|20370943|"FFX-2.exe"+9FD743|02|Bayra: The fayth that protected Spira are not immune to the forces of destruction.|Macalania Woods - South
+|2037095B|"FFX-2.exe"+9FD75B|20|O'aka: Hello! O'aka, at your service!|Lake Macalania - Agency Front
+|20370968|"FFX-2.exe"+9FD768|10|O'aka: I swear on the O'aka name, I'd have been sellin' tickets hand over fist for ye.|Lake Macalania - Agency Front
 |20370981|"FFX-2.exe"+9FD781|04|Maroda: Well, for one, I'm running reconnaissance on New Yevon.|Highbridge
+|203709A8|"FFX-2.exe"+9FD7A8|08|Shinra: I wish I could play sometime too.|Highbridge|Give the Sphere to New Yevon in Chapter 2.
+|203709BF|"FFX-2.exe"+9FD7BF|80|Nhadala: But one thing... Lately there's been a pretty nasty fiend wandering in the desert.|Bikanel Desert - Oasis
+|20370A6F|"FFX-2.exe"+9FD86F|01|Clasko: You're a good boy, aren't you? Good boy! Oh, yes you are.|Calm Lands - Ruins
+|20370A87|"FFX-2.exe"+9FD887|20|Yuna: Hey, Kimahri! I'm going to be in a concert!|Gagazet - Mountain Gate
+|20370B05|"FFX-2.exe"+9FD905|01|Tobli: Ahh! That really hit the spot!|Gagazet - Fayth Scar (Hot Springs)
+|20370B06|"FFX-2.exe"+9FD906|08|Buddy: So, uh, where to, kids?|Celsius - Deck|See Buddy at Gagazet - Fayth Scar (Hot Springs) through CommSphere, then exit as soon as Brother talks.
+|20370B07|"FFX-2.exe"+9FD907|01|O'aka: Welcome to O'aka's. ♪|Gagazet - Fayth Scar (Hot Springs)
+|20370B09|"FFX-2.exe"+9FD909|01|Isaaru: Maroda, may I have a word with you?|Gagazet - Fayth Scar (Hot Springs)
+|20370B09|"FFX-2.exe"+9FD909|08|Elma: I dunno. Why would I know what he's up to?|Gagazet - Fayth Scar (Hot Springs)
+|20370B09|"FFX-2.exe"+9FD909|80|Maechen: Sacred Mt. Gagazet.|Gagazet - Fayth Scar (Hot Springs)
+|20370B0C|"FFX-2.exe"+9FD90C|20|Nhadala: Listen, Cid. It might be cliche, but times really are changing.|Gagazet - Fayth Scar (Hot Springs)
+|20370B0C|"FFX-2.exe"+9FD90C|80|Dona: My, my, my, my...|Gagazet - Fayth Scar (Hot Springs)
+|20370B11|"FFX-2.exe"+9FD911|08|Isaaru: The Hypello told me the news. You're having a concert?|Zanarkand Ruins
+|20370B1F|"FFX-2.exe"+9FD91F|01|Isaaru: I wonder what I'm supposed to be protecting. Hmm...|Zanarkand Ruins
+|20370B43|"FFX-2.exe"+9FD943|08|But I figure once blitzball season starts up, everything'll be just fine.|Luca - Dock 3
 
 * Chapter 5
 | *PS2 (NTSC-U) Address* | *PC Address* | *Value* | *Dialogue Line* | *Location* | *Requirements*
@@ -379,7 +414,7 @@
 |203701A5|"FFX-2.exe"+9FCFA5|80|Wakka: I chose a name. His name is Vidina.|Besaid Village (Night)|Episode Complete Scenario
 |203701A7|"FFX-2.exe"+9FCFA7|40|Wakka: But you know, in the end I'm just me.|Besaid Village (Night)|Episode Complete Scenario
 |203701A9|"FFX-2.exe"+9FCFA9|08|Rikku: They're in their own little world.|Besaid Village (Night)|Episode Complete Scenario
-|203701B2|"FFX-2.exe"+9FCFB2|01|Dona: New Yevon this, Youth League that. It's called a complex. Get over it.|Kilika - Residental Area|Episode Complete Scenario
+|203701B2|"FFX-2.exe"+9FCFB2|01|Dona: New Yevon this, Youth League that. It's called a complex. Get over it.|Kilika - Residential Area|Episode Complete Scenario
 |203701BD|"FFX-2.exe"+9FCFBD|20|Paine: Songs are powerful.|Kilika Woods
 |203701BE|"FFX-2.exe"+9FCFBE|10|Dona: Well, I... It seems to me you have forgotten who it is you are supposed to be guarding.|Kilika - Pilgrimage Road|Episode Complete Scenario
 |203701BF|"FFX-2.exe"+9FCFBF|40|Yuna: That's so sweet.|Kilika - Pilgrimage Road|Episode Complete Scenario
@@ -425,12 +460,12 @@
 |2037037F|"FFX-2.exe"+9FD17F|80|Tobli: Yup-yup! I can taste it in the air! Confrontation, I mean. Guests simply will not come with all this confronting!|Calm Lands - Central|Get 500 Publicity Points with either Open Air, Inc. or Argent, Inc. for a Episode Complete.
 |20370399|"FFX-2.exe"+9FD199|20| /They make a cute couple, don't you think?/ |Calm Lands - Ruin Depths
 |203703A5|"FFX-2.exe"+9FD1A5|02|Gippal: Just got a transmission. Apparently the Guado are conducting a manhunt nearby.|Bikanel Desert - Oasis (Gippal's Sphere)|Catch Rin in Mi'ihen Highroad Mystery to obtain Gippal's Sphere, then watch "Jackasses" in Treasure Spheres.
-|203703B3|"FFX-2.exe"+9FD1B3|04| /The monkeys can't do it alone./ |Zanarkand Ruins
+|203703B3|"FFX-2.exe"+9FD1B3|04| /The monkeys can't do it alone./ |Zanarkand Ruins|Finish the Monkey Sidequest in Zanarkand Ruins during Chapter 2 or Chapter 3.
 |203703CB|"FFX-2.exe"+9FD1CB|02|Maechen: Although Vegnagun was constructed during the Machina War, there is no record of it ever being used.|Zanarkand Ruins|Talk to Maechen immediately after getting Episode Complete in Zanarkand Ruins!
 |203703CE|"FFX-2.exe"+9FD1CE|10|Rikku: Gramps! You're dead?|Zanarkand Ruins|Talk to Maechen immediately after getting Episode Complete in Zanarkand Ruins!
 |203703D0|"FFX-2.exe"+9FD1D0|20|Yuna: So people really are connected.|Zanarkand Ruins|Talk to Maechen immediately after getting Episode Complete in Zanarkand Ruins!
 |203703E4|"FFX-2.exe"+9FD1E4|08|Pacce: Hey Maroda, who you talkin' about?|Bevelle - Central|Give the Sphere to New Yevon during Chapter 2.
-|203703E7|"FFX-2.exe"+9FD1E7|01|Maroda: He goes around playing superhero and leaves...|Bevelle - Central|Episode Complete Scenario
+|203703E7|"FFX-2.exe"+9FD1E7|01|Maroda: He goes around playing superhero and leaves us with all the headaches.|Bevelle - Central|Bevelle Episode Complete Scenario
 |203703F0|"FFX-2.exe"+9FD1F0|10|Taro: We found it all by ourselves!|New Yevon Headquarters
 |203703FD|"FFX-2.exe"+9FD1FD|02|Rikku: Farplane!|Bevelle - Via Infinito (Cloister 0)
 |20370409|"FFX-2.exe"+9FD209|02|Paine: Maester Kinoc!|Bevelle - Via Infinito (Cloister 20)
