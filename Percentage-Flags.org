@@ -179,7 +179,7 @@
 |2036F42A|"FFX-2.exe"+9FC22A|20|Ormi: So that's where it was!|Djose Highroad||34.8%
 |2036F437|"FFX-2.exe"+9FC237|02|Tobli: I am in big, big trouble! I'm supposed to host a seriously sizeable show here.|Moonflow - South Bank|Do not finish the "Shave the Hypello?" mission in Chapter 1.|35.0%
 |2036F437|"FFX-2.exe"+9FC238|08|Tobli: With the Gullwings in charge, we'll sell out for sure! Imagine the crowds! The rest is up to you.|Moonflow - South Bank|Finish the "Shave the Hypello?" mission in Chapter 1.|35.2%
-|2036F439|"FFX-2.exe"+9FC239|04|Tobli: And here it is! The promised sphere! All for you!|Moonflow - South Bank||35.4%
+|2036F439|"FFX-2.exe"+9FC239|04|Tobli: And here it is! The promised sphere! All for you!|Moonflow - South Bank|Do not finish the "Shave the Hypello?" mission in Chapter 1.|35.4%
 |2036F443|"FFX-2.exe"+9FC243|20|Oh, look, the Dullwings.|Guadosalam||35.6%
 |2036F444|"FFX-2.exe"+9FC244|08|Rikku: Okie-dokie. Let's change.|Guadosalam||35.8%
 |2036F450|"FFX-2.exe"+9FC250|04|Paine: We're not done yet. Where's the sphere?|Chateau - Entrance||36.0%
