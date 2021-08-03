@@ -1,0 +1,178 @@
+* Code 
+| *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address*
+|2036C710|2036C790|"FFX-2.exe"+9F9510
+
+* Information
+| *Value* | *Room* | *Notes*
+|000|EVENT00|Debug Room that you can run around in.
+|010|Debug Room|Crashes on HD version.
+|017|Main Menu
+|021|Highroad - South End
+|022|Highroad - Agency, Front|Dawn
+|023|Highroad - Agency, Front
+|024|Highroad - Agency
+|025|Highroad - Newroad/Oldroad, South|Newroad or Oldroad depending on Spawn Point
+|026|Highroad - Newroad/Oldroad, North|Newroad or Oldroad depending on Spawn Point.
+|027|Highroad - North End
+|028|Highroad - South
+|029|Highroad - Central
+|02A|Mushroom Rock|Can also be "Mushroom Rock - Plateau" depending on Spawn Point.
+|02B|Mushroom Rock - Ravine Path
+|02C|Youth League Headquarters
+|02D|Djose Highroad
+|02E|Mushroom Rock - HQ Lift
+|02F|Djose - Pilgrimage Road
+|030|Djose Temple
+|031|Djose - Reception Desk
+|032|Djose - Great Hall
+|033|Djose - Living Quarters|Right Side
+|034|Djose - Living Quarters|Left Side
+|035|Djose - Trials
+|036|Djose - Antechamber|Playing as Yuna (FFX)
+|037|Djose - Antechamber
+|038|Djose - Fayth
+|039|Moonflow - South Bank Road
+|03A|Moonflow - South Bank
+|03B|Moonflow - South Wharf|Empty Room on HD version.
+|03C|Moonflow - South Wharf|Room with Save Point
+|03D|Moonflow - South Wharf|Shoopuf Boarding Area
+|03E|Moonflow - South Wharf|West Area from FFX
+|03F|Moonflow - Underwater Ruins|Room from FFX
+|040|Shoopuf
+|041|Moonflow - North Wharf
+|042|Moonflow - North Wharf|Shoopuf Boarding Area
+|043|Moonflow - North Wharf|East Area from FFX
+|044|Moonflow - North Bank
+|045|Moonflow - North Bank Road
+|046|Kilika Woods
+|047|Kilika - Pilgrimage Road
+|049|Kilika Temple
+|04A|Kilika - Great Hall|Chapter 3
+|04B|Kilika - Monks' Chambers|Left Side
+|04C|Kilika - Monks' Chambers|Right Side
+|04D|Kilika - Lift|Chapter 3
+|04E|Kilika - Trials
+|04F|Kilika - Antechamber|Chapter 3
+|050|Kilika - Fayth
+|051|Guadosalam
+|052|Guadosalam - Data Dealer
+|053|Guadosalam - Shop
+|054|Guadosalam - Tobli Productions
+|055|Guadosalam - Time Capsule
+|056|Chateau - Entrance
+|057|Chateau - Living Room
+|058|Chateau - Private Quarters
+|060|Thunder Plains - South
+|061|Thunder Plains - Agency
+|062|Thunder Plains - North
+|063|Thunder Plains - Agency Front
+|064|Calm Lands
+|06A|Macalania Woods - South
+|06B|Macalania Woods - Central
+|06C|Macalania Woods - North
+|06D|Macalania Woods - Spring|North, near Lake Macalania
+|06E|Macalania Woods - Lake Road
+|06F|Macalania Woods - To Bevelle
+|070|Macalania Woods - To Calm
+|071|Macalania Woods - Campsite
+|072|Macalania Woods - Spring|South, near Calm Lands
+|073|Macalania Woods - North End
+|074|Bikanel - Oasis
+|077|Bikanel - Cactuar Nation
+|078|Besaid - Beach
+|079|Besaid - Crossroads
+|07A|Besaid - Valley
+|07B|Besaid - Ancient Road
+|07C|Besaid - Waterfall Way
+|07D|Besaid - Promontory
+|07E|Besaid - Village Slope
+|07F|Besaid Village
+|080|Besaid Village|Night (End of Chapter 5)
+|081|Besaid - Lodge
+|083|Besaid - House|Bottom-Right House
+|084|Besaid - House|Top-Right House
+|085|Besaid - Shop
+|086|Besaid - House|Lulu & Wakka's House
+|087|Besaid - Great Hall
+|088|Besaid - Trials
+|089|Besaid - Monks' Chamber
+|08A|Besaid - Nuns' Chamber
+|08B|Besaid - Antechamber
+|08C|Besaid - Fayth
+|08D|Lake Macalania - Agency Front
+|08E|Lake Macalania - Agency
+|09A|Theater - Reception
+|09B|Theater - Main Hall
+|0A2|Theater
+|0A4|Stadium - Basement A
+|0A5|Stadium - Basement B
+|0AA|Highbridge
+|0AB|New Yevon Headquarters
+|0AC|Bevelle - Trials
+|0AD|Bevelle - Antechamber
+|0AE|Bevelle - Fayth
+|0B0|Airship Destination Menu
+|0B4|Kilika - Dock
+|0B5|Bevelle - Central
+|0B6|Celsius - Bridge
+|0B7|Kilika - Residential Area
+|0BE|Besaid - Cave
+|0BF|Blitzball Menu
+|0C1|Celsius - Cabin
+|0C2|Celsius - Engine Room
+|0C4|Mushroom Rock - Ravine|Entrance to Den of Woe
+|0C5|Bevelle - Restricted Area
+|0CD|Bevelle - Gaol
+|0CE|Celsius - Deck
+|0D1|Youth League HQ - War Room
+|0D4|Calm Lands - Ruins
+|0D5|Bevelle - Limbo
+|0D6|Bevelle - Labyrinth|Between Bevelle - Restricted Area and Bevelle - Gaol
+|0D7|Bevelle - Labyrinth|Between Bevelle - Gaol and Bevelle - Limbo
+|0DE|Farplane Abyss
+|0E0|Chateau - Hidden Passageway
+|0E1|Gagazet - Mountain Gate
+|0E4|Gagazet - Fayth Scar|Hot Springs Area
+|0E9|Bikanel Desert - South
+|0EA|Bikanel Desert - West
+|0F4|Kilika - Dona's House
+|0F5|Heart of the Farplane
+|0F6|Vegnagun
+|0F8|Thunder Plains - Fiend Haunt
+|0F9|Thunder Plains - New Cave
+|0FC|Shinra's Bestiary
+|103|Celsius - Bridge
+|10A|The End
+|10B|Luca - Outskirts
+|10C|Highroad - Fiend Colony
+|10D|Bevelle - Via Infinito
+|113|Luca - Stadium Entrance
+|114|Luca - Dock 1|Airship from FFX can be seen.
+|115|Luca - Dock 2
+|116|Luca - Dock 3
+|117|Luca - Dock 4
+|118|Luca - Dock 5
+|119|Luca - Bridge
+|11A|Luca - Square
+|11C|Bikanel - Cactuar Hollow
+|11D|CommSphere Network
+|11E|FMV
+|11F|Mushroom Rock - Den of Woe
+|124|The Final Showdown!|VS Vegnagun (Head)
+|129|Bikanel - Oasis|Gatekeeper No. 1: Lobivia
+|12A|Besaid - Beach|Gatekeeper No. 2: Toumeya
+|12B|Kilika - Residential Area|Gatekeeper No. 7: Chiapa
+|12C|Chateau - Hidden Passageway|Gatekeeper No. 3: Lobeira
+|12D|Calm Lands - Bridge|Gatekeeper No. 4, 5: Areq & Arroja
+|12E|Thunder Plains - North|Gatekeeper No. 6: Islaya
+|12F|Gagazet - Promontary|Gatekeeper No. 8: Erio
+|130|Kilika - Dona's House|Gatekeeper No. 9: Bartschella
+|131|Bikanel - Cactuar Hollow|Gatekeeper No. 10: Frailea
+|132|Calm Lands|Bad Ending (Game Over)
+|134|Kilika - Great Hall
+|135|Kilika - Lift
+|136|Kilika - Antechamber
+|137|Luca - Stadium|Prologue ("????" Fight)
+|153|Shinra's Dossiers
+|156|Treasure Spheres
+|157|The Final Showdown!|VS Shuyin
