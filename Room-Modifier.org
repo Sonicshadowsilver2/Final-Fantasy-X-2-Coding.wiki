@@ -8,7 +8,7 @@
 |010|Debug Room|Crashes on HD version.
 |017|Main Menu
 |021|Highroad - South End
-|022|Highroad - Agency, Front|Dawn, Crimson Report 8
+|022|Highroad - Agency, Front|Dawn, Crimson Record 8
 |023|Highroad - Agency, Front
 |024|Highroad - Agency
 |025|Highroad - Newroad/Oldroad, South|Newroad or Oldroad depending on Spawn Point
@@ -149,7 +149,7 @@
 |0AC|Bevelle - Trials
 |0AD|Bevelle - Antechamber
 |0AE|Bevelle - Fayth
-|0AF|S.S. Winno - Bridge|Crimson Report 3
+|0AF|S.S. Winno - Bridge|Crimson Record 3
 |0B0|Airship Destination Menu
 |0B1|Dome - Chamber of the Fayth
 |0B2|Dome - The Beyond
@@ -169,16 +169,16 @@
 |0C0|Besaid - Waterfall Way|Treasure Map
 |0C1|Celsius - Cabin
 |0C2|Celsius - Engine Room
-|0C3|Mushroom Rock - Aftermath|Crimson Report 7
+|0C3|Mushroom Rock - Aftermath|Crimson Record 7
 |0C4|Mushroom Rock - Ravine|Entrance to Den of Woe
 |0C5|Bevelle - Restricted Area
-|0C6|Bikanel Desert - Oasis|Crimson Report 1
-|0C7|Bikanel - Cactuar Nation|Crimson Report 2
-|0C8|Mushroom Rock - Ravine|Crimson Report 4
-|0C9|Mushroom Rock - Den of Woe|Crimson Report 5
-|0CA|Mushroom Rock - Ravine|Crimson Report 6
-|0CB|Mushroom Rock - Den of Woe|Crimson Record 2
-|0CC|Mushroom Rock - Den of Woe|Crimson Record 1
+|0C6|Bikanel Desert - Oasis|Crimson Record 1
+|0C7|Bikanel - Cactuar Nation|Crimson Record 2
+|0C8|Mushroom Rock - Ravine|Crimson Record 4 (Part 1)
+|0C9|Mushroom Rock - Den of Woe|Crimson Record 5
+|0CA|Mushroom Rock - Ravine|Crimson Record 6
+|0CB|Mushroom Rock - Den of Woe|Crimson Report 2
+|0CC|Mushroom Rock - Den of Woe|Crimson Report 1
 |0CD|Bevelle - Gaol
 |0CE|Celsius - Deck
 |0CF|Floating Ruins - Peak
@@ -215,14 +215,23 @@
 |0EE|Bikanel Desert - West|Much brighter version and can explore anywhere. Text is also messed up and can freeze when digging.
 |0EF|Bikanel Desert - East|Text is messed up and can freeze when digging.
 |0F0|Bikanel Desert - North
-|0F
-|0F
+|0F1|Celsius - Bridge
+|0F2|Celsius - Bridge|Thunder Plains (Chapter 4)
+|0F3|Celsius - Cabin|Thunder Plains (Chapter 4)
 |0F4|Kilika - Dona's House
 |0F5|Heart of the Farplane
 |0F6|Vegnagun
+|0F7|Sea|Mushroom Rock CommSphere if Sphere is given to New Yevon.
 |0F8|Thunder Plains - Fiend Haunt
 |0F9|Thunder Plains - New Cave
+|0FA|Kilika - Trials|Chapter 3
+|0FB|Celsius - Bridge|Chapter 4
 |0FC|Shinra's Bestiary
+|0FD|Besaid - Port
+|0FE|Stadium - Pool|Blitzball Match
+|0FF|Blitzball Results
+|100|End of Blitzball Results
+|101|Highroad - Agency, Front|Dawn
 |102|Calm Lands - Ruin Depths
 |103|Celsius - Bridge
 |104|Bevelle - Dungeon|Journey's Start
@@ -230,10 +239,16 @@
 |106|S.S. Winno - Bridge|Winno Memories (Paine's Sphere)
 |107|Youth League HQ - War Room|Deathseeker (Nooj's Sphere)
 |108|Zanarkand - Overpass|Zanarkand's Prime
+|109|Road to the Farplane|CommSphere from End of Chapter 4
 |10A|The End
 |10B|Luca - Outskirts
 |10C|Highroad - Fiend Colony
-|10D|Bevelle - Via Infinito
+|10D|Bevelle - Via Infinito|Main Layout
+|10E|Bevelle - Via Infinito|
+|10F|Bevelle - Via Infinito|Elder Drake Layout 1
+|110|Bevelle - Via Infinito|Elder Drake Layout 2
+|111|Bevelle - Via Infinito|Mega Tonberry Layout
+|112|Bevelle - Via Infinito|Layout 5
 |113|Luca - Stadium Entrance
 |114|Luca - Dock 1|Airship from FFX can be seen.
 |115|Luca - Dock 2
@@ -242,12 +257,20 @@
 |118|Luca - Dock 5
 |119|Luca - Bridge
 |11A|Luca - Square
+|11B|Celsius - Deck|Thunder Plains, right before 1,000 Words
 |11C|Bikanel - Cactuar Hollow
 |11D|CommSphere Network
 |11E|FMV
 |11F|Mushroom Rock - Den of Woe
+|120|Luca - Stadium Entrance
 |121|Chateau - Living Room|Yevon's Secrets (Baralai's Sphere)
+|122|Empty Room
+|123|Empty Room
 |124|The Final Showdown!|VS Vegnagun (Head)
+|125|Empty Room
+|126|Luca - Bridge
+|127|Luca - Square
+|128|Luca - Outskirts
 |129|Bikanel - Oasis|Gatekeeper No. 1: Lobivia
 |12A|Besaid - Beach|Gatekeeper No. 2: Toumeya
 |12B|Kilika - Residential Area|Gatekeeper No. 7: Chiapa
@@ -263,6 +286,12 @@
 |135|Kilika - Lift
 |136|Kilika - Antechamber
 |137|Luca - Stadium|Prologue ("????" Fight)
+|138|Mushroom Rock - Den of Woe|Crimson Record 4 (Part 2)
+|151|Shinra's Guide to Everything - The Battle Beginner's House
+|152|Shinra's Guide to Everything - The Battle Beginner's House: The Battle System
 |153|Shinra's Dossiers
+|154|Shinra's Guide to Everything - Glossary of Spira
+|155|Shinra's Guide to Everything - Glossary of Spira (Contents)
 |156|Treasure Spheres
 |157|The Final Showdown!|VS Shuyin
+|15F|Shinra's Guide to Everything - Creature Creator Tutorial
