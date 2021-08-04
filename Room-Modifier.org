@@ -8,7 +8,7 @@
 |010|Debug Room|Crashes on HD version.
 |017|Main Menu
 |021|Highroad - South End
-|022|Highroad - Agency, Front|Dawn
+|022|Highroad - Agency, Front|Dawn, Crimson Report 8
 |023|Highroad - Agency, Front
 |024|Highroad - Agency
 |025|Highroad - Newroad/Oldroad, South|Newroad or Oldroad depending on Spawn Point
@@ -46,6 +46,7 @@
 |045|Moonflow - North Bank Road
 |046|Kilika Woods
 |047|Kilika - Pilgrimage Road
+|048|Kilika Temple|Overview of Kilika Temple, room from FFX
 |049|Kilika Temple
 |04A|Kilika - Great Hall|Chapter 3
 |04B|Kilika - Monks' Chambers|Left Side
@@ -62,11 +63,23 @@
 |056|Chateau - Entrance
 |057|Chateau - Living Room
 |058|Chateau - Private Quarters
+|059|Gagazet - Mountain Gate
+|05A|Gagazet - Mountain Trail
+|05B|Gagazet - Prominence
+|05C|Gagazet - Fayth Cluster|Room from FFX
+|05D|Gagazet - Mountain Cave|Side Area
+|05E|Gagazet - Summit Region
+|05F|Road to the Zanarkand Ruins
 |060|Thunder Plains - South
 |061|Thunder Plains - Agency
 |062|Thunder Plains - North
 |063|Thunder Plains - Agency Front
-|064|Calm Lands
+|064|Calm Lands|Room name changes depending where you are in the room.
+|065|Calm Lands - Bridge
+|066|Calm Lands - Gorge Bottom
+|067|Cavern of the Stolen Fayth
+|068|Chamber of the Stolen Fayth
+|069|Calm Lands - Facility Ruins
 |06A|Macalania Woods - South
 |06B|Macalania Woods - Central
 |06C|Macalania Woods - North
@@ -77,7 +90,9 @@
 |071|Macalania Woods - Campsite
 |072|Macalania Woods - Spring|South, near Calm Lands
 |073|Macalania Woods - North End
-|074|Bikanel - Oasis
+|074|Bikanel Desert - Oasis
+|075|Bikanel Desert - West|Dustier version, crashes when talking to people.
+|076|Sanubia Desert - Central|Room from FFX, softlocks when trying to leave the room.
 |077|Bikanel - Cactuar Nation
 |078|Besaid - Beach
 |079|Besaid - Crossroads
@@ -89,6 +104,7 @@
 |07F|Besaid Village
 |080|Besaid Village|Night (End of Chapter 5)
 |081|Besaid - Lodge
+|082|Empty Room
 |083|Besaid - House|Bottom-Right House
 |084|Besaid - House|Top-Right House
 |085|Besaid - Shop
@@ -101,47 +117,119 @@
 |08C|Besaid - Fayth
 |08D|Lake Macalania - Agency Front
 |08E|Lake Macalania - Agency
+|08F|Gagazet - Mountain Cave|Main Area
+|090||Crashes
+|091|Zanarkand Ruins
+|092|Zanarkand Ruins - Overpass|Room from FFX
+|093|Dome
+|094|Dome - Interior
+|095|Dome - Corridor
+|096|Dome - Cloister of Trials|Room from FFX where you fight Spectral Keeper, playing as Yuna (FFX)
+|097||Freezes
+|098|Dome - Great Hall
+|099|Dome - Cloister of Trials
 |09A|Theater - Reception
 |09B|Theater - Main Hall
+|09C|Luca - Stadium Entrance
+|09D|Luca - Dock 1
+|09E|Luca - Dock 2
+|09F|Luca - Dock 3
+|0A0|Luca - Dock 4
+|0A1|Luca - Dock 5
 |0A2|Theater
+|0A3|Theater - Entrance|Room from FFX
 |0A4|Stadium - Basement A
 |0A5|Stadium - Basement B
+|0A6|Luca - Bridge
+|0A7|Luca - Square
+|0A8|Luca - Cafe|Room from FFX, softlock
+|0A9|Luca - Outskirts
 |0AA|Highbridge
 |0AB|New Yevon Headquarters
 |0AC|Bevelle - Trials
 |0AD|Bevelle - Antechamber
 |0AE|Bevelle - Fayth
+|0AF|S.S. Winno - Bridge|Crimson Report 3
 |0B0|Airship Destination Menu
+|0B1|Dome - Chamber of the Fayth
+|0B2|Dome - The Beyond
+|0B3|Floating Ruins - Base|Room name changes to "Floating Ruins - Spire" once you're near the top.
 |0B4|Kilika - Dock
 |0B5|Bevelle - Central
 |0B6|Celsius - Bridge
 |0B7|Kilika - Residential Area
+|0B8|Luca - Stadium Entrance|Prologue, Playing as Rikku
+|0B9|Luca - Dock 1|Prologue, Playing as Rikku
+|0BA|Luca - Dock 2|Prologue, Playing as Rikku
+|0BB|Luca - Dock 3|Prologue, Playing as Rikku
+|0BC|Sphere Break Menu
+|0BD|Sphere Break
 |0BE|Besaid - Cave
 |0BF|Blitzball Menu
+|0C0|Besaid - Waterfall Way|Treasure Map
 |0C1|Celsius - Cabin
 |0C2|Celsius - Engine Room
+|0C3|Mushroom Rock - Aftermath|Crimson Report 7
 |0C4|Mushroom Rock - Ravine|Entrance to Den of Woe
 |0C5|Bevelle - Restricted Area
+|0C6|Bikanel Desert - Oasis|Crimson Report 1
+|0C7|Bikanel - Cactuar Nation|Crimson Report 2
+|0C8|Mushroom Rock - Ravine|Crimson Report 4
+|0C9|Mushroom Rock - Den of Woe|Crimson Report 5
+|0CA|Mushroom Rock - Ravine|Crimson Report 6
+|0CB|Mushroom Rock - Den of Woe|Crimson Record 2
+|0CC|Mushroom Rock - Den of Woe|Crimson Record 1
 |0CD|Bevelle - Gaol
 |0CE|Celsius - Deck
+|0CF|Floating Ruins - Peak
+|0D0|Floating Ruins - Chamber
 |0D1|Youth League HQ - War Room
+|0D2|Floating Ruins - Passage
+|0D3|Celsius - Bridge|Leblanc's Last Laugh
 |0D4|Calm Lands - Ruins
 |0D5|Bevelle - Limbo
 |0D6|Bevelle - Labyrinth|Between Bevelle - Restricted Area and Bevelle - Gaol
 |0D7|Bevelle - Labyrinth|Between Bevelle - Gaol and Bevelle - Limbo
+|0D8|Dome - Treasure Chamber
+|0D9|Gagazet - Fayth Scar
+|0DA|Gagazet - Scar Cave
+|0DB|Celsius - Deck|Night
+|0DC|Celsius - Bridge|Mi'ihen?
+|0DD|Road to the Farplane
 |0DE|Farplane Abyss
+|0DF|Floating Ruins - Passage|Playing as Yuna (Trainer Dressphere)
 |0E0|Chateau - Hidden Passageway
 |0E1|Gagazet - Mountain Gate
-|0E4|Gagazet - Fayth Scar|Hot Springs Area
+|0E2|Gagazet - Mountain Trail
+|0E3|Gagazet - Prominence
+|0E4|Gagazet - Fayth Scar
+|0E5|Gagazet - Mountain Cave|Main Area
+|0E6|Gagazet - Mountain Cave|Side Area
+|0E7|Gagazet - Summit Region
+|0E8|Road to the Zanarkand Ruins
 |0E9|Bikanel Desert - South
 |0EA|Bikanel Desert - West
+|0EB|Bikanel Desert - East
+|0EC|Bikanel Desert - Central
+|0ED|Bikanel Desert - South|With Shoopufs
+|0EE|Bikanel Desert - West|Much brighter version and can explore anywhere. Text is also messed up and can freeze when digging.
+|0EF|Bikanel Desert - East|Text is messed up and can freeze when digging.
+|0F0|Bikanel Desert - North
+|0F
+|0F
 |0F4|Kilika - Dona's House
 |0F5|Heart of the Farplane
 |0F6|Vegnagun
 |0F8|Thunder Plains - Fiend Haunt
 |0F9|Thunder Plains - New Cave
 |0FC|Shinra's Bestiary
+|102|Calm Lands - Ruin Depths
 |103|Celsius - Bridge
+|104|Bevelle - Dungeon|Journey's Start
+|105|Bevelle - Dungeon|Gaol, 1000 Years Ago
+|106|S.S. Winno - Bridge|Winno Memories (Paine's Sphere)
+|107|Youth League HQ - War Room|Deathseeker (Nooj's Sphere)
+|108|Zanarkand - Overpass|Zanarkand's Prime
 |10A|The End
 |10B|Luca - Outskirts
 |10C|Highroad - Fiend Colony
@@ -158,6 +246,7 @@
 |11D|CommSphere Network
 |11E|FMV
 |11F|Mushroom Rock - Den of Woe
+|121|Chateau - Living Room|Yevon's Secrets (Baralai's Sphere)
 |124|The Final Showdown!|VS Vegnagun (Head)
 |129|Bikanel - Oasis|Gatekeeper No. 1: Lobivia
 |12A|Besaid - Beach|Gatekeeper No. 2: Toumeya
@@ -165,10 +254,11 @@
 |12C|Chateau - Hidden Passageway|Gatekeeper No. 3: Lobeira
 |12D|Calm Lands - Bridge|Gatekeeper No. 4, 5: Areq & Arroja
 |12E|Thunder Plains - North|Gatekeeper No. 6: Islaya
-|12F|Gagazet - Promontary|Gatekeeper No. 8: Erio
+|12F|Gagazet - Prominence|Gatekeeper No. 8: Erio
 |130|Kilika - Dona's House|Gatekeeper No. 9: Bartschella
 |131|Bikanel - Cactuar Hollow|Gatekeeper No. 10: Frailea
 |132|Calm Lands|Bad Ending (Game Over)
+|133|Bikanel Desert - Oasis|Jackasses (Gippal's Sphere)
 |134|Kilika - Great Hall
 |135|Kilika - Lift
 |136|Kilika - Antechamber
