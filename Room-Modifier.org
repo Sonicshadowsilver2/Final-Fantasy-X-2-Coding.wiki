@@ -294,4 +294,51 @@
 |155|Shinra's Guide to Everything - Glossary of Spira (Contents)
 |156|Treasure Spheres
 |157|The Final Showdown!|VS Shuyin
-|15F|Shinra's Guide to Everything - Creature Creator Tutorial
+|15F|Creature Creator - Menu
+|160|Creature Creator - Fiend Arena
+|183|Kilika Woods|Behemoth Ending
+|184|Farplane Abyss|Humbaba Ending
+|186|Bikanel Desert - Oasis|Cactuar Ending
+|187|Kilika - Pilgrimage Road|Stalwart Ending
+|192|Creature Creator - Trap Creature
+|1F5|Creature Creator|Dark Aeon Appears (Endings for Machina Striker, Azi Dahaka, Jumbo Cactuar)
+|201|Bikanel Desert - West|Machina Ranger Ending
+|203|Kilika - Dock|Adamantoise Ending
+|20A|Besaid - Valley|Tentacles Ending
+|20B|Calm Lands|Chocobo Eater Ending
+|210|Road to the Zanarkand Ruins|Ironside Ending
+|220|Creature Creator|YSLS-Zero Ending
+|221|Kilika Woods|Great Malboro Ending
+|224|Sanubia Desert - Central|Machina Soldier Ending
+|22A|Creature Creator|Daeva Ending
+|22B|Creature Creator|Aka Manah Ending
+|22C|Creature Creator|Aeshma Ending
+|22E|Zanarkand Ruins - Overpass|YAU-71 Ending
+|22F|Creature Creator|Jahi Ending
+|231|Mushroom Rock|Goon Ending
+|232|Luca - Stadium Entrance|Mr. Goon Ending
+|233|Guadosalam|Dr. Goon Ending
+|234|Chateau - Living Room|She-Goon Ending
+|235|Luca - Outskirts|Mrs. Goon Ending
+|236|Gagazet - Fayth Scar|Fem-Goon Ending
+|238|Creature Creator|Ultima Weapon Ending
+|239|Creature Creator|Omega Weapon Ending
+|23B|Creature Creator|Machina Panzer Ending
+|23C|Zanarkand Ruins - Overpass|Guardian Beast Ending
+|23D|Calm Lands|Chocobo Ending
+|23E|Besaid - Beach|Adamantortoise Ending
+|255|Thunder Plains - South|YAC-62 Ending
+|256|Chateau - Private Quarters|Machina Leader Ending
+|261|Luca - Square|Anything Eater Ending
+|267|Creature Creator|Almighty Shinra Ending
+|268|Highroad - Agency, Front|Dawn (Shell Shocker Ending)
+|26E|Besaid - Beach|Concherer Ending
+|270|Celsius - Bridge|Killer Machina Ending
+|27A|Bikanel Desert - West|Machina Hunter Ending
+|286|Celsius - Deck|Bad Ending 2 (Game Over)
+|28B|Kilika - Dock|Assault Machina Ending
+|28C|Besaid - Beach|Chac Ending
+|28D|Creator Creator - Bestiary
+|28E|Creature Creator - Tutorial: Creature battles (Part 2)
+|28F|Zanarkand Ruins|Dawn (Last Mission)
+|293|Zanarkand Ruins|Dawn (Creature Creator Ending), must have Shinra unlocked in Bestiary!
