@@ -457,7 +457,7 @@
 |20370366|"FFX-2.exe"+9FD166|20|*enter room after cutscene at Spring (North)*|Macalania Woods - Spring (South)|Episode Complete Scenario|88.0%
 |20370367|"FFX-2.exe"+9FD167|04| /I'm not ready to call this just a memory. Not yet./ |Macalania Woods - Spring (South)|Episode Complete Scenario|88.2%
 |20370373|"FFX-2.exe"+9FD173|02|O'aka: How dare ye drag yer sorry bum back here!|Lake Macalania - Agency Front|O'aka Episode Complete Scenario|88.4%
-|2037037F|"FFX-2.exe"+9FD17F|80|Tobli: Yup-yup! I can taste it in the air! Confrontation, I mean. Guests simply will not come with all this confronting!|Calm Lands - Central|Get 500 Publicity Points with either Open Air, Inc. or Argent, Inc. for a Episode Complete.|88.6%
+|2037037F|"FFX-2.exe"+9FD17F|80|Tobli: Yup-yup! I can taste it in the air! Confrontation, I mean. Guests simply will not come with all this confronting!|Calm Lands - Central|Get 400 Publicity Points with either Open Air, Inc. or Argent, Inc. for a Episode Complete.|88.6%
 |20370399|"FFX-2.exe"+9FD199|20| /They make a cute couple, don't you think?/ |Calm Lands - Ruin Depths||88.8%
 |203703A5|"FFX-2.exe"+9FD1A5|02|Gippal: Just got a transmission. Apparently the Guado are conducting a manhunt nearby.|Bikanel Desert - Oasis (Gippal's Sphere)|Catch Rin in Mi'ihen Highroad Mystery to obtain Gippal's Sphere, then watch "Jackasses" in Treasure Spheres.|89.0%
 |203703B3|"FFX-2.exe"+9FD1B3|04| /The monkeys can't do it alone./ |Zanarkand Ruins|Finish the Monkey Sidequest in Zanarkand Ruins during Chapter 2 or Chapter 3.|89.2%
