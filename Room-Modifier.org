@@ -7,6 +7,7 @@
 |000|EVENT00|Debug Room that you can run around in.
 |010|Debug Room|Crashes on HD version.
 |017|Main Menu
+|018|
 |021|Highroad - South End
 |022|Highroad - Agency, Front|Dawn, Crimson Record 8
 |023|Highroad - Agency, Front
@@ -296,19 +297,47 @@
 |157|The Final Showdown!|VS Shuyin
 |15F|Creature Creator - Menu
 |160|Creature Creator - Fiend Arena
+|175|Luca - Square|Flan Amarillo Ending
+|176|Besaid - Beach|Flan Rojo Ending
+|177|
+|178|
+|179|Thunder Plains - North|Divebeak Ending
+|17A|
+|17B|Highroad - Agency, Front|Dawn (Purpurea Ending)
+|180|Luca - Square|Blue Elemental Ending
+|181|Moonflow - North Bank|Dark Elemental Ending
+|182|
 |183|Kilika Woods|Behemoth Ending
 |184|Farplane Abyss|Humbaba Ending
 |186|Bikanel Desert - Oasis|Cactuar Ending
 |187|Kilika - Pilgrimage Road|Stalwart Ending
 |192|Creature Creator - Trap Creature
-|1F5|Creature Creator|Dark Aeon Appears (Endings for Machina Striker, Azi Dahaka, Jumbo Cactuar)
+|194|Zanarkand Ruins|Sallet Ending
+|1F1|Cavern of the Stolen Fayth|Bicocette Ending|
+|1F5|Creature Creator|Dark Aeon Appears (Endings for Machina Striker, Flan Blanco, Azi Dahaka, Aranea, Jumbo Cactuar)
+|1F6|
+|1F7|Besaid - Beach|Aquila Ending
+|1F8|
+|1F9|Calm Lands - Bridge|Cephalotus Ending
+|1FA|
+|1FB|
+|1FC|Lake Macalania - Agency Front|White Elemental Ending
+|1FD|Chateau - Entrance|Red Elemental Ending
+|1FE|
+|1FF|
+|200|
 |201|Bikanel Desert - West|Machina Ranger Ending
 |203|Kilika - Dock|Adamantoise Ending
 |20A|Besaid - Valley|Tentacles Ending
 |20B|Calm Lands|Chocobo Eater Ending
 |210|Road to the Zanarkand Ruins|Ironside Ending
+|215|Celsius - Cabin|Heavy Sallet Ending
+|21C|Calm Lands|Flan Azabache Ending
+|21D|Celsius - Deck|Night (Peregrine Ending)
 |220|Creature Creator|YSLS-Zero Ending
 |221|Kilika Woods|Great Malboro Ending
+|222|
+|223|New Yevon Headquarters|Black Elemental Ending
 |224|Sanubia Desert - Central|Machina Soldier Ending
 |22A|Creature Creator|Daeva Ending
 |22B|Creature Creator|Aka Manah Ending
@@ -329,16 +358,35 @@
 |23E|Besaid - Beach|Adamantortoise Ending
 |255|Thunder Plains - South|YAC-62 Ending
 |256|Chateau - Private Quarters|Machina Leader Ending
+|25C|Macalania Woods - Spring|South, near Calm Lands (Flan Azul Ending)
 |261|Luca - Square|Anything Eater Ending
 |267|Creature Creator|Almighty Shinra Ending
 |268|Highroad - Agency, Front|Dawn (Shell Shocker Ending)
 |26E|Besaid - Beach|Concherer Ending
+|26F|Kilika Woods|Flan Palido Ending
 |270|Celsius - Bridge|Killer Machina Ending
+|272|Besaid - Cave|Armet Ending
+|278|Gagazet - Mountain Cave|Gold Elemental Ending
+|279|
 |27A|Bikanel Desert - West|Machina Hunter Ending
+|27B|
+|27C|Bikanel Desert - Oasis|Bascinet Ending
+|27D|
+|27E|
+|27F|
+|280|
+|281|
+|282|
+|283|
+|284|Calm Lands|Leucophylla Ending
+|285|Highroad - Central|Boris Ending
 |286|Celsius - Deck|Bad Ending 2 (Game Over)
 |28B|Kilika - Dock|Assault Machina Ending
 |28C|Besaid - Beach|Chac Ending
 |28D|Creator Creator - Bestiary
 |28E|Creature Creator - Tutorial: Creature battles (Part 2)
 |28F|Zanarkand Ruins|Dawn (Last Mission)
+|290|
+|291|
+|292|
 |293|Zanarkand Ruins|Dawn (Creature Creator Ending), must have Shinra unlocked in Bestiary!
