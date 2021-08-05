@@ -297,48 +297,84 @@
 |157|The Final Showdown!|VS Shuyin
 |15F|Creature Creator - Menu
 |160|Creature Creator - Fiend Arena
+|174|Gagazet - Prominence|White Fang Ending
 |175|Luca - Square|Flan Amarillo Ending
 |176|Besaid - Beach|Flan Rojo Ending
-|177|
-|178|
+|177|Luca - Outskirts|Skink Ending
+|178|Gagazet - Mountain Cave|Lacerta Ending
 |179|Thunder Plains - North|Divebeak Ending
-|17A|
+|17A|Luca - Dock 2|Vertigo Ending
 |17B|Highroad - Agency, Front|Dawn (Purpurea Ending)
+|17C|Floating Ruins - Base|Zu Ending
+|17D|Calm Lands|Balivarha Ending (Part 1)
+|17E|Calm Lands|Spine Drake Ending
+|17F|Macalania Woods - Spring|North, near Lake Macalania (Hrimthurs Ending)
 |180|Luca - Square|Blue Elemental Ending
 |181|Moonflow - North Bank|Dark Elemental Ending
-|182|
+|182|Gagazet - Summit Region|Barong Ending
 |183|Kilika Woods|Behemoth Ending
 |184|Farplane Abyss|Humbaba Ending
+|185|Bevelle - Restricted Area|Volcano Ending
 |186|Bikanel Desert - Oasis|Cactuar Ending
 |187|Kilika - Pilgrimage Road|Stalwart Ending
+|188|Celsius - Bridge|Mushroom Cloud Ending
+|191|Calm Lands - Gorge|Balivarha Ending (Part 2)
 |192|Creature Creator - Trap Creature
+|193|
 |194|Zanarkand Ruins|Sallet Ending
-|1F1|Cavern of the Stolen Fayth|Bicocette Ending|
-|1F5|Creature Creator|Dark Aeon Appears (Endings for Machina Striker, Flan Blanco, Azi Dahaka, Aranea, Jumbo Cactuar)
-|1F6|
+|1F1|Cavern of the Stolen Fayth|Bicocette Ending
+|1F2|
+|1F3|
+|1F4|Highroad - South End|Coyote Ending
+|1F5|Creature Creator|Dark Aeon Appears (Endings for Mycotoxin, Machina Striker, Flan Blanco, Azi Dahaka, Aranea, Jumbo Cactuar)
+|1F6|Kilika Woods|Agama Ending
 |1F7|Besaid - Beach|Aquila Ending
-|1F8|
+|1F8|Gagazet - Fayth Scar|Fly Eye Ending
 |1F9|Calm Lands - Bridge|Cephalotus Ending
-|1FA|
+|1FA|Celsius - Cabin|Elder Drake Ending
 |1FB|
 |1FC|Lake Macalania - Agency Front|White Elemental Ending
 |1FD|Chateau - Entrance|Red Elemental Ending
-|1FE|
-|1FF|
-|200|
+|1FE|Highroad - South End|Takouba Ending
+|1FF|Djose - Pilgrimage Road|Protochimera Ending
+|200|Celsius - Bridge|Coeurl Ending
 |201|Bikanel Desert - West|Machina Ranger Ending
+|202|Bikanel Desert - Oasis|Gucumatz Ending
 |203|Kilika - Dock|Adamantoise Ending
+|204|
+|205|Besaid - Beach|Bomb Ending
+|206|
+|207|Youth League Headquarters|Bully Cap Ending
+|208|
+|209|Bevelle - Central|Recoil Ending
 |20A|Besaid - Valley|Tentacles Ending
 |20B|Calm Lands|Chocobo Eater Ending
 |210|Road to the Zanarkand Ruins|Ironside Ending
+|211|Bikanel Desert - West|Rukh Ending
+|212|
+|213|Mushroom Rock|King Takouba Ending
+|214|Celsius - Deck|Night (Big Bully Cap Ending)
 |215|Celsius - Cabin|Heavy Sallet Ending
+|216|
+|217|
+|218|Bikanel Desert - West|Greater Drake Ending
+|219|Moonflow - North Bank|Lupus Ending
+|21A|
+|21B|Creature Creator|Killer Hound Ending
 |21C|Calm Lands|Flan Azabache Ending
 |21D|Celsius - Deck|Night (Peregrine Ending)
+|21E|Kilika - Dock|Aculeate Ending
+|21F|
 |220|Creature Creator|YSLS-Zero Ending
 |221|Kilika Woods|Great Malboro Ending
-|222|
+|222|Gagazet - Mountain Trail|Gigas Ending
 |223|New Yevon Headquarters|Black Elemental Ending
 |224|Sanubia Desert - Central|Machina Soldier Ending
+|225|
+|226|
+|227|
+|228|
+|229|Macalania Woods - South|Kukulcan Ending
 |22A|Creature Creator|Daeva Ending
 |22B|Creature Creator|Aka Manah Ending
 |22C|Creature Creator|Aeshma Ending
@@ -350,32 +386,71 @@
 |234|Chateau - Living Room|She-Goon Ending
 |235|Luca - Outskirts|Mrs. Goon Ending
 |236|Gagazet - Fayth Scar|Fem-Goon Ending
+|237|
 |238|Creature Creator|Ultima Weapon Ending
 |239|Creature Creator|Omega Weapon Ending
+|23A|
 |23B|Creature Creator|Machina Panzer Ending
 |23C|Zanarkand Ruins - Overpass|Guardian Beast Ending
 |23D|Calm Lands|Chocobo Ending
 |23E|Besaid - Beach|Adamantortoise Ending
+|248|Thunder Plains - North|Iron Giant Ending
+|249|Thunder Plains - New Cave|Canis Major Ending
+|24A|
+|24B|
+|24C|
+|24D|Luca - Cafe|Archaeothyris Ending
+|24E|
+|24F|
+|250|
+|251|Calm Lands - Gorge Bottom|Battlesnake Ending
+|252|
+|253|Moonflow - South Bank|Gecko Ending
+|254|Highroad - South End|Death Dauber Ending
 |255|Thunder Plains - South|YAC-62 Ending
 |256|Chateau - Private Quarters|Machina Leader Ending
+|257|Farplane Abyss|Assassin Bee Ending
+|258|
+|259|
+|25A|
+|25B|
 |25C|Macalania Woods - Spring|South, near Calm Lands (Flan Azul Ending)
+|25D|Macalania Woods - Spring|South, near Calm Lands (Ahriman Ending)
+|25E|Gagazet - Mountain Trail|Grim Gaze Ending
+|25F|Bevelle - Restricted Area|Rhyos Ending
+|260|Cavern of the Stolen Fayth|Flak Python Ending
 |261|Luca - Square|Anything Eater Ending
+|262|
+|263|Macalania Woods - South|Wasp Queen Ending
+|264|
+|265|
+|266|Luca - Dock 2|Viper Sniper Ending
 |267|Creature Creator|Almighty Shinra Ending
 |268|Highroad - Agency, Front|Dawn (Shell Shocker Ending)
+|269|
+|26A|Macalania Woods - South|Vespa Ending
+|26B|Road to the Zanarkand Ruins|Detonator Ending
+|26C|
+|26D|
 |26E|Besaid - Beach|Concherer Ending
 |26F|Kilika Woods|Flan Palido Ending
 |270|Celsius - Bridge|Killer Machina Ending
 |272|Besaid - Cave|Armet Ending
+|273|
+|274|Bikanel Desert - West|Wild Wolf Ending
+|275|Highroad - South End|Nashorn Ending
+|276|Kilika - Pilgrimage Road|Lesser Drake Ending
+|277|Calm Lands|Gug Ending
 |278|Gagazet - Mountain Cave|Gold Elemental Ending
-|279|
+|279|Celsius - Deck|Queen Coeurl Ending
 |27A|Bikanel Desert - West|Machina Hunter Ending
 |27B|
 |27C|Bikanel Desert - Oasis|Bascinet Ending
-|27D|
-|27E|
-|27F|
+|27D|Calm Lands|Shantak Ending
+|27E|Besaid - Lodge|Bolt Drake Ending
+|27F|Kilika - Dock|Anole Ending
 |280|
-|281|
+|281|Besaid - Great Hall|Quadricorn Ending
 |282|
 |283|
 |284|Calm Lands|Leucophylla Ending
