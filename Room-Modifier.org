@@ -4,10 +4,12 @@
 
 * Information
 | *Value* | *Room* | *Notes*
-|000|EVENT00|Debug Room that you can run around in.
-|010|Debug Room|Crashes on HD version.
+|000|EVENT00|Debug Room that you can run around in
+|001||Crashes
+|010|Debug Room|Freezes on PS2 International version and Crashes on HD version
 |017|Main Menu
-|018|
+|018|"Thank you for playing!"|Freezes on PS2 International version and Crashes on HD version
+|020||Crashes
 |021|Highroad - South End
 |022|Highroad - Agency, Front|Dawn, Crimson Record 8
 |023|Highroad - Agency, Front
@@ -288,6 +290,8 @@
 |136|Kilika - Antechamber
 |137|Luca - Stadium|Prologue ("????" Fight)
 |138|Mushroom Rock - Den of Woe|Crimson Record 4 (Part 2)
+|139||Crashes
+|150||Crashes
 |151|Shinra's Guide to Everything - The Battle Beginner's House
 |152|Shinra's Guide to Everything - The Battle Beginner's House: The Battle System
 |153|Shinra's Dossiers
@@ -295,18 +299,18 @@
 |155|Shinra's Guide to Everything - Glossary of Spira (Contents)
 |156|Treasure Spheres
 |157|The Final Showdown!|VS Shuyin
-|158|
-|159|
-|15A|
-|15B|
-|15C|
-|15D|
-|15E|
+|158||Crashes
+|159||Crashes
+|15A|Outside Iutycyr Tower|Last Mission
+|15B||Crashes
+|15C|Iutycyr Tower|Last Mission (Debug Room 1)
+|15D|Iutycyr Tower|Last Mission (Debug Room 2)
+|15E||Crashes
 |15F|Creature Creator - Menu
 |160|Creature Creator - Fiend Arena
-|161|
-|162|
-|163|
+|161||Crashes
+|162||Freezes
+|163|Creature Creature - Trap Creature|Without HUD
 |164|Luca - Stadium|Last Mission Prologue (Part 1)
 |165|Celsius - Bridge|Last Mission Prologue (Part 2)
 |166|Outside Iutycyr Tower|Beginning of Last Mission
@@ -328,7 +332,7 @@
 |176|Besaid - Beach|Flan Rojo Ending
 |177|Luca - Outskirts|Skink Ending
 |178|Gagazet - Mountain Cave|Lacerta Ending
-|179|Thunder Plains - North|Divebeak Ending
+|179|Thunder Plains - North|Divebeak Ending (Part 1)
 |17A|Luca - Dock 2|Vertigo Ending
 |17B|Highroad - Agency, Front|Dawn (Purpurea Ending)
 |17C|Floating Ruins - Base|Zu Ending (Part 1)
@@ -437,19 +441,19 @@
 |1E3|Iutycyr Tower|Floor 79
 |1E4|Iutycyr Tower|Floor 80 (Major Numerus Fight) (1st Phase)
 |1E5|Iutycyr Tower|Floor 80 (Major Numerus Fight) (3rd Phase)
-|1E6|
+|1E6|Empty Room
 |1E7|Iutycyr Tower|Secret Room (Surrounded by Stones)
-|1E8|
-|1E9|
+|1E8|Empty Room
+|1E9|Empty Room
 |1EA|Iutycyr Tower|Secret Room (Surrounded by Lesser Drakes)
 |1EB|Iutycyr Tower|Secret Room (Surrounded by Geckos)
 |1EC|Iutycyr Tower|Secret Room (Surrounded by Sallets)
 |1ED|Iutycyr Tower|Secret Room (Mega Tonberry Room)
-|1EE|
+|1EE|Empty Room
 |1EF|Dome - Interior|Sahagin Chief Ending
 |1F0|Highroad - Agency, Front|Dawn (Haizhe Ending (Part 2))
 |1F1|Cavern of the Stolen Fayth|Bicocette Ending
-|1F2|
+|1F2|Crashes
 |1F3|Stadium - Basement A|Varan Ending
 |1F4|Highroad - South End|Coyote Ending
 |1F5|Creature Creator|Dark Aeon Appears (Endings for Mycotoxin, Flame Dragon, Machina Striker, Flan Blanco, Azi Dahaka, Critical Bug, Aranea, & Jumbo Cactuar)
@@ -469,24 +473,24 @@
 |203|Kilika - Dock|Adamantoise Ending
 |204|Moonflow - South Bank|Ochu Ending
 |205|Besaid - Beach|Bomb Ending
-|206|
+|206||Crashes
 |207|Youth League Headquarters|Bully Cap Ending
 |208|Calm Lands|Zalamander Ending
 |209|Bevelle - Central|Recoil Ending
 |20A|Besaid - Valley|Tentacles Ending
 |20B|Calm Lands|Chocobo Eater Ending
-|20C|
+|20C||Crashes
 |20D|Bikanel Desert - West|Amorphous Gel Ending
 |20E|Celsius - Cabin|Protean Gel Ending
-|20F|
+|20F||Crashes
 |210|Road to the Zanarkand Ruins|Ironside Ending
 |211|Bikanel Desert - West|Rukh Ending
 |212|Moonflow - South Bank|Lich Ending
 |213|Mushroom Rock|King Takouba Ending
 |214|Celsius - Deck|Night (Big Bully Cap Ending)
 |215|Celsius - Cabin|Heavy Sallet Ending
-|216|
-|217|
+|216||Crashes
+|217|Thunder Plains - Agency Front|Divebeak Ending (Part 2)
 |218|Bikanel Desert - West|Greater Drake Ending
 |219|Moonflow - North Bank|Lupus Ending
 |21A|Kilika Woods|King VERMIN! Ending
@@ -511,7 +515,7 @@
 |22D|Calm Lands - Bridge|Drowsy Ochu Ending
 |22E|Zanarkand Ruins - Overpass|YAU-71 Ending
 |22F|Creature Creator|Jahi Ending
-|230|
+|230||Crashes
 |231|Mushroom Rock|Goon Ending
 |232|Luca - Stadium Entrance|Mr. Goon Ending
 |233|Guadosalam|Dr. Goon Ending
@@ -521,7 +525,7 @@
 |237|Luca - Dock 3|Dinictus Ending
 |238|Creature Creator|Ultima Weapon Ending
 |239|Creature Creator|Omega Weapon Ending
-|23A|
+|23A||Crashes
 |23B|Creature Creator|Machina Panzer Ending
 |23C|Zanarkand Ruins - Overpass|Guardian Beast Ending
 |23D|Calm Lands|Chocobo Ending
@@ -542,10 +546,10 @@
 |255|Thunder Plains - South|YAC-62 Ending
 |256|Chateau - Private Quarters|Machina Leader Ending
 |257|Farplane Abyss|Assassin Bee Ending
-|258|
-|259|
-|25A|
-|25B|
+|258|Thunder Plains - South|Machina Panzer Ending (Part 2)
+|259|Outside Iutycyr Tower - Shop 1
+|25A|Outside Iutycyr Tower - Shop 2
+|25B|Creature Creator|Monolith Ending (Part 2 - Ultima Weapon Appears)
 |25C|Macalania Woods - Spring|South, near Calm Lands (Flan Azul Ending)
 |25D|Macalania Woods - Spring|South, near Calm Lands (Ahriman Ending)
 |25E|Gagazet - Mountain Trail|Grim Gaze Ending
@@ -554,12 +558,12 @@
 |261|Luca - Square|Anything Eater Ending
 |262|Gagazet - Mountain Trail|Elder Zurvan Ending
 |263|Macalania Woods - South|Wasp Queen Ending
-|264|
-|265|
+|264|Creature Creator|Fiend Portal Mission Complete!
+|265|Creature Creator|Allow Almighty Shinra into Gullwings?
 |266|Luca - Dock 2|Viper Sniper Ending
 |267|Creature Creator|Almighty Shinra Ending
 |268|Highroad - Agency, Front|Dawn (Shell Shocker Ending)
-|269|
+|269||Crashes
 |26A|Macalania Woods - South|Vespa Ending
 |26B|Road to the Zanarkand Ruins|Detonator Ending
 |26C|Mushroom Rock - Ravine Path|YAU-28 Ending
@@ -576,7 +580,7 @@
 |278|Gagazet - Mountain Cave|Gold Elemental Ending
 |279|Celsius - Deck|Queen Coeurl Ending
 |27A|Bikanel Desert - West|Machina Hunter Ending
-|27B|
+|27B||Crashes
 |27C|Bikanel Desert - Oasis|Bascinet Ending
 |27D|Calm Lands|Shantak Ending
 |27E|Besaid - Lodge|Bolt Drake Ending
