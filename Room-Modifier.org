@@ -13,11 +13,11 @@
 |023|Highroad - Agency, Front
 |024|Highroad - Agency
 |025|Highroad - Newroad/Oldroad, South|Newroad or Oldroad depending on Spawn Point
-|026|Highroad - Newroad/Oldroad, North|Newroad or Oldroad depending on Spawn Point.
+|026|Highroad - Newroad/Oldroad, North|Newroad or Oldroad depending on Spawn Point
 |027|Highroad - North End
 |028|Highroad - South
 |029|Highroad - Central
-|02A|Mushroom Rock|Can also be "Mushroom Rock - Plateau" depending on Spawn Point.
+|02A|Mushroom Rock|Can also be "Mushroom Rock - Plateau" depending on Spawn Point
 |02B|Mushroom Rock - Ravine Path
 |02C|Youth League Headquarters
 |02D|Djose Highroad
@@ -295,8 +295,34 @@
 |155|Shinra's Guide to Everything - Glossary of Spira (Contents)
 |156|Treasure Spheres
 |157|The Final Showdown!|VS Shuyin
+|158|
+|159|
+|15A|
+|15B|
+|15C|
+|15D|
+|15E|
 |15F|Creature Creator - Menu
 |160|Creature Creator - Fiend Arena
+|161|
+|162|
+|163|
+|164|Luca - Stadium|Last Mission Prologue (Part 1)
+|165|Celsius - Bridge|Last Mission Prologue (Part 2)
+|166|Outside Iutycyr Tower|Beginning of Last Mission
+|167|Iutycyr Tower|Floor 10
+|168|Iutycyr Tower|Floor 20
+|169|Iutycyr Tower|Floor 30
+|16A|Iutycyr Tower|Floor 40
+|16B|Iutycyr Tower|Floor 50
+|16C|Iutycyr Tower|Floor 60
+|16D|Iutycyr Tower|Floor 70
+|16E|Iutycyr Tower|Floor 80 (Final Boss Defeated)
+|16F|Top of Iutycyr Tower|Last Mission Ending
+|170|Iutycyr Tower
+|171|Highroad - South End|Last Mission Prologue (Part 3)
+|172|Celsius - Deck|Last Mission Prologue (Part 4)
+|173|Besaid - Great Hall|Arast Ending
 |174|Gagazet - Prominence|White Fang Ending
 |175|Luca - Square|Flan Amarillo Ending
 |176|Besaid - Beach|Flan Rojo Ending
@@ -305,7 +331,7 @@
 |179|Thunder Plains - North|Divebeak Ending
 |17A|Luca - Dock 2|Vertigo Ending
 |17B|Highroad - Agency, Front|Dawn (Purpurea Ending)
-|17C|Floating Ruins - Base|Zu Ending
+|17C|Floating Ruins - Base|Zu Ending (Part 1)
 |17D|Calm Lands|Balivarha Ending (Part 1)
 |17E|Calm Lands|Spine Drake Ending
 |17F|Macalania Woods - Spring|North, near Lake Macalania (Hrimthurs Ending)
@@ -318,21 +344,121 @@
 |186|Bikanel Desert - Oasis|Cactuar Ending
 |187|Kilika - Pilgrimage Road|Stalwart Ending
 |188|Celsius - Bridge|Mushroom Cloud Ending
+|189|Highroad - Newroad/Oldroad, South|Newroad or Oldroad depending on Spawn Point (Hug Bug Ending)
+|18A|Highroad - North End|Haizhe Ending (Part 1)
+|18B|Djose - Pilgrimage Road|Deep Haizhe Ending
+|18C|Moonflow - North Bank|Xiphactinus Ending
+|18D|Besaid Village|Night (Sahagin Prince Ending)
+|18E|Creature Creator|Debug Menu
+|18F|Outside Iutycyr Tower - Shop 1
+|190|Floating Base - Peak|Zu Ending (Part 2)
 |191|Calm Lands - Gorge|Balivarha Ending (Part 2)
-|192|Creature Creator - Trap Creature
-|193|
+|192|Creature Creator - Trap Creature|Set trap pod
+|193|Creature Creator - Trap Creature|Round Up!
 |194|Zanarkand Ruins|Sallet Ending
+|195|Iutycyr Tower|Floor 1
+|196|Iutycyr Tower|Floor 2
+|197|Iutycyr Tower|Floor 3
+|198|Iutycyr Tower|Floor 4
+|199|Iutycyr Tower|Floor 5
+|19A|Iutycyr Tower|Floor 6
+|19B|Iutycyr Tower|Floor 7
+|19C|Iutycyr Tower|Floor 8
+|19D|Iutycyr Tower|Floor 9
+|19E|Iutycyr Tower|Floor 10
+|19F|Iutycyr Tower|Floor 11
+|1A0|Iutycyr Tower|Floor 12
+|1A1|Iutycyr Tower|Floor 13
+|1A2|Iutycyr Tower|Floor 14
+|1A3|Iutycyr Tower|Floor 15
+|1A4|Iutycyr Tower|Floor 16
+|1A5|Iutycyr Tower|Floor 17
+|1A6|Iutycyr Tower|Floor 18
+|1A7|Iutycyr Tower|Floor 19
+|1A8|Iutycyr Tower|Floor 20 (Ochu Fight)
+|1A9|Iutycyr Tower|Floor 21
+|1AA|Iutycyr Tower|Floor 22
+|1AB|Iutycyr Tower|Floor 23
+|1AC|Iutycyr Tower|Floor 24
+|1AD|Iutycyr Tower|Floor 25
+|1AE|Iutycyr Tower|Floor 26
+|1AF|Iutycyr Tower|Floor 27
+|1B0|Iutycyr Tower|Floor 28
+|1B1|Iutycyr Tower|Floor 29
+|1B2|Iutycyr Tower|Floor 30
+|1B3|Iutycyr Tower|Floor 31
+|1B4|Iutycyr Tower|Floor 32
+|1B5|Iutycyr Tower|Floor 33
+|1B6|Iutycyr Tower|Floor 34
+|1B7|Iutycyr Tower|Floor 35
+|1B8|Iutycyr Tower|Floor 36
+|1B9|Iutycyr Tower|Floor 37
+|1BA|Iutycyr Tower|Floor 38
+|1BB|Iutycyr Tower|Floor 39
+|1BC|Iutycyr Tower|Floor 40 (Stalwart Fight)
+|1BD|Iutycyr Tower|Floor 41
+|1BE|Iutycyr Tower|Floor 42
+|1BF|Iutycyr Tower|Floor 43
+|1C0|Iutycyr Tower|Floor 44
+|1C1|Iutycyr Tower|Floor 45
+|1C2|Iutycyr Tower|Floor 46
+|1C3|Iutycyr Tower|Floor 47
+|1C4|Iutycyr Tower|Floor 48
+|1C5|Iutycyr Tower|Floor 49
+|1C6|Iutycyr Tower|Floor 50
+|1C7|Iutycyr Tower|Floor 51
+|1C8|Iutycyr Tower|Floor 52
+|1C9|Iutycyr Tower|Floor 53
+|1CA|Iutycyr Tower|Floor 54
+|1CB|Iutycyr Tower|Floor 55
+|1CC|Iutycyr Tower|Floor 56
+|1CD|Iutycyr Tower|Floor 57
+|1CE|Iutycyr Tower|Floor 58
+|1CF|Iutycyr Tower|Floor 59
+|1D0|Iutycyr Tower|Floor 60 (Ultima Weapon Fight)
+|1D1|Iutycyr Tower|Floor 61
+|1D2|Iutycyr Tower|Floor 62
+|1D3|Iutycyr Tower|Floor 63
+|1D4|Iutycyr Tower|Floor 64
+|1D5|Iutycyr Tower|Floor 65
+|1D6|Iutycyr Tower|Floor 66
+|1D7|Iutycyr Tower|Floor 67
+|1D8|Iutycyr Tower|Floor 68
+|1D9|Iutycyr Tower|Floor 69
+|1DA|Iutycyr Tower|Floor 70
+|1DB|Iutycyr Tower|Floor 71
+|1DC|Iutycyr Tower|Floor 72
+|1DD|Iutycyr Tower|Floor 73
+|1DE|Iutycyr Tower|Floor 74
+|1DF|Iutycyr Tower|Floor 75
+|1E0|Iutycyr Tower|Floor 76
+|1E1|Iutycyr Tower|Floor 77
+|1E2|Iutycyr Tower|Floor 78
+|1E3|Iutycyr Tower|Floor 79
+|1E4|Iutycyr Tower|Floor 80 (Major Numerus Fight) (1st Phase)
+|1E5|Iutycyr Tower|Floor 80 (Major Numerus Fight) (3rd Phase)
+|1E6|
+|1E7|Iutycyr Tower|Secret Room (Surrounded by Stones)
+|1E8|
+|1E9|
+|1EA|Iutycyr Tower|Secret Room (Surrounded by Lesser Drakes)
+|1EB|Iutycyr Tower|Secret Room (Surrounded by Geckos)
+|1EC|Iutycyr Tower|Secret Room (Surrounded by Sallets)
+|1ED|Iutycyr Tower|Secret Room (Mega Tonberry Room)
+|1EE|
+|1EF|Dome - Interior|Sahagin Chief Ending
+|1F0|Highroad - Agency, Front|Dawn (Haizhe Ending (Part 2))
 |1F1|Cavern of the Stolen Fayth|Bicocette Ending
 |1F2|
-|1F3|
+|1F3|Stadium - Basement A|Varan Ending
 |1F4|Highroad - South End|Coyote Ending
-|1F5|Creature Creator|Dark Aeon Appears (Endings for Mycotoxin, Machina Striker, Flan Blanco, Azi Dahaka, Aranea, Jumbo Cactuar)
+|1F5|Creature Creator|Dark Aeon Appears (Endings for Mycotoxin, Flame Dragon, Machina Striker, Flan Blanco, Azi Dahaka, Critical Bug, Aranea, & Jumbo Cactuar)
 |1F6|Kilika Woods|Agama Ending
 |1F7|Besaid - Beach|Aquila Ending
 |1F8|Gagazet - Fayth Scar|Fly Eye Ending
 |1F9|Calm Lands - Bridge|Cephalotus Ending
 |1FA|Celsius - Cabin|Elder Drake Ending
-|1FB|
+|1FB|Besaid - Promontory|Malboro Ending
 |1FC|Lake Macalania - Agency Front|White Elemental Ending
 |1FD|Chateau - Entrance|Red Elemental Ending
 |1FE|Highroad - South End|Takouba Ending
@@ -341,17 +467,21 @@
 |201|Bikanel Desert - West|Machina Ranger Ending
 |202|Bikanel Desert - Oasis|Gucumatz Ending
 |203|Kilika - Dock|Adamantoise Ending
-|204|
+|204|Moonflow - South Bank|Ochu Ending
 |205|Besaid - Beach|Bomb Ending
 |206|
 |207|Youth League Headquarters|Bully Cap Ending
-|208|
+|208|Calm Lands|Zalamander Ending
 |209|Bevelle - Central|Recoil Ending
 |20A|Besaid - Valley|Tentacles Ending
 |20B|Calm Lands|Chocobo Eater Ending
+|20C|
+|20D|Bikanel Desert - West|Amorphous Gel Ending
+|20E|Celsius - Cabin|Protean Gel Ending
+|20F|
 |210|Road to the Zanarkand Ruins|Ironside Ending
 |211|Bikanel Desert - West|Rukh Ending
-|212|
+|212|Moonflow - South Bank|Lich Ending
 |213|Mushroom Rock|King Takouba Ending
 |214|Celsius - Deck|Night (Big Bully Cap Ending)
 |215|Celsius - Cabin|Heavy Sallet Ending
@@ -359,34 +489,36 @@
 |217|
 |218|Bikanel Desert - West|Greater Drake Ending
 |219|Moonflow - North Bank|Lupus Ending
-|21A|
+|21A|Kilika Woods|King VERMIN! Ending
 |21B|Creature Creator|Killer Hound Ending
 |21C|Calm Lands|Flan Azabache Ending
 |21D|Celsius - Deck|Night (Peregrine Ending)
 |21E|Kilika - Dock|Aculeate Ending
-|21F|
+|21F|Calm Lands|YSLS-99 Ending
 |220|Creature Creator|YSLS-Zero Ending
 |221|Kilika Woods|Great Malboro Ending
 |222|Gagazet - Mountain Trail|Gigas Ending
 |223|New Yevon Headquarters|Black Elemental Ending
 |224|Sanubia Desert - Central|Machina Soldier Ending
-|225|
-|226|
-|227|
-|228|
+|225|Creature Creator|Tomb Ending
+|226|Creature Creator|Monolith Ending
+|227|Creature Creator|Dolmen Ending
+|228|Celsius - Deck|Guard Machina Ending
 |229|Macalania Woods - South|Kukulcan Ending
 |22A|Creature Creator|Daeva Ending
 |22B|Creature Creator|Aka Manah Ending
 |22C|Creature Creator|Aeshma Ending
+|22D|Calm Lands - Bridge|Drowsy Ochu Ending
 |22E|Zanarkand Ruins - Overpass|YAU-71 Ending
 |22F|Creature Creator|Jahi Ending
+|230|
 |231|Mushroom Rock|Goon Ending
 |232|Luca - Stadium Entrance|Mr. Goon Ending
 |233|Guadosalam|Dr. Goon Ending
 |234|Chateau - Living Room|She-Goon Ending
 |235|Luca - Outskirts|Mrs. Goon Ending
 |236|Gagazet - Fayth Scar|Fem-Goon Ending
-|237|
+|237|Luca - Dock 3|Dinictus Ending
 |238|Creature Creator|Ultima Weapon Ending
 |239|Creature Creator|Omega Weapon Ending
 |23A|
@@ -396,15 +528,15 @@
 |23E|Besaid - Beach|Adamantortoise Ending
 |248|Thunder Plains - North|Iron Giant Ending
 |249|Thunder Plains - New Cave|Canis Major Ending
-|24A|
-|24B|
-|24C|
+|24A|Celsius - Bridge|YAC-13 Ending
+|24B|Highroad - Agency, Front|Last Mission (Floor 60 Cutscene, Part 2)
+|24C|Highroad - Central|Creeper Ending
 |24D|Luca - Cafe|Archaeothyris Ending
-|24E|
-|24F|
-|250|
+|24E|Besaid - Valley|Haunt Ending
+|24F|Djose Highroad|Claret Dragon Ending (Part 1)
+|250|Bevelle - Via Infinito|Mega Tonberry Ending
 |251|Calm Lands - Gorge Bottom|Battlesnake Ending
-|252|
+|252|Calm Lands|Flailing Ochu Ending
 |253|Moonflow - South Bank|Gecko Ending
 |254|Highroad - South End|Death Dauber Ending
 |255|Thunder Plains - South|YAC-62 Ending
@@ -420,7 +552,7 @@
 |25F|Bevelle - Restricted Area|Rhyos Ending
 |260|Cavern of the Stolen Fayth|Flak Python Ending
 |261|Luca - Square|Anything Eater Ending
-|262|
+|262|Gagazet - Mountain Trail|Elder Zurvan Ending
 |263|Macalania Woods - South|Wasp Queen Ending
 |264|
 |265|
@@ -430,13 +562,13 @@
 |269|
 |26A|Macalania Woods - South|Vespa Ending
 |26B|Road to the Zanarkand Ruins|Detonator Ending
-|26C|
-|26D|
+|26C|Mushroom Rock - Ravine Path|YAU-28 Ending
+|26D|Besaid - Beach|Sahagin Ending
 |26E|Besaid - Beach|Concherer Ending
 |26F|Kilika Woods|Flan Palido Ending
 |270|Celsius - Bridge|Killer Machina Ending
 |272|Besaid - Cave|Armet Ending
-|273|
+|273|Kilika - Pilgrimage Road|Zurvan Ending
 |274|Bikanel Desert - West|Wild Wolf Ending
 |275|Highroad - South End|Nashorn Ending
 |276|Kilika - Pilgrimage Road|Lesser Drake Ending
@@ -449,19 +581,23 @@
 |27D|Calm Lands|Shantak Ending
 |27E|Besaid - Lodge|Bolt Drake Ending
 |27F|Kilika - Dock|Anole Ending
-|280|
+|280|Bevelle - Via Infinito|Tonberry Ending
 |281|Besaid - Great Hall|Quadricorn Ending
-|282|
-|283|
+|282|Calm Lands|Insect Matriarch Ending
+|283|Sanubia Desert - Central|Scout Machina Ending
 |284|Calm Lands|Leucophylla Ending
 |285|Highroad - Central|Boris Ending
 |286|Celsius - Deck|Bad Ending 2 (Game Over)
+|287|Luca - Outskirts|All Goons Ending (Part 1)
+|288|Guadosalam|All Goons Ending (Part 2)
+|289|Luca - Bridge|All Goons Ending (Part 3)
+|28A|Kilika - Dock|Pop Fry Ending
 |28B|Kilika - Dock|Assault Machina Ending
 |28C|Besaid - Beach|Chac Ending
 |28D|Creator Creator - Bestiary
 |28E|Creature Creator - Tutorial: Creature battles (Part 2)
-|28F|Zanarkand Ruins|Dawn (Last Mission)
-|290|
-|291|
-|292|
+|28F|Zanarkand Ruins|Dawn (Last Mission) (Floor 60 Cutscene, Part 4)
+|290|Last Mission Tutorial Menu|Main
+|291|Last Mission Tutorial Menu|Menu tutorial
+|292|Last Mission Tutorial Menu|Game information
 |293|Zanarkand Ruins|Dawn (Creature Creator Ending), must have Shinra unlocked in Bestiary!
