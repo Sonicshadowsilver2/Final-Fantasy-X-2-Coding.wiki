@@ -241,7 +241,7 @@
 |107|Youth League HQ - War Room|Deathseeker (Nooj's Sphere)
 |108|Zanarkand - Overpass|Zanarkand's Prime
 |109|Road to the Farplane|CommSphere from End of Chapter 4
-|10A|The End
+|10A|Zanarkand Ruins|Dawn (The End)
 |10B|Luca - Outskirts
 |10C|Highroad - Fiend Colony
 |10D|Bevelle - Via Infinito|Main Layout
@@ -600,4 +600,4 @@
 |290|Last Mission Tutorial Menu|Main
 |291|Last Mission Tutorial Menu|Menu tutorial
 |292|Last Mission Tutorial Menu|Game information
-|293|Zanarkand Ruins|Dawn (Creature Creator Ending), must have Shinra unlocked in Bestiary!
+|293|Zanarkand Ruins|Dawn (Creature Creator Ending, must have Shinra unlocked in Bestiary!)
