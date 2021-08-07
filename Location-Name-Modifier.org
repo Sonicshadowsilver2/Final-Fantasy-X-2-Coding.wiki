@@ -1,0 +1,295 @@
+* Code 
+| *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address*
+|2036C71E|2036C79E|"FFX-2.exe"+9F951E
+
+* Information
+| *Value* | *Location Name*
+|000|
+|001|Besaid - Port
+|002|Besaid - Beach
+|003|Besaid - Port
+|004|Besaid - Beach
+|005|Besaid - Crossroads
+|006|Besaid - Valley
+|007|Besaid - Ancient Road
+|008|Besaid - Waterfall Way
+|009|Besaid - Promontory
+|00A|Besaid - Village Slope
+|00B|Besaid Village
+|00C|Besaid Village
+|00D|Besaid - Lodge
+|00E|Besaid - Lodge
+|00F|Besaid - House
+|010|Besaid - House
+|011|Besaid - Shop
+|012|Besaid - House
+|013|Besaid - Great Hall
+|014|Besaid - Trials
+|015|Besaid - Monks' Chamber
+|016|Besaid - Nuns' Chamber
+|017|Besaid - Antechamber
+|018|Besaid - Fayth
+|019|S.S. Liki - Deck
+|01A|Kilika-Besaid Ferry
+|01B|Kilika Woods
+|01C|Kilika Woods - Entrance
+|01D|Kilika Woods - Pilgrimage Road
+|01E|Kilika - Pilgrimage Road
+|01F|Kilika Temple
+|020|Kilika Temple
+|021|Kilika - Great Hall
+|022|Kilika - Monks' Chambers
+|023|Kilika - Monks' Chambers
+|024|Kilika - Lift
+|025|Kilika - Trials
+|026|Kilika - Antechamber
+|027|Kilika - Fayth
+|028|S.S. Winno - Deck
+|029|Luca-Kilika Ferry
+|02A|Luca - Stadium Entrance
+|02B|Luca - Dock 1
+|02C|Luca - Dock 2
+|02D|Luca - Dock 3
+|02E|Luca - Dock 4
+|02F|Luca - Dock 5
+|030|Stadium - Stands
+|031|Stadium - VIP Seats
+|032|Stadium - Pool
+|033|Theater
+|034|Theater - Entrance
+|035|Theater - Reception
+|036|Theater - Main Hall
+|037|Stadium - Basement A
+|038|Stadium - Locker Room
+|039|Stadium - Basement B
+|03A|Luca - Bridge
+|03B|Stadium
+|03C|Luca - Square
+|03D|Luca - Cafe
+|03E|Luca - Cafe
+|03F|Luca - Outskirts
+|040|Luca - Cafe
+|041|Highroad - South End
+|042|Highroad - Agency, Front
+|043|Highroad - Agency, Front
+|044|Highroad - Agency
+|045|Highroad - Newroad, South
+|046|Highroad - Oldroad, South
+|047|Highroad - Newroad, North
+|048|Highroad - Oldroad, North
+|049|Highroad - North End
+|04A|Highroad - South
+|04B|Highroad - Central
+|04C|Mushroom Rock
+|04D|Mushroom Rock - Valley Road
+|04E|Djose Highroad
+|04F|Mushroom Rock - HQ Lift
+|050|Mushroom Rock - Aftermath
+|051|Mushroom Rock - Beach
+|052|Mushroom Rock - Beach
+|053|Djose - Pilgrimage Road
+|054|Djose Temple
+|055|Djose - Reception Desk
+|056|Djose - Great Hall
+|057|Djose - Living Quarters
+|058|Djose - Living Quarters
+|059|Djose - Trials
+|05A|Djose - Antechamber
+|05B|Djose - Antechamber
+|05C|Djose - Fayth
+|05D|Moonflow - South Bank Road
+|05E|Moonflow - South Bank
+|05F|Moonflow - South Wharf
+|060|Moonflow - South Wharf
+|061|Moonflow - South Wharf
+|062|Moonflow - South Wharf
+|063|Moonflow - South Wharf
+|064|Moonflow - South Wharf
+|065|Moonflow
+|066|Shoopuf
+|067|Moonflow - North Wharf
+|068|Moonflow - North Wharf
+|069|Moonflow - North Wharf
+|06A|Moonflow - North Wharf
+|06B|Moonflow - North Bank
+|06C|Moonflow - North Bank Road
+|06D|Guadosalam
+|06E|Guadosalam - Data Dealer
+|06F|Guadosalam - Shop
+|070|Guadosalam - Tobli Productions
+|071|Guadosalam - Time Capsule
+|072|Chateau - Entrance
+|073|Chateau - Living Room
+|074|Chateau - Private Quarters
+|075|Thunder Plains - South
+|076|Thunder Plains - Agency
+|077|Thunder Plains - Agency Room
+|078|Thunder Plains - North
+|079|Thunder Plains - Agency Front
+|07A|Thunder Plains - Agency Hall
+|07B|Thunder Plains - Agency
+|07C|Thunder Plains - Room
+|07D|Thunder Plains - Agency Front
+|07E|Macalania Woods - South
+|07F|Macalania Woods - Central
+|080|Macalania Woods - North
+|081|Macalania Woods - Spring
+|082|Macalania Woods - Lake Road
+|083|Macalania Woods - To Bevelle
+|084|Macalania Woods - To Bevelle
+|085|Macalania Woods - To Calm
+|086|Macalania Woods - To Calm
+|087|Macalania Woods - Campsite
+|088|Macalania Woods - Campsite
+|089|Macalania Woods - Campsite
+|08A|Macalania Woods - Spring
+|08B|Macalania Woods - Spring
+|08C|Lake Macalania - Agency Front
+|08D|Lake Macalania - Agency
+|08E|Macalania - Road
+|08F|Macalania - Hall
+|090|Macalania - Monks' Chamber
+|091|Macalania - Nuns' Chamber
+|092|Macalania - Trials
+|093|Macalania - Antechamber
+|094|Macalania - Fayth
+|095|Bikanel Desert - Oasis
+|096|Bikanel Desert - East
+|097|Bikanel Desert - Central
+|098|Bikanel - Cactuar Nation
+|099|Home
+|09A|Bevelle - Via Purifico
+|09B|Bevelle - Via Purifico
+|09C|Highbridge
+|09D|Highbridge
+|09E|New Yevon Headquarters
+|09F|Bevelle - Trials
+|0A0|Bevelle - Trials
+|0A1|Bevelle - Trials
+|0A2|Bevelle - Antechamber
+|0A3|Bevelle - Fayth
+|0A4|Calm Lands - South
+|0A5|Calm Lands - North
+|0A6|Calm Lands - Central
+|0A7|Calm Lands - Bridge
+|0A8|Calm Lands - Bridge
+|0A9|Calm Lands - Gorge Bottom
+|0AA|Calm Lands - Gorge Cave
+|0AB|Calm Lands - Gorge Bottom
+|0AC|Calm Lands - Gorge Cave
+|0AD|Cavern of the Stolen Fayth
+|0AE|Chamber of the Stolen Fayth
+|0AF|Gagazet - Mountain Gate
+|0B0|Gagazet - Mountain Trail
+|0B1|Gagazet - Prominence
+|0B2|Gagazet - Fayth Cluster
+|0B3|Gagazet - Fayth Cluster
+|0B4|Gagazet - Fayth Cluster
+|0B5|Gagazet - Mountain Cave
+|0B6|Gagazet - Mountain Cave
+|0B7|Gagazet - Summit Region
+|0B8|Road to the Zanarkand Ruins
+|0B9|Zanarkand Ruins
+|0BA|Zanarkand Ruins
+|0BB|Zanarkand Ruins - Overpass
+|0BC|Dome
+|0BD|Dome - Front
+|0BE|Dome - Front
+|0BF|Dome - Front
+|0C0|Dome - Interior
+|0C1|Dome - Corridor
+|0C2|Dome - Cloister of Trials
+|0C3|Dome - Chamber of the Fayth
+|0C4|Dome - Great Hall
+|0C5|Dome - Great Hall
+|0C6|Dome - The Beyond
+|0C7|Mushroom Rock - Plateau
+|0C8|Calm Lands - Facility Ruins
+|0C9|Dome - Cloister of Trials
+|0CA|Gagazet - Summit Region
+|0CB|Road to the Zanarkand Ruins
+|0CC|Macalania Woods - North End
+|0CD|Zanarkand - Overpass
+|0CE|Luca - Cafe
+|0CF|Mushroom Rock - Ravine
+|0D0|Chateau - Hidden Passageway
+|0D1|Highroad - Fiend Colony
+|0D2|Celsius - Deck
+|0D3|Celsius - Bridge
+|0D4|Celsius - Cabin
+|0D5|Celsius - Engine Room
+|0D6|Celsius - Deck
+|0D7|Celsius - Bridge
+|0D8|Celsius - Bridge
+|0D9|Celsius - Cabin
+|0DA|Zanarkand
+|0DB|Besaid - Cave
+|0DC|Floating Ruins - Upper Tier
+|0DD|Floating Ruins - Base
+|0DE|Gagazet - Fayth Scar
+|0DF|Floating Ruins - Passage
+|0E0|Floating Ruins - Chamber
+|0E1|Gagazet - Scar Cave
+|0E2|Floating Ruins - Peak
+|0E3|Dome - Treasure Chamber
+|0E4|Kilika - Dock
+|0E5|Kilika - Dona's House
+|0E6|Kilika - Residential Area
+|0E7|Youth League Headquarters
+|0E8|Youth League HQ - War Room
+|0E9|Mushroom Rock - Ravine
+|0EA|Mushroom Rock - Den of Woe
+|0EB|Road to the Farplane
+|0EC|Farplane Abyss
+|0ED|Bevelle - Central
+|0EE|Bevelle - Restricted Area
+|0EF|Bevelle - Gaol
+|0F0|Bevelle - Limbo
+|0F1|Bevelle - Labyrinth
+|0F2|Bevelle - Labyrinth
+|0F3|Bevelle - Restricted Area
+|0F4|Heart of the Farplane
+|0F5|Vegnagun
+|0F6|Thunder Plains - Fiend Haunt
+|0F7|Thunder Plains - New Cave
+|0F8|Bikanel - Cactuar Hollow
+|0F9|Bikanel Desert - South
+|0FA|Bikanel Desert - West
+|0FB|Bikanel Desert - Central
+|0FC|Bikanel Desert - East
+|0FD|Bikanel Desert - South
+|0FE|Bikanel Desert - West
+|0FF|Bikanel Desert - East
+|100|Bikanel Desert - North
+|101|Calm Lands - Ruins
+|102|Calm Lands - Ruin Depths
+|103|Sphere Break
+|104|Sphere Break
+|105|Mushroom Rock
+|106|Mushroom Rock - Ravine Path
+|107|Macalania Woods - North End
+|108|Start of Chapter 2
+|109|Start of Chapter 3
+|10A|Start of Chapter 4
+|10B|Start of Chapter 5
+|10C|Bevelle - Via Infinito
+|10D|Bevelle - Via Infinito
+|10E|Bevelle - Via Infinito
+|10F|Bevelle - Via Infinito
+|110|Bevelle - Via Infinito
+|111|Bevelle - Via Infinito
+|112|Gullwings Swoop Into Action!
+|113|Operation: Infiltrate Bevelle!
+|114|The Final Showdown!
+|115|Floating Ruins - Spire
+|116|New Game Plus
+|117|NONAME
+|118|NONAME
+|119|NONAME
+|11A|NONAME
+|11B|NONAME
+|11C|NONAME
+|11D|NONAME
+|11E|NONAME
+|11F|NONAME
+|120|NONAME
