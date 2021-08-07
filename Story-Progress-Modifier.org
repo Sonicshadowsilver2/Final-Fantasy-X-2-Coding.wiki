@@ -1,7 +1,7 @@
 * Codes
 | *Description* | *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address*
-|Story Progress Modifier|2036C71E|2036C79E|"FFX-2.exe"+9FA0FC
-|Chapter Modifier|2036C71E|2036C79E|"FFX-2.exe"+9FA65C
+|Story Progress Modifier|2036D2FC|2036D37C|"FFX-2.exe"+9FA0FC
+|Chapter Modifier|2036D85C|2036D8DC|"FFX-2.exe"+9FA65C
 
 * Information
 | *Value* | *Story Progress* | *Chapter*
