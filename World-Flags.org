@@ -1,0 +1,127 @@
+* Celsius (Chapter 5)
+| *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address* | *Value* | *Flag Name*
+|||"FFX-2.exe"+9F971E|+01|Farplane Data
+|||"FFX-2.exe"+9F971E|+02|Buddy Receives Messages from Besaid & Kilika
+|||"FFX-2.exe"+9F971E|+04|Went Into Road to the Farplane for the 1st Time
+|||"FFX-2.exe"+9F971E|+08|Shortcut to Farplane Abyss Added
+|||"FFX-2.exe"+9F971E|+10|Buddy Approaches Yuna in Engine Room
+|||"FFX-2.exe"+9F971E|+20|Listned to the 1st Part of Buddy's Story
+|||"FFX-2.exe"+9F971E|+40|Listned to the 2nd Part of Buddy's Story
+|||"FFX-2.exe"+9F971E|+80|Seen Cid on Deck
+|||"FFX-2.exe"+9F971F|+01|Cid Talked to Brother on Bridge
+|||"FFX-2.exe"+9F971F|+02|Brother & Buddy Talked on Deck
+|||"FFX-2.exe"+9F971F|+04|Talked to Cid in Cabin
+|||"FFX-2.exe"+9F971F|+08|Talked to Rikku on Deck
+|||"FFX-2.exe"+9F971F|+20|Watched Brother and Barkeep Talk in Cabin
+|||"FFX-2.exe"+9F971F|+40|Mascot Dressphere Available
+|||"FFX-2.exe"+9F971F|+80|Watched Mascot Cutscene
+
+* Road to the Farplane
+| *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address* | *Value* | *Flag Name*
+|||"FFX-2.exe"+9F97EC|02|Dark Shiva Defeated
+|||"FFX-2.exe"+9F97EC|03|Dark Magus Sisters Defeated
+|||"FFX-2.exe"+9F97EC|04|Dark Anima Defeated
+|||"FFX-2.exe"+9F97EC|06|Entered Farplane Abyss
+|||"FFX-2.exe"+9F97EC|08|Met Up with Leblanc Syndicate
+
+* Heart of the Farplane
+| *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address* | *Value* | *Flag Name*
+|||"FFX-2.exe"+9F97A8|+01|Entered for the 1st Time
+|||"FFX-2.exe"+9F97A8|+02|Stepped on ♪ So Mi★ Re★ ♪ for the 1st Time
+|||"FFX-2.exe"+9F97A8|+0C|Played ♪ So Mi★ Re★ ♪ on 1st Keyboard
+|||"FFX-2.exe"+9F97A8|+30|Deactivated 1st Barrier Successfully
+|||"FFX-2.exe"+9F97A8|+60|Defeated 1st Azi Dahaka
+|||"FFX-2.exe"+9F97A8|+80|Deactivated 2nd Barrier Successfully
+|||"FFX-2.exe"+9F97A9|+01|Defeated 2nd Azi Dahaka or Deactivated 2nd Barrier Successfully
+|||"FFX-2.exe"+9F97A9|+04|Seen "Scaling the Heights"
+|||"FFX-2.exe"+9F97A9|+08|Deactivated Final Barrier Successfully
+|||"FFX-2.exe"+9F97A9|+10|Entered "Vegnagun" for the 1st Time
+|||"FFX-2.exe"+9F97A9|+20|Listened to Nooj's Plan
+|||"FFX-2.exe"+9F97A9|+40|"Forgive us."
+|||"FFX-2.exe"+9F97A9|+80|"We had no choice."
+|||"FFX-2.exe"+9F97AA|+01|Yuna Thinks of a Plan
+|||"FFX-2.exe"+9F97AA|+02|Believed in Yuna
+|||"FFX-2.exe"+9F97AA|+04|Vegnagun Awakened
+|||"FFX-2.exe"+9F97AA|+08|Words Left Unspoken for 1,000 Years
+|||"FFX-2.exe"+9F97AA|+10|Shuyin Separated From Baralai
+|||"FFX-2.exe"+9F97AA|+20|Encountered Shuyin
+|||"FFX-2.exe"+9F97AA|+40|Lenne Separated From Yuna
+|||"FFX-2.exe"+9F97AA|+80|Watched Vegnagun Awaken From Heart of the Farplane
+|||"FFX-2.exe"+9F97AB|+01|Vegnagun Transforms the Room
+|||"FFX-2.exe"+9F97AB|+02|Vegnagun Room Changed
+|||"FFX-2.exe"+9F97AB|+04|Watched Cutscenes Before Vegnagun (Tail) Fight
+|||"FFX-2.exe"+9F97AB|+08|Defeated Vegnagun (Tail)
+|||"FFX-2.exe"+9F97AB|+10|Defeated Vegnagun (Leg)
+|||"FFX-2.exe"+9F97AB|+20|Caught Up with Ormi & Logos
+|||"FFX-2.exe"+9F97AB|+40|Defeated Vegangun (Torso)
+|||"FFX-2.exe"+9F97AB|+80|Watched Paine's Sphere
+|||"FFX-2.exe"+9F97AC|+01|Watched Cutscene Past Final Barrier
+|||"FFX-2.exe"+9F97AC|+02|Encountered Vegnagun (Tail)
+|||"FFX-2.exe"+9F97AC|+04|Encountered Vegnagun (Leg)
+|||"FFX-2.exe"+9F97AC|+10|Listened to ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97AC|+20|Listened to ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97AC|+40|Listened to ♪ La ♪
+|||"FFX-2.exe"+9F97AC|+80|Listened to ♪ So ♪
+|||"FFX-2.exe"+9F97AD|+01|Listened to ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97AD|+02|Listened to ♪ Fa ♪
+|||"FFX-2.exe"+9F97AD|+04|Listened to ♪ So Do ♪
+|||"FFX-2.exe"+9F97AE|+01|Stepped on a Final Note
+|||"FFX-2.exe"+9F97AE|+02|Listened to Final ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97AE|+04|Listened to Final ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97AE|+08|Listened to Final ♪ La ♪
+|||"FFX-2.exe"+9F97AE|+10|Listened to Final ♪ So ♪
+|||"FFX-2.exe"+9F97AE|+20|Listened to Final ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97AE|+40|Listened to Final ♪ Fa ♪
+|||"FFX-2.exe"+9F97AE|+80|Listened to Final ♪ So Do ♪
+|||"FFX-2.exe"+9F97AF|03|Final Notes 1: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97AF|05|Final Notes 1: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97AF|09|Final Notes 1: ♪ La ♪
+|||"FFX-2.exe"+9F97AF|11|Final Notes 1: ♪ So ♪
+|||"FFX-2.exe"+9F97AF|21|Final Notes 1: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97AF|41|Final Notes 1: ♪ Fa ♪
+|||"FFX-2.exe"+9F97AF|81|Final Notes 1: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B0|03|Final Notes 2: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97B0|05|Final Notes 2: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97B0|09|Final Notes 2: ♪ La ♪
+|||"FFX-2.exe"+9F97B0|11|Final Notes 2: ♪ So ♪
+|||"FFX-2.exe"+9F97B0|21|Final Notes 2: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97B0|41|Final Notes 2: ♪ Fa ♪
+|||"FFX-2.exe"+9F97B0|81|Final Notes 2: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B1|03|Final Notes 3: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97B1|05|Final Notes 3: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97B1|09|Final Notes 3: ♪ La ♪
+|||"FFX-2.exe"+9F97B1|11|Final Notes 3: ♪ So ♪
+|||"FFX-2.exe"+9F97B1|21|Final Notes 3: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97B1|41|Final Notes 3: ♪ Fa ♪
+|||"FFX-2.exe"+9F97B1|81|Final Notes 3: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B2|03|Final Notes 4: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97B2|05|Final Notes 4: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97B2|09|Final Notes 4: ♪ La ♪
+|||"FFX-2.exe"+9F97B2|11|Final Notes 4: ♪ So ♪
+|||"FFX-2.exe"+9F97B2|21|Final Notes 4: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97B2|41|Final Notes 4: ♪ Fa ♪
+|||"FFX-2.exe"+9F97B2|81|Final Notes 4: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B3|03|Final Notes 5: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97B3|05|Final Notes 5: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97B3|09|Final Notes 5: ♪ La ♪
+|||"FFX-2.exe"+9F97B3|11|Final Notes 5: ♪ So ♪
+|||"FFX-2.exe"+9F97B3|21|Final Notes 5: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97B3|41|Final Notes 5: ♪ Fa ♪
+|||"FFX-2.exe"+9F97B3|81|Final Notes 5: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B4|03|Final Notes 6: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97B4|05|Final Notes 6: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97B4|09|Final Notes 6: ♪ La ♪
+|||"FFX-2.exe"+9F97B4|11|Final Notes 6: ♪ So ♪
+|||"FFX-2.exe"+9F97B4|21|Final Notes 6: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97B4|41|Final Notes 6: ♪ Fa ♪
+|||"FFX-2.exe"+9F97B4|81|Final Notes 6: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B5|03|Final Notes 7: ♪ So Mi★ Re★ ♪
+|||"FFX-2.exe"+9F97B5|05|Final Notes 7: ♪ Do★ Ti ♪
+|||"FFX-2.exe"+9F97B5|09|Final Notes 7: ♪ La ♪
+|||"FFX-2.exe"+9F97B5|11|Final Notes 7: ♪ So ♪
+|||"FFX-2.exe"+9F97B5|21|Final Notes 7: ♪ Fa Mi ♪
+|||"FFX-2.exe"+9F97B5|41|Final Notes 7: ♪ Fa ♪
+|||"FFX-2.exe"+9F97B5|81|Final Notes 7: ♪ So Do ♪
+|||"FFX-2.exe"+9F97B8|+02|Mega Phoenix x2 Chest Opened
+|||"FFX-2.exe"+9F97B8|+04|Turbo Ether x3 Chest Opened
+|||"FFX-2.exe"+9F97B8|+08|Megalixir Chest Opened
