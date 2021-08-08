@@ -501,7 +501,7 @@
 |20371031|"FFX-2.exe"+9FDE31|40|Buddy: Looks like Lulu finally had her baby.|Celsius - Bridge||96.8%
 |2037103E|"FFX-2.exe"+9FDE3E|20|Brother: Your friendly neigh... Heh?|Celsius - Bridge||97.0%
 |2037103F|"FFX-2.exe"+9FDE3F|02|Brother: Surging Flapping Neighboring Gullwings, attack!!|Celsius - Bridge||97.2%
-|2037103F|"FFX-2.exe"+9FDE57|02|Buddy: A special bonus for the Gullwings!|Celsius - Bridge|Get all Episode Completes outside Den of Woe, O'aka, Amazing Chocobo, & Via Infinito.|97.4%
+|20371057|"FFX-2.exe"+9FDE57|02|Buddy: A special bonus for the Gullwings!|Celsius - Bridge|Get all Episode Completes outside Den of Woe, O'aka, Amazing Chocobo, & Via Infinito.|97.4%
 |20371064|"FFX-2.exe"+9FDE64|01|Shinra: The more I study it, the more fascinating it gets. There's limitless energy swirling around in there.|Celsius - Bridge||97.6%
 |20371070|"FFX-2.exe"+9FDE70|02|Buddy: Better keep your distance. Wouldn't wanna lose a finger or something.|Celsius - Engine Room||97.8%
 |20371071|"FFX-2.exe"+9FDE71|40|Buddy: And by some stroke of luck, we found this ship nestled within the ice.|Celsius - Deck||98.0%
