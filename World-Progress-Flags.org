@@ -1,3 +1,9 @@
+* Bevelle (Chapter 1)
+| *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address* | *Value* | *Flag Name*
+|||"FFX-2.exe"+9F985C|+01|Visited Bevelle
+|||"FFX-2.exe"+9F985C|+08|Entered Bevelle - Central for the 1st Time
+|||"FFX-2.exe"+9F985C|+10|Met Baralai in Bevelle - Central or New Yevon Headquarters
+
 * Celsius (Chapter 5)
 | *PS2 (NTSC-U) Address* | *PS2 (International) Address* | *PC Address* | *Value* | *Flag Name*
 |||"FFX-2.exe"+9F971E|+01|Farplane Data
